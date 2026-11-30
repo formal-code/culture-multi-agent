@@ -403,14 +403,17 @@ def _collect_plan(plan, budget, model, web, progress, *, output_dir=None, review
             aid = _asset_id(media.url)
             temp = download_root / (aid + ".part")
             try:
+                media_label = "视频" if media.media_type == "video" else "图片"
+                progress(f"[素材下载] 正在下载{media_label} {aid}；单份下载时限 {config.DOWNLOAD_TIMEOUT} 秒")
                 response = web.download(media.url, temp, media.media_type, article.url)
                 suffix = _extension(media, response)
                 final_file = download_root / (aid + suffix)
                 temp.replace(final_file)
+                progress(f"[文件校验] {media_label}已下载，正在进行基础文件检查")
                 _check_media(final_file, media.media_type, response.content_type)
                 downloaded_by_type[media.media_type] += 1
                 track_article_stage(site["id"], article_page_url, "media_downloaded")
-                progress(f"[素材筛选] {media.media_type} {aid}")
+                progress(f"[素材筛选] {media.media_type} {aid}；正在等待模型审核，读取超时 {config.MODEL_TIMEOUT} 秒")
                 calls_before = budget.calls
                 candidate_inventory[media.url]["status"] = "review_started"
                 try:
