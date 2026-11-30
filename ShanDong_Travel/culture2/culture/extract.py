@@ -5,19 +5,12 @@ from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit, parse_qsl
 from bs4 import BeautifulSoup
 
 import config
-<<<<<<< HEAD
-from config import TOURISM_TERMS
-from culture.ranking import canonical_url, worth_opening, content_title
-from culture.types import Article, Candidate, Media, Plan
-from culture.intent import finalize_intent
-=======
 from culture.location import district_evidence, district_landmarks
 from config import TOURISM_TERMS, NEWS_NOISE
 from culture.ranking import canonical_url, worth_opening, content_title, scenic_commercial_reason
 from culture.types import Article, Candidate, Media, Plan
 from culture.intent import (finalize_intent, matches_theme_context, matches_seaside_context,
                             tourism_editorial_scope, tourism_body_evidence)
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 BODY_SELECTORS = (
     ".wenzhang", ".article-body", ".TRS_Editor", "#zoom", "#zoomcon", "#endText", ".endText",
@@ -35,13 +28,10 @@ NOISE_SELECTORS = (
 SKIP_SUFFIX = re.compile(r"\.(?:jpg|jpeg|png|webp|gif|svg|pdf|docx?|xlsx?|zip|css|js|mp4|m3u8|mp3)(?:$|\?)", re.I)
 ARTICLE_PATH = re.compile(r"(?:doc_[^/]+|/\d{6,8}/[^/]+|\.(?:s?html?))$", re.I)
 SEARCH_FIELDS = {"q", "query", "keyword", "keywords", "searchword", "searchtext", "wd", "key"}
-<<<<<<< HEAD
-=======
 DIAGNOSTIC_SAMPLE_LIMIT = 5
 VIDEO_PLAYER_HINT = re.compile(
     r"视频|播放器|player|video|txp|bilibili|youku|iqiyi|v\.qq\.com", re.I
 )
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 
 def clean(value):
@@ -79,12 +69,8 @@ def normalize_plan(plan):
     return Plan(raw_request=plan.get("raw_request", ""), city=plan.get("city", "聊城"),
                 districts=plan.get("districts", []), targets=plan.get("targets", []),
                 themes=plan.get("themes", []), exclude_terms=plan.get("exclude_terms", []),
-<<<<<<< HEAD
-                media_type=plan.get("media_type", "all"))
-=======
                 media_type=plan.get("media_type", "all"),
                 search_keywords=plan.get("search_keywords", []))
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 
 def pagination_branch(url, site=None):
@@ -93,10 +79,6 @@ def pagination_branch(url, site=None):
     node = re.fullmatch(r"(.*/node_\d+)(?:_\d+)?\.(s?html?)", p.path, re.I)
     indexed = re.fullmatch(r"(.*/(?:Video|News)-index(?:-s\d+-\d+)*)(?:-p-\d+)?\.html", p.path, re.I)
     path = p.path if p.path.endswith("/") else p.path.rsplit("/", 1)[0] + "/"
-<<<<<<< HEAD
-    if "search" in p.path.lower():
-        path = p.path
-=======
     if node:
         path = node.group(1) + "." + node.group(2)
     elif indexed:
@@ -111,9 +93,8 @@ def pagination_branch(url, site=None):
         configured = urlsplit(endpoint["url"])
         if (p.scheme, p.netloc, p.path) == (configured.scheme, configured.netloc, configured.path):
             page_fields.update(endpoint.get("page_fields", []))
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     query = [(key, value) for key, value in parse_qsl(p.query, keep_blank_values=True)
-             if key.lower() not in {"page", "p", "pageno", "pagenum", "pageindex", "offset"}]
+             if key.lower() not in page_fields]
     return urlunsplit(("", p.netloc, path, urlencode(sorted(query)), ""))
 
 
@@ -201,9 +182,6 @@ def pagination_link(link, title, url, page_url, page_kind):
     next_label = label.lower() in {"下一页", "下页", "后页", "next"}
     numeric = bool(re.fullmatch(r"\d{1,4}", label))
     pager = link.find_parent(class_=re.compile(r"pag(?:e|ination)|fenye|turn", re.I))
-<<<<<<< HEAD
-    return rel_next or next_label or (numeric and pager is not None)
-=======
     current_node = re.fullmatch(r"(.*/node_\d+)(?:_\d+)?\.(s?html?)", current.path, re.I)
     target_node = re.fullmatch(r"(.*/node_\d+)(?:_\d+)?\.(s?html?)", target.path, re.I)
     if re.fullmatch(r"/(?:Video|News)-index(?:-s\d+-\d+)*(?:-p-\d+)?\.html", current.path, re.I):
@@ -289,7 +267,6 @@ def qingdao_tourism_pagination_links(soup, page_url, site, depth, *, page_kind=N
     return [Candidate(next_url, f"文旅资讯分页：第 {page_index + 2} 页", site["id"],
                       "pagination", 8, depth + 1, "页面声明的 i=N 分页参数及 JSON 列表数据",
                       branch=pagination_branch(page_url, site))]
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 
 def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnostics=None,
@@ -302,15 +279,12 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnosti
                             "irrelevant_articles": 0, "irrelevant_columns": 0,
                             "samples": []})
     soup = BeautifulSoup(html, "html.parser")
-<<<<<<< HEAD
-=======
     video_requested = plan.media_type in {"video", "all"}
     if video_requested and not video_route:
         video_route = next((url for url, media_type in site.get("entry_media_types", {}).items()
                             if media_type == "video" and canonical_url(url) == canonical_url(page_url)), "")
     if not video_requested:
         video_route = ""
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     found = {}
     for link in soup.select("a[href], a[data-href], a[data-url], button[data-href], button[data-url]"):
         if diagnostics is not None:
@@ -326,26 +300,19 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnosti
             _record_link_diagnostic(diagnostics, "invalid_or_unapproved_urls",
                                     reason="无效地址或不在该站主机名白名单")
             continue
-<<<<<<< HEAD
-=======
         if SKIP_SUFFIX.search(urlsplit(url).path):
             _record_link_diagnostic(diagnostics, "static_urls_skipped", url,
                                     reason="静态文件或媒体地址不是文章页")
             continue
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
         title = clean(link.get("title") or link.get_text(" ", strip=True))
         if not title:
             img = link.find("img")
             title = clean(img.get("alt", "")) if img else ""
-<<<<<<< HEAD
-        if pagination_link(link, title, url, page_url, page_kind):
-=======
         numeric_search_page = (search_query and search_endpoint_url(page_url, url, site)
                                and pagination_branch(url, site) == pagination_branch(page_url, site)
                                and bool(re.fullmatch(r"[0-9]{1,4}", title))
                                and canonical_url(url) != canonical_url(page_url))
         if numeric_search_page or pagination_link(link, title, url, page_url, page_kind):
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
             found[url] = Candidate(url, "栏目/搜索翻页：" + (title or "下一页"), site["id"],
                                    "pagination", 8, depth + 1, "页面实际提供的翻页链接",
                                     branch=pagination_branch(page_url, site), video_route=video_route,
@@ -361,8 +328,6 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnosti
             continue
         is_article = is_article_url(url)
         ok, score, reason = worth_opening(title, plan)
-<<<<<<< HEAD
-=======
         in_navigation = link.find_parent(["nav", "header", "footer", "aside"]) is not None
         if not in_navigation:
             in_navigation = any(re.search(r"(?:^|\s)(?:nav|header|footer|related|recommend)(?:\s|[-_]|$)",
@@ -400,7 +365,6 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnosti
             elif (ok and score == 1 and snippet and plan.city in context
                   and "视频" in search_query and matches_theme_context(context, plan)):
                 score = 150  # Scenic video result beats target-only news; body verifies target.
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
         if is_article and not ok:
             _record_link_diagnostic(diagnostics, "irrelevant_articles", url, title,
                                     "文章标题相关度不足：" + reason)
@@ -409,15 +373,10 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None, diagnosti
             # 栏目只进入带主题/对象/区县或视频线索的入口，不穷举网站。
             city_terms = config.CITY_DEFAULT_TERMS.get(plan.city, TOURISM_TERMS)
             hints = (*plan.targets, *plan.themes, *plan.theme_keywords, *plan.districts, *plan.district_aliases,
-<<<<<<< HEAD
-                     *TOURISM_TERMS, "视频", "视听", "影像", "全景")
-            if not any(t in title for t in hints):
-=======
                      *city_terms, "视频", "视听", "影像", "全景")
             if not any(t in title for t in hints) and not matches_seaside_context(title, plan):
                 _record_link_diagnostic(diagnostics, "irrelevant_columns", url, title,
                                         "栏目标题未命中需求主题或文旅线索")
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
                 continue
             score = max(score, 2)
             if plan.media_type == "video" and any(t in title for t in ("视频", "视听", "影像")):
@@ -502,23 +461,16 @@ def search_links(soup, page_url, site, plan, depth):
             queries.append(plan.city + " " + target)
     if keywords and not plan.targets:
         prefix = plan.districts[:1] or [plan.city]
-<<<<<<< HEAD
-        queries = [" ".join([*prefix, term]) for term in (plan.theme_keywords or ["文旅"])]
-=======
         queries.extend(" ".join([*prefix, term]) for term in keywords)
     if not queries:
         # City-only requests remain useful: the model has already confirmed the
         # city, while broad retrieval terms are only discovery vocabulary.
         queries = [plan.city + " " + term
                    for term in config.CITY_DEFAULT_TERMS.get(plan.city, TOURISM_TERMS)]
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     queries = list(dict.fromkeys(queries))[:config.MAX_SEARCH_QUERIES]
     for form in soup.find_all("form"):
         if form.get("method", "get").lower() != "get":
             continue
-<<<<<<< HEAD
-        action = official_page_url(page_url, form.get("action") or page_url, site)
-=======
         # A JavaScript-driven form without a real action does not establish a
         # search endpoint. Appending ?q= to an article/home merely rereads it.
         submit = form.get("onsubmit", "").strip()
@@ -542,7 +494,6 @@ def search_links(soup, page_url, site, plan, depth):
                 action = raw_url
         if charset_only and not (endpoint and endpoint.get("charset_only_submit")):
             continue
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
         if not action:
             continue
         field = next((x for x in form.select("input[name]")
@@ -587,17 +538,12 @@ def search_links(soup, page_url, site, plan, depth):
                       if k != field["name"]]
             params.append((field["name"], query))
             url = urlunsplit((p.scheme, p.netloc, p.path, urlencode(params), ""))
-<<<<<<< HEAD
-            results.append(Candidate(url, "站内搜索：" + query, site["id"], "search", 10,
-                                     depth + 1, "页面提供的 GET 搜索表单"))
-=======
             if endpoint and (field["name"] != endpoint["query_field"]
                              or not search_endpoint_url(page_url, url, site)):
                 continue
             results.append(Candidate(url, "站内搜索：" + query, site["id"], "search", 10,
                                      depth + 1, "页面提供的 GET 搜索表单",
                                      branch=pagination_branch(url, site), search_query=query))
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     return results[:config.MAX_SEARCH_QUERIES]
 
 
@@ -618,12 +564,7 @@ def _body_metrics(node):
 
 def extract_article(html, url):
     soup = BeautifulSoup(html, "html.parser")
-<<<<<<< HEAD
-    heading = soup.find("h1")
-    title = clean(heading.get_text(" ")) if heading else ""
-=======
     title = _content_heading(soup)
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     if not title:
         meta = soup.find("meta", attrs={"property": "og:title"})
         title = clean(meta.get("content")) if meta else clean(soup.title.get_text() if soup.title else "")
@@ -635,9 +576,6 @@ def extract_article(html, url):
             break
     # 选择紧凑正文，避免包含站点导航的宽泛 content 容器。
     candidates = []
-<<<<<<< HEAD
-    for selector in BODY_SELECTORS:
-=======
     selectors = BODY_SELECTORS
     # Qingdaonews video articles use a different, compact body than #endText.
     # Restrict this template to its observed article hosts, not all websites.
@@ -646,7 +584,6 @@ def extract_article(html, url):
     elif urlsplit(url).hostname == "whlyj.qingdao.gov.cn":
         selectors = ("#Content .trs_editor_view", *selectors)
     for selector in selectors:
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
         for node in soup.select(selector):
             clone, text, density, paragraphs, script_media = _body_metrics(node)
             if density > 0.35:
@@ -687,16 +624,6 @@ def extract_article(html, url):
 def article_matches_targets(article, plan):
     """Avoid model calls for media from articles with no evidence of the requested target."""
     plan = normalize_plan(plan)
-<<<<<<< HEAD
-    text = " ".join([content_title(article.title), article.text, *(m.caption for m in article.media)])
-    if any(term in text for term in plan.exclude_terms):
-        return False
-    if plan.targets:
-        return any(target in text for target in plan.targets)
-    if plan.theme_keywords:
-        return any(term in text for term in plan.theme_keywords)
-    return True
-=======
     district = district_evidence(content_title(article.title), article.text,
                                  " ".join(m.caption for m in article.media), plan)
     if district["status"] in {"mismatch", "uncertain"}:
@@ -746,7 +673,6 @@ def city_evidence(article, plan):
             if other_city in value:
                 return {"status": "mismatch", "evidence_type": field, "evidence": other_city}
     return {"status": "uncertain", "evidence_type": "", "evidence": ""}
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 
 def extract_media(body, original, url):
@@ -772,17 +698,6 @@ def extract_media(body, original, url):
         if not src or urlsplit(src).path.lower().endswith((".svg", ".ico")):
             continue
         caption = clean(img.get("alt") or img.get("title"))
-<<<<<<< HEAD
-        figure = img.find_parent("figure")
-        if figure and figure.find("figcaption"):
-            caption = clean(figure.find("figcaption").get_text(" "))
-        if not caption and img.parent and img.parent.name == "p":
-            sibling = img.parent.find_next_sibling("p")
-            if sibling:
-                line = clean(sibling.get_text(" "))
-                if len(line) <= 120:
-                    caption = line
-=======
         if re.fullmatch(r"(?:image|img|photo|picture|[0-9]+)(?:[._-][\w-]+)*\.(?:jpe?g|png|gif|webp)", caption, re.I):
             caption = ""
         figure = img.find_parent("figure")
@@ -795,7 +710,6 @@ def extract_media(body, original, url):
         if not caption:
             caption = _adjacent_image_caption(img)
         nearby_context = _nearby_media_context(img)
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
         if any(word in src.lower() for word in ("/logo", "icon.", "qrcode", "weixin", "banner-bg", "dayinji")):
             continue
         results[src] = Media(src, "image", caption[:300], "正文 " + img.name,

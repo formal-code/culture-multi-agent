@@ -44,13 +44,13 @@ BROAD_THEMES = {name for names, _ in THEME_GROUPS for name in names}
 SEASIDE_THEMES = {"海边风景", "海滨风光", "滨海风光", "海岸风景", "海岸风光", "海景"}
 SEASIDE_CONTEXT = ("度假区", "景区", "景点", "旅游", "风景", "风光", "观光", "海水浴场")
 
-<<<<<<< HEAD
-=======
 DEFAULT_TOURISM_TERMS = ("风景", "风光", "海景", "景观", "日出", "日落", "航拍", "城市风貌",
                          "街景", "古建", "古城", "老街", "街巷", "海岸", "海湾", "海滨", "公园",
                          "景点", "景区", "旅游", "文旅", "非遗", "民俗", "传统技艺", "手工艺",
                          "美食", "小吃", "老字号", "节庆", "庙会", "龙舟", "舞龙", "舞狮")
 TOURISM_EDITORIAL_THEMES = {"文旅", "文旅宣传", "旅游"}
+PURPOSE_TERMS = {"文旅宣传", "文旅推广", "旅游宣传", "旅游推广", "城市宣传", "城市推广",
+                 "宣传用途", "宣传推广"}
 
 
 def tourism_editorial_scope(plan):
@@ -159,7 +159,6 @@ def matches_theme_context(text, plan):
     other = dict(value, themes=other_themes, search_keywords=[])
     return matches_theme_context(text, other)
 
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 def museum_displays_requested(plan):
     """Require an affirmative, verbatim request for displays, not just a museum name."""
@@ -184,17 +183,16 @@ def finalize_intent(plan):
     for term in targets:
         if term in BROAD_THEMES:
             themes.append(term)
-    value["targets"] = list(dict.fromkeys(term for term in targets if term not in BROAD_THEMES))
-    value["themes"] = list(dict.fromkeys(themes))
-<<<<<<< HEAD
-=======
+    value["purpose"] = "文旅宣传"
+    value["targets"] = list(dict.fromkeys(term for term in targets
+                              if term not in BROAD_THEMES and term not in PURPOSE_TERMS))
+    value["themes"] = list(dict.fromkeys(term for term in themes if term not in PURPOSE_TERMS))
     value["content_policy"] = {
         "purpose": "tourism_promotion",
         "scope": "default_tourism" if not value["themes"] else "explicit_themes",
         "default_media_type": "all",
         "user_theme_required": False,
     }
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     excluded = value.get("exclude_terms", [])
     words = list(value["themes"])
     search_terms = list(value["themes"])
@@ -217,6 +215,9 @@ def finalize_intent(plan):
             term = term[len(city):].strip().removeprefix("市").removeprefix("的").strip()
         if len(term) >= 2:
             discovery_keywords.append(term)
+            if not value["themes"]:
+                # Retrieval expansion cannot invent a user's content theme.
+                continue
             target_residue = term
             for target in value["targets"]:
                 target_residue = target_residue.replace(target, "")
@@ -230,10 +231,7 @@ def finalize_intent(plan):
                 search_terms.append(target_residue)
     value["theme_keywords"] = [word for word in dict.fromkeys(words)
                                if not any(term in word for term in excluded)]
-<<<<<<< HEAD
-=======
     value["discovery_keywords"] = list(dict.fromkeys(discovery_keywords))
     value["search_terms"] = [word for word in dict.fromkeys(search_terms)
                              if len(word) >= 2 and not any(term in word for term in excluded)]
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
     return value

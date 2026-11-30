@@ -24,10 +24,7 @@ class Plan:
     themes: list[str] = field(default_factory=list)
     exclude_terms: list[str] = field(default_factory=list)
     media_type: str = "all"
-<<<<<<< HEAD
-=======
     search_keywords: list[str] = field(default_factory=list)
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
     @property
     def district_aliases(self):
@@ -72,10 +69,7 @@ class Article:
     published_at: str = ""
     body_selector: str = ""
     is_article: bool = False
-<<<<<<< HEAD
-=======
     video_embed_urls: list[str] = field(default_factory=list)
->>>>>>> 4b74d383d89718da76316931da361fee6f3f1a9e
 
 
 @dataclass
