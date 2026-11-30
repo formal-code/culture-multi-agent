@@ -38,17 +38,52 @@ class ModelTests(unittest.TestCase):
             path.write_bytes(b"offline-image-fixture")
             result = review_asset(self.client, "image", path,
                 Article("https://example.org/tower.html", "光岳楼", "光岳楼的来源说明。", []),
-                Media("https://example.org/tower.jpg", "image", "光岳楼夜景"),
+                Media("https://example.org/tower.jpg", "image", "光岳楼夜景",
+                      nearby_context="图片附近文字：光岳楼夜间灯光璀璨。"),
                 {"targets": ["光岳楼"]})
         self.assertEqual(result["decision"], "keep")
         user = self.session.post.call_args.kwargs["json"]["messages"][1]["content"]
         context = json.loads(user[0]["text"])
         self.assertEqual(context["article_title"], "光岳楼")
         self.assertEqual(context["media_caption"], "光岳楼夜景")
+        self.assertEqual(context["media_nearby_text"], "图片附近文字：光岳楼夜间灯光璀璨。")
         image = user[1]["image_url"]["url"]
         self.assertTrue(image.startswith("data:image/jpeg;base64,"))
         self.assertEqual(base64.b64decode(image.split(",", 1)[1]), b"offline-image-fixture")
         self.assertEqual(self.budget.calls, 1)
+
+    def test_request_model_extracts_qingdao_and_theme_search_terms(self):
+        from culture.model import analyze_request
+        client = Mock()
+        client.complete.return_value = json.dumps({"city": "青岛", "districts": [],
+            "targets": [], "themes": ["海滨"],
+            "search_keywords": ["海滨", "海景", "海岸"], "exclude_terms": [],
+            "media_type": "video"}, ensure_ascii=False)
+        plan = analyze_request(client, "青岛海滨视频")
+        self.assertEqual(plan["city"], "青岛")
+        self.assertEqual(plan["districts"], [])
+        self.assertEqual(plan["themes"], ["海滨"])
+        self.assertEqual(plan["media_type"], "video")
+        self.assertIn("海岸", plan["theme_keywords"])
+
+    def test_request_requires_explicit_supported_city(self):
+        from culture.model import analyze_request
+        client = Mock()
+        client.complete.return_value = json.dumps({"city": "聊城", "districts": [],
+            "targets": [], "themes": [], "exclude_terms": []}, ensure_ascii=False)
+        with self.assertRaisesRegex(ValueError, "明确写出城市"):
+            analyze_request(client, "找一些文旅图片")
+
+    def test_city_only_request_keeps_optional_filters_empty(self):
+        from culture.model import analyze_request
+        client = Mock()
+        client.complete.return_value = json.dumps({"city": "青岛", "districts": [],
+            "targets": [], "themes": [], "search_keywords": [], "exclude_terms": []}, ensure_ascii=False)
+        plan = analyze_request(client, "青岛")
+        self.assertEqual(plan["districts"], [])
+        self.assertEqual(plan["themes"], [])
+        self.assertEqual(plan["targets"], [])
+
 
     def test_missing_local_file_does_not_count_or_send_model_request(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -140,6 +175,21 @@ class ModelTests(unittest.TestCase):
                 with self.assertRaisesRegex(ModelUnavailable, label):
                     self.client.complete("system", "text")
                 self.session.post.assert_called_once()
+
+    def test_connection_error_reports_sanitized_nested_cause(self):
+        error = requests.ConnectionError(
+            "proxy failed at https://user:password@proxy.example/path?token=secret",
+            ConnectionResetError(10054, "connection reset"))
+        self.session.post.side_effect = error
+        with self.assertRaises(ModelUnavailable) as caught:
+            self.client.complete("system", "text")
+        message = str(caught.exception)
+        self.assertIn("ConnectionResetError", message)
+        self.assertIn("10054", message)
+        self.assertIn("[URL redacted]", message)
+        self.assertNotIn("password", message)
+        self.assertNotIn("secret", message)
+        self.session.post.assert_called_once()
 
     def test_lake_video_can_match_one_target_without_visual_review(self):
         article = Article("https://example.org/race.html",

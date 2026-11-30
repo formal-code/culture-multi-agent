@@ -21,6 +21,35 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(set(videos), {"https://news.example/clip.mp4",
             "https://news.example/stream-endpoint", "https://news.example/script-clip.mp4"})
 
+    def test_video_iframes_are_references_not_downloadable_media(self):
+        html = """<h1>东昌湖风光视频</h1><div class='article-content'>
+        <p>聊城东昌湖自然风光。</p>
+        <iframe id='video-player' src='/player/clip.html'></iframe>
+        <iframe src='https://player.bilibili.com/player.html?bvid=fixture' allowfullscreen></iframe>
+        <iframe src='https://maps.example/embed/map.html'></iframe>
+        </div>"""
+        article = extract_article(html, "https://news.example/20261119/lake.html")
+        self.assertEqual(article.video_embed_urls, [
+            "https://news.example/player/clip.html",
+            "https://player.bilibili.com/player.html?bvid=fixture",
+        ])
+        self.assertFalse(any(media.media_type == "video" for media in article.media))
+
+        links = find_links(html, "https://news.example/20261119/lake.html", SITE,
+                           Plan("聊城东昌湖风光视频", targets=["东昌湖"]), page_kind="article")
+        players = [link for link in links if link.kind == "embedded_player"]
+        self.assertEqual(len(players), 1)
+        self.assertEqual(players[0].url, "https://news.example/player/clip.html")
+        self.assertEqual(players[0].parent_url, "https://news.example/20261119/lake.html")
+
+    def test_player_page_extracts_only_explicit_video_addresses(self):
+        from culture.extract import extract_video_player_media
+        html = """<video poster='/poster.jpg'><source src='/clip.mp4' type='video/mp4'></video>
+        <a href='/next-article.html'>下一篇</a><img src='/cover.jpg'>"""
+        media = extract_video_player_media(html, "https://news.example/player/clip.html")
+        self.assertEqual([(item.media_type, item.url) for item in media],
+                         [("video", "https://news.example/clip.mp4")])
+
     def test_column_next_page_and_numeric_page_are_not_lost_to_keyword_filter(self):
         html = """<div class='pagination'><a href='index_2.html'>2</a>
         <a rel='next' href='index_3.html'>下一页</a></div>

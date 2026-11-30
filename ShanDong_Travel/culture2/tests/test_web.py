@@ -71,6 +71,54 @@ class WebRulesTests(unittest.TestCase):
             self.assertFalse((Path(temp) / "clip.mp4").exists())
         self.assertEqual(self.budget.download_bytes, 3)
 
+    def test_robots_400_allows_one_public_media_attempt_and_is_cached(self):
+        self.session.get.side_effect = [self.response(400, b'Bad Request', 'text/html'),
+                                       self.response(200, b'first', 'video/mp4'),
+                                       self.response(200, b'second', 'video/mp4')]
+        with tempfile.TemporaryDirectory() as temp:
+            self.download(temp, 'one.mp4')
+            self.download(temp, 'two.mp4')
+            self.assertEqual((Path(temp) / 'one.mp4').read_bytes(), b'first')
+            self.assertEqual((Path(temp) / 'two.mp4').read_bytes(), b'second')
+        self.assertEqual(self.session.get.call_count, 3)
+        self.assertEqual(len(self.messages), 1)
+        self.assertIn('返回400', self.messages[0])
+
+    def test_robots_400_never_ignores_actual_media_denial(self):
+        for status in (400, 401, 403, 429):
+            with self.subTest(status=status):
+                self.web.robots.clear()
+                self.session.get.reset_mock()
+                self.session.get.side_effect = [self.response(400), self.response(status)]
+                with tempfile.TemporaryDirectory() as temp:
+                    with self.assertRaisesRegex(CollectionError, f'媒体文件返回 HTTP {status}'):
+                        self.download(temp)
+                    self.assertFalse((Path(temp) / 'clip.mp4').exists())
+                self.assertEqual(self.session.get.call_count, 2)
+
+    def test_robots_authentication_and_rate_limits_still_stop_media(self):
+        for status in (401, 429):
+            with self.subTest(status=status):
+                self.web.robots.clear()
+                self.session.get.reset_mock()
+                self.session.get.side_effect = [self.response(status)]
+                with tempfile.TemporaryDirectory() as temp:
+                    with self.assertRaisesRegex(CollectionError, '站点访问规则暂时无法确认'):
+                        self.download(temp)
+                self.assertEqual(self.session.get.call_count, 1)
+
+    def test_robots_400_does_not_bypass_redirect_target_disallow(self):
+        redirect = self.response(302)
+        redirect.is_redirect = True
+        redirect.headers['Location'] = 'https://restricted.example/clip.mp4'
+        self.session.get.side_effect = [self.response(400), redirect,
+                                       self.response(200, b'User-agent: *\nDisallow: /\n')]
+        with tempfile.TemporaryDirectory() as temp:
+            with self.assertRaisesRegex(CollectionError, '站点规则不允许'):
+                self.download(temp)
+        self.assertNotIn('https://restricted.example/clip.mp4',
+                         [call.args[0] for call in self.session.get.call_args_list])
+
     def test_robots_403_does_not_prevent_available_public_video_download(self):
         self.session.get.side_effect = [self.response(403, b"Forbidden", "text/html"),
                                        self.response(200, b"offline video fixture", "video/mp4")]
@@ -190,6 +238,16 @@ class WebRulesTests(unittest.TestCase):
                 self.download(temp)
         urls = [call.args[0] for call in self.session.get.call_args_list]
         self.assertNotIn("https://restricted.example/clip.mp4", urls)
+
+    def test_https_redirect_does_not_downgrade_to_http(self):
+        redirect = self.response(302)
+        redirect.is_redirect = True
+        redirect.headers["Location"] = "http://www.qingdao.gov.cn/"
+        self.session.get.side_effect = [self.response(404), redirect]
+        with self.assertRaisesRegex(CollectionError, "拒绝从 HTTPS 降级到 HTTP"):
+            self.web.html("https://www.qingdao.gov.cn/")
+        urls = [call.args[0] for call in self.session.get.call_args_list]
+        self.assertNotIn("http://www.qingdao.gov.cn/", urls)
 
 
 if __name__ == "__main__":

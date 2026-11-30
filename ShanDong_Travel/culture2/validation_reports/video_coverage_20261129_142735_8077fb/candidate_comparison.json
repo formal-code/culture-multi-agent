@@ -1,0 +1,2003 @@
+{
+  "baseline_report": "C:\\Users\\东方\\Desktop\\culture2\\validation_reports\\video_coverage_20261129_133326_2003db\\source_check.json",
+  "baseline_request": "青岛崂山风光的图片和视频",
+  "current_report_source": "C:\\Users\\东方\\Desktop\\culture2\\data\\_trial_runs\\20261129_125910_a90a42\\collection_report.json",
+  "current_request": "青岛崂山自然风光视频",
+  "baseline_matching_count": 4,
+  "baseline_matching_urls": [
+    "http://v.qingdaonews.com/vod/3d379551619f622da95e7b3e0e19df0f.mp4",
+    "http://vfile.dzwww.com/fc/20190918145857-155228.mp4",
+    "https://qdlaoshan.cn/lsh.mp4",
+    "https://qdlaoshan.cn/xhls.mp4"
+  ],
+  "current_matching_count": 4,
+  "new_matching_count": 1,
+  "new_matching_video_candidates": [
+    {
+      "url": "http://vfile.dzwww.com/sd24/sd-20200325-174315-134904.mp4",
+      "site_ids": [
+        "dazhong"
+      ],
+      "article_urls": [
+        "https://qingdao.dzwww.com/qdws/202003/t20200326_17316762.htm"
+      ],
+      "matched_article_urls": [
+        "https://qingdao.dzwww.com/qdws/202003/t20200326_17316762.htm"
+      ]
+    }
+  ],
+  "current_matching_urls_not_new": [
+    "http://v.qingdaonews.com/vod/3d379551619f622da95e7b3e0e19df0f.mp4",
+    "https://qdlaoshan.cn/lsh.mp4",
+    "https://qdlaoshan.cn/xhls.mp4"
+  ],
+  "pages_read": 186,
+  "requests": 239,
+  "elapsed_seconds": 90.3,
+  "limits": {
+    "pages": 280,
+    "per_site": 60,
+    "requests": 600,
+    "seconds": 300
+  },
+  "model_calls": 0,
+  "media_download_bytes": 0,
+  "media_requests": 0,
+  "formal_delivery_hashes_unchanged": true,
+  "coverage_status": "发现检查完成",
+  "stop_reason": "本轮可处理队列结束，仍有受每站上限或暂停规则限制的候选；已发现21个去重视频地址，4个前置匹配；未执行下载或模型审核",
+  "site_coverage": [
+    {
+      "site_id": "laoshan_scenic",
+      "name": "青岛崂山风景名胜区",
+      "pages_attempted": 60,
+      "listing_or_search_pages_read": 15,
+      "article_pages_actually_read": 44,
+      "articles_examined": 44,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 292,
+      "unique_video_addresses_extracted": 7,
+      "unique_video_addresses_matching_request": 2,
+      "pending_pages": 16,
+      "pending_paused_pages": 0,
+      "page_limit_reached": true,
+      "search_pages_opened": 0,
+      "visited_list_urls": [
+        "https://qdlaoshan.cn/Video-index-s1-1-s2-5.html",
+        "https://qdlaoshan.cn/Video-index.html",
+        "https://qdlaoshan.cn/Video-index-s1-1-s2-2.html",
+        "https://qdlaoshan.cn/Video-index-s1-1-s2-4.html",
+        "https://qdlaoshan.cn/Index-yuyue.html",
+        "https://qdlaoshan.cn/Index-laoshan.html",
+        "https://qdlaoshan.cn/Jing-index-s1-1.html",
+        "https://qdlaoshan.cn/Index-traffic.html",
+        "https://qdlaoshan.cn/Index-play.html",
+        "https://qdlaoshan.cn/Index-gouwu.html",
+        "https://qdlaoshan.cn/Index-yule.html",
+        "https://qdlaoshan.cn/Jing-index-s1-33.html",
+        "https://qdlaoshan.cn/News-index-s1-2.html",
+        "https://qdlaoshan.cn/News-index-s1-2-p-2.html",
+        "https://qdlaoshan.cn/News-index-s1-2-p-3.html"
+      ],
+      "visited_article_urls": [
+        "https://qdlaoshan.cn/News-info-nid-6591.html",
+        "https://qdlaoshan.cn/Video-info-vid-21.html",
+        "https://qdlaoshan.cn/Video-info-vid-22.html",
+        "https://qdlaoshan.cn/Video-info-vid-23.html",
+        "https://qdlaoshan.cn/Video-info-vid-24.html",
+        "https://qdlaoshan.cn/Video-info-vid-25.html",
+        "https://qdlaoshan.cn/News-info-nid-6594.html",
+        "https://qdlaoshan.cn/Video-info-vid-40.html",
+        "https://qdlaoshan.cn/Video-info-vid-35.html",
+        "https://qdlaoshan.cn/News-info-nid-6593.html",
+        "https://qdlaoshan.cn/News-info-nid-6592.html",
+        "https://qdlaoshan.cn/Jing-season.html",
+        "https://qdlaoshan.cn/Jing-info-jid-510.html",
+        "https://qdlaoshan.cn/Jing-info-jid-509.html",
+        "https://qdlaoshan.cn/Jing-info-jid-490.html",
+        "https://qdlaoshan.cn/Jing-info-jid-508.html",
+        "https://qdlaoshan.cn/Jing-info-jid-507.html",
+        "https://qdlaoshan.cn/Jing-info-jid-506.html",
+        "https://qdlaoshan.cn/Jing-info-jid-491.html",
+        "https://qdlaoshan.cn/Jing-info-jid-498.html",
+        "https://qdlaoshan.cn/Jing-info-jid-511.html",
+        "https://qdlaoshan.cn/Jing-info-jid-468.html",
+        "https://qdlaoshan.cn/Jing-info-jid-467.html",
+        "https://qdlaoshan.cn/Jing-info-jid-466.html",
+        "https://qdlaoshan.cn/Jing-info-jid-483.html",
+        "https://qdlaoshan.cn/Jing-info-jid-482.html",
+        "https://qdlaoshan.cn/Jing-info-jid-611.html",
+        "https://qdlaoshan.cn/Jing-info-jid-610.html",
+        "https://qdlaoshan.cn/News-info-nid-6589.html",
+        "https://qdlaoshan.cn/News-info-nid-6590.html",
+        "https://qdlaoshan.cn/News-info-nid-6587.html",
+        "https://qdlaoshan.cn/News-info-nid-6585.html",
+        "https://qdlaoshan.cn/News-info-nid-6584.html",
+        "https://qdlaoshan.cn/News-info-nid-6559.html",
+        "https://qdlaoshan.cn/News-info-nid-6575.html",
+        "https://qdlaoshan.cn/News-info-nid-6565.html",
+        "https://qdlaoshan.cn/News-info-nid-6583.html",
+        "https://qdlaoshan.cn/News-info-nid-6578.html",
+        "https://qdlaoshan.cn/News-info-nid-6576.html",
+        "https://qdlaoshan.cn/News-info-nid-6579.html",
+        "https://qdlaoshan.cn/News-info-nid-6582.html",
+        "https://qdlaoshan.cn/News-info-nid-6549.html",
+        "https://qdlaoshan.cn/News-info-nid-6545.html",
+        "https://qdlaoshan.cn/News-info-nid-6542.html"
+      ]
+    },
+    {
+      "site_id": "dazhong",
+      "name": "大众网青岛",
+      "pages_attempted": 60,
+      "listing_or_search_pages_read": 22,
+      "article_pages_actually_read": 37,
+      "articles_examined": 37,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 401,
+      "unique_video_addresses_extracted": 3,
+      "unique_video_addresses_matching_request": 1,
+      "pending_pages": 77,
+      "pending_paused_pages": 0,
+      "page_limit_reached": true,
+      "search_pages_opened": 20,
+      "visited_list_urls": [
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91",
+        "https://qingdao.dzwww.com/jcsp/",
+        "https://qingdao.dzwww.com/jcsp/default_1.htm",
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91",
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91",
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89",
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89",
+        "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1",
+        "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=2&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=3&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=2&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=3&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=4&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=5&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=6&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=2&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=3&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=4&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=5&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=6&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=8&site=qingdao"
+      ],
+      "visited_article_urls": [
+        "https://qingdao.dzwww.com/gjzzz/202505/t20250508_15902777.htm",
+        "https://qingdao.dzwww.com/lspd/lsyw/202611/t20261104_18268404.htm",
+        "https://qingdao.dzwww.com/gjzzz/202608/t20260807_18001157.htm",
+        "https://qingdao.dzwww.com/gjzzz/202607/t20260722_17954206.htm",
+        "https://qingdao.dzwww.com/gjzzz/202606/t20260622_17859474.htm",
+        "https://qingdao.dzwww.com/gjzzz/202605/t20260523_17764129.htm",
+        "https://qingdao.dzwww.com/gjzzz/202609/t20260906_18089009.htm",
+        "https://qingdao.dzwww.com/gjzzz/202609/t20260908_18094100.htm",
+        "https://qingdao.dzwww.com/gjzzz/202611/t20261105_18274893.htm",
+        "https://qingdao.dzwww.com/fch/202611/t20261105_18272704.htm",
+        "https://qingdao.dzwww.com/lspd/lsyw/201906/t20190625_16966987.htm",
+        "https://qingdao.dzwww.com/gjzzz/202009/t20200926_6695246.htm",
+        "https://qingdao.dzwww.com/gjzzz/202611/t20261127_18339261.htm",
+        "https://qingdao.dzwww.com/qingdaonews/202611/t20261127_18339262.htm",
+        "https://qingdao.dzwww.com/gjzzz/202404/t20240420_14033266.htm",
+        "https://qingdao.dzwww.com/gjzzz/202404/t20240422_14041939.htm",
+        "https://qingdao.dzwww.com/qingdaonews/202409/t20240923_14843755.htm",
+        "https://qingdao.dzwww.com/gjzzz/202009/t20200924_6675813.htm",
+        "https://qingdao.dzwww.com/gjzzz/202209/t20220909_10793514.htm",
+        "https://qingdao.dzwww.com/gjzzz/202308/t20230823_12599648.htm",
+        "https://qingdao.dzwww.com/tour/gnxw/202004/t20200428_17337755.htm",
+        "https://qingdao.dzwww.com/tour/lyzx/201909/t20190927_17114701.htm",
+        "https://qingdao.dzwww.com/lspd/lsyw/201905/t20190518_16915974.htm",
+        "https://qingdao.dzwww.com/qingdaonews/202307/t20230722_12416140.htm",
+        "https://qingdao.dzwww.com/qingdaonews/202602/t20260225_17476937.htm",
+        "https://qingdao.dzwww.com/qdnxw/202602/t20260203_17391611.htm",
+        "https://qingdao.dzwww.com/gjzzz/202506/t20250601_16011108.htm",
+        "https://qingdao.dzwww.com/gjzzz/202505/t20250519_15951798.htm",
+        "https://qingdao.dzwww.com/gjzzz/202503/t20250317_15669094.htm",
+        "https://qingdao.dzwww.com/gjzzz/202501/t20250126_15447141.htm",
+        "https://qingdao.dzwww.com/gjzzz/202407/t20240712_14483806.htm",
+        "https://qingdao.dzwww.com/qingdaonews/202501/t20250121_15424827.htm",
+        "https://qingdao.dzwww.com/gjzzz/202405/t20240519_14190414.htm",
+        "https://qingdao.dzwww.com/qdws/202003/t20200326_17316762.htm",
+        "https://qingdao.dzwww.com/lspd/lsyw/201911/t20191123_17184822.htm",
+        "https://qingdao.dzwww.com/gjzzz/202603/t20260311_17530071.htm",
+        "https://qingdao.dzwww.com/gjzzz/202308/t20230803_12495192.htm"
+      ]
+    },
+    {
+      "site_id": "gov",
+      "name": "青岛市人民政府",
+      "pages_attempted": 1,
+      "listing_or_search_pages_read": 0,
+      "article_pages_actually_read": 0,
+      "articles_examined": 0,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 0,
+      "unique_video_addresses_extracted": 0,
+      "unique_video_addresses_matching_request": 0,
+      "pending_pages": 0,
+      "pending_paused_pages": 0,
+      "page_limit_reached": false,
+      "search_pages_opened": 0,
+      "visited_list_urls": [],
+      "visited_article_urls": []
+    },
+    {
+      "site_id": "tourism",
+      "name": "青岛市文化和旅游局",
+      "pages_attempted": 38,
+      "listing_or_search_pages_read": 21,
+      "article_pages_actually_read": 16,
+      "articles_examined": 16,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 235,
+      "unique_video_addresses_extracted": 0,
+      "unique_video_addresses_matching_request": 0,
+      "pending_pages": 0,
+      "pending_paused_pages": 0,
+      "page_limit_reached": false,
+      "search_pages_opened": 0,
+      "visited_list_urls": [
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=1",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=2",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=3",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=4",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=5",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=6",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=7",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=8",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=9",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=10",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=11",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=12",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=13",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=14",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=15",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=16",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=17",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=18",
+        "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=19",
+        "http://whlyj.qingdao.gov.cn/wlzy/index.shtml"
+      ],
+      "visited_article_urls": [
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261001_10746261.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202609/t20260918_10734504.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202609/t20260918_10734503.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202608/t20260826_10713723.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202607/t20260727_10686540.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261002_10746327.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+        "http://whlyj.qingdao.gov.cn/hydt/202611/t20261126_10786349.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779699.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772159.shtml",
+        "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261022_10759292.shtml"
+      ]
+    },
+    {
+      "site_id": "qingdaonews",
+      "name": "青岛新闻网",
+      "pages_attempted": 26,
+      "listing_or_search_pages_read": 10,
+      "article_pages_actually_read": 15,
+      "articles_examined": 15,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 771,
+      "unique_video_addresses_extracted": 11,
+      "unique_video_addresses_matching_request": 1,
+      "pending_pages": 0,
+      "pending_paused_pages": 0,
+      "page_limit_reached": false,
+      "search_pages_opened": 0,
+      "visited_list_urls": [
+        "https://www.qingdaonews.com/node/node_146133.htm",
+        "https://www.qingdaonews.com/node/node_146133_2.htm",
+        "https://www.qingdaonews.com/node/node_146133_3.htm",
+        "https://www.qingdaonews.com/node/node_146133_4.htm",
+        "https://www.qingdaonews.com/node/node_146133_5.htm",
+        "https://www.qingdaonews.com/node/node_146133_6.htm",
+        "https://www.qingdaonews.com/node/node_146133_7.htm",
+        "https://www.qingdaonews.com/node/node_146133_8.htm",
+        "https://www.qingdaonews.com/node/node_146133_9.htm",
+        "https://www.qingdaonews.com/node/node_146133_10.htm"
+      ],
+      "visited_article_urls": [
+        "https://www.qingdaonews.com/content/2025-03/13/content_23647646.htm",
+        "https://news.qingdaonews.com/content/2024-03/07/content_23546979.htm",
+        "https://news.qingdaonews.com/qingdao/2023-11/30/content_23515031.htm",
+        "https://www.qingdaonews.com/content/2025-03/21/content_23649582.htm",
+        "https://www.qingdaonews.com/content/2025-01/17/content_23635641.htm",
+        "https://www.qingdaonews.com/content/2025-01/13/content_23634664.htm",
+        "https://news.qingdaonews.com/qingdao/2025-01/13/content_23634540.htm",
+        "https://www.qingdaonews.com/content/2024-12/25/content_23630562.htm",
+        "https://www.qingdaonews.com/content/2024-12/23/content_23630022.htm",
+        "https://www.qingdaonews.com/content/2024-12/23/content_23630021.htm",
+        "https://news.qingdaonews.com/qingdao/2025-01/13/content_23634567.htm",
+        "https://www.qingdaonews.com/content/2024-12/09/content_23626297.htm",
+        "https://www.qingdaonews.com/content/2024-11/28/content_23623690.htm",
+        "https://www.qingdaonews.com/content/2024-11/05/content_23617892.htm",
+        "https://www.qingdaonews.com/content/2024-10/24/content_23614785.htm"
+      ]
+    },
+    {
+      "site_id": "natural_resources",
+      "name": "青岛市自然资源和规划局",
+      "pages_attempted": 1,
+      "listing_or_search_pages_read": 0,
+      "article_pages_actually_read": 0,
+      "articles_examined": 0,
+      "article_bodies_not_recognized": 0,
+      "article_links_rejected_by_title": 71,
+      "unique_video_addresses_extracted": 0,
+      "unique_video_addresses_matching_request": 0,
+      "pending_pages": 0,
+      "pending_paused_pages": 0,
+      "page_limit_reached": false,
+      "search_pages_opened": 0,
+      "visited_list_urls": [],
+      "visited_article_urls": []
+    }
+  ],
+  "coverage_gaps": [
+    "青岛崂山风景名胜区达到每站页数上限，尚有16个页面未浏览，其中视频路线0个",
+    "大众网青岛达到每站页数上限，尚有77个页面未浏览，其中视频路线0个",
+    "青岛市人民政府访问受阻，本轮未形成有效发现覆盖"
+  ],
+  "pending_candidates_by_site": {
+    "laoshan_scenic": [
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6551.html",
+        "title": "跟着诗词游崂山丨“福寿仰口·诗叙团圆”主题游线",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6550.html",
+        "title": "跟着诗词游崂山丨“华严禅境·祈福如愿”主题游线",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6548.html",
+        "title": "跟着诗词游崂山丨“太清水月·寻诗问道”主题游线",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6547.html",
+        "title": "跟着诗词游崂山丨“巨峰揽胜·诗咏崂顶”主题游线",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6546.html",
+        "title": "跟着摩崖石刻游崂山｜眠龙石",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6544.html",
+        "title": "崂山奇闻录丨梳洗楼的来历",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6543.html",
+        "title": "珍奇植物在崂山丨山野寻柘，藏在草木间的制弓染袍智慧",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-index-s1-2-p-4.html",
+        "title": "栏目/搜索翻页：4",
+        "site_id": "laoshan_scenic",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//qdlaoshan.cn/News-index-s1-2.html",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-index-s1-2-p-5.html",
+        "title": "栏目/搜索翻页：5",
+        "site_id": "laoshan_scenic",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//qdlaoshan.cn/News-index-s1-2.html",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-index-s1-2-p-1.html",
+        "title": "栏目/搜索翻页：1",
+        "site_id": "laoshan_scenic",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//qdlaoshan.cn/News-index-s1-2.html",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-info-nid-6581.html",
+        "title": "关于二龙山景区铁索桥安全整治期间部分游步道临时封闭的公告",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 2,
+        "depth": 1,
+        "reason": "主题：山景",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/Jing-info-jid-775.html",
+        "title": "二龙山景区",
+        "site_id": "laoshan_scenic",
+        "kind": "article",
+        "score": 2,
+        "depth": 2,
+        "reason": "主题：山景",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/Index-daolan.html",
+        "title": "景区导览图",
+        "site_id": "laoshan_scenic",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/Index-zhihui.html",
+        "title": "景区地图",
+        "site_id": "laoshan_scenic",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/Index-yuyue-jq-2.html",
+        "title": "二龙山景区",
+        "site_id": "laoshan_scenic",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qdlaoshan.cn/News-index-s1-1.html",
+        "title": "景区公告",
+        "site_id": "laoshan_scenic",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      }
+    ],
+    "dazhong": [
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202309/t20230930_12864479.htm",
+        "title": "裸眼3D短片FORESEE《预见》在 崂 山 区“山海之窗”3D大屏上映",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 106,
+        "depth": 3,
+        "reason": "对象：崂山；主题：山海",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=8&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=9&site=qingdao",
+        "title": "栏目/搜索翻页：9",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/zfpd/flfw/202603/t20260303_17502320.htm",
+        "title": "青岛市 崂 山 区：弘扬见义勇为精神 打造“大义 崂 山 ”品牌",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202508/t20250818_16356205.htm",
+        "title": "第35届青岛国际啤酒节 崂 山 会场圆满闭幕",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=3&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=10&site=qingdao",
+        "title": "栏目/搜索翻页：10",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202407/t20240720_14524548.htm",
+        "title": "第34届青岛国际啤酒节 崂 山 会场盛大启幕",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=5&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202407/t20240719_14522267.htm",
+        "title": "缤纷演艺亮点纷呈 青岛国际啤酒节 崂 山 会场等你来嗨",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=5&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=2&site=qingdao",
+        "title": "栏目/搜索翻页：2",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/gjzzz/202403/t20240320_13860022.htm",
+        "title": "驻守在 崂 山 脚下的靓丽“枫警” 崂 山 公安分局北宅派出所积极创建新时代“枫桥式派出所”",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202403/t20240320_13860021.htm",
+        "title": "驻守在 崂 山 脚下的靓丽“枫警” 崂 山 公安分局北宅派出所积极创建新时代“枫桥式派出所”",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=3&site=qingdao",
+        "title": "栏目/搜索翻页：3",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/gjzzz/202307/t20230713_12342787.htm",
+        "title": "崂 山 卫生监督：让行政执法既有力度更有温度",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 100,
+        "depth": 3,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=8&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/lspd",
+        "title": "崂山",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 100,
+        "depth": 1,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=4&site=qingdao",
+        "title": "栏目/搜索翻页：4",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/laoshan/LsNews/",
+        "title": "崂山",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 100,
+        "depth": 1,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qingdao.dzwww.com/lspd/lsyw/",
+        "title": "崂山要闻",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 100,
+        "depth": 2,
+        "reason": "对象：崂山",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=5&site=qingdao",
+        "title": "栏目/搜索翻页：5",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qiche/qcxw/202303/t20230313_11539696.htm",
+        "title": "狗品类家族再进化，哈弗二代大狗青岛潮野上市，售价16.28万元-17.58万元",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/gjzzz/202303/t20230313_11539509.htm",
+        "title": "狗品类家族再进化，哈弗二代大狗青岛潮野上市，售价16.28万元-17.58万元",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=6&site=qingdao",
+        "title": "栏目/搜索翻页：6",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202605/t20260509_17716561.htm",
+        "title": "青岛城阳惜福镇“百果百福”乡村振兴片区：樱桃采摘的甜蜜经济谱写乡村振兴新图景",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202605/t20260502_17696905.htm",
+        "title": "每日限流200人！青岛小管岛正式开放，海上桃源成五一“松弛感”首选",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=7&site=qingdao",
+        "title": "栏目/搜索翻页：7",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202611/t20261123_18324384.htm",
+        "title": "青评果|让城市资源转化为全域旅游体验，青岛文旅打开发展新空间",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qdws/202610/t20261030_18254352.htm",
+        "title": "双匠和鸣，逐光而行｜城投&越秀，以生活节擘画青岛理想人居新图景",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=8&site=qingdao",
+        "title": "栏目/搜索翻页：8",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202610/t20261022_18229311.htm",
+        "title": "城投&越秀｜10月24日，全城寻找500位追日者，赴一场落日之约",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 2,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202205/t20220524_10284633.htm",
+        "title": "青岛西海岸新区： “全域文旅”释放城市活力",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=9&site=qingdao",
+        "title": "栏目/搜索翻页：9",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202112/t20211222_9596680.htm",
+        "title": "以青岛故事感知时代脉搏！2021年青岛市导游大赛收官",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202110/t20211019_9309596.htm",
+        "title": "青岛沿黄流域推介万里行走进兰州",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光&ref=10&site=qingdao",
+        "title": "栏目/搜索翻页：10",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/sx/201905/t20190504_16899574.htm",
+        "title": "山东移动完成全球首次全程移动状态下马拉松5G直播",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=6&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风光 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202604/t20260401_17598592.htm",
+        "title": "青岛乡村游踩线首发 绘就乡村振兴新画卷",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=2&site=qingdao",
+        "title": "栏目/搜索翻页：2",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202512/t20251231_17253273.htm",
+        "title": "海誓山盟筑浪漫 甜蜜赋能启新程——2026青岛市首届甜蜜经济主题月启幕",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202511/t20251128_17111681.htm",
+        "title": "四城联动破界 冬季旅游惠民 “冬游胶东”新闻发布会公布跨区域文旅合作创新举措",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=2&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=3&site=qingdao",
+        "title": "栏目/搜索翻页：3",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/pdpd/zxyw/202511/t20251128_17111776.htm",
+        "title": "四城联动破界 冬季旅游惠民 “冬游胶东”新闻发布会公布跨区域文旅合作创新举措",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=3&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202411/t20241115_15109638.htm",
+        "title": "冬季经济开“燃”！延吉旅游推介会在青岛举行",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=4&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=4&site=qingdao",
+        "title": "栏目/搜索翻页：4",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/gjzzz/202411/t20241115_15109328.htm",
+        "title": "冬季经济开“燃”！延吉旅游推介会在青岛举行",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=4&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202403/t20240322_13873934.htm",
+        "title": "青岛庭院经济：“方寸地”变身“致富园”",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=5&site=qingdao",
+        "title": "栏目/搜索翻页：5",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/gjzzz/202312/t20231229_13428419.htm",
+        "title": "写在绿水青山间的答卷：青岛市即墨区加快生态文明建设步伐 绿色高质量发展底色更亮 成色更足",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 31,
+        "depth": 3,
+        "reason": "搜索结果摘要有对象及主题线索，留待独立文章正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=6&site=qingdao",
+        "title": "栏目/搜索翻页：6",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=7&site=qingdao",
+        "title": "栏目/搜索翻页：7",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=8&site=qingdao",
+        "title": "栏目/搜索翻页：8",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=9&site=qingdao",
+        "title": "栏目/搜索翻页：9",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光&ref=10&site=qingdao",
+        "title": "栏目/搜索翻页：10",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=2&site=qingdao",
+        "title": "栏目/搜索翻页：2",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=3&site=qingdao",
+        "title": "栏目/搜索翻页：3",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=4&site=qingdao",
+        "title": "栏目/搜索翻页：4",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=5&site=qingdao",
+        "title": "栏目/搜索翻页：5",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=6&site=qingdao",
+        "title": "栏目/搜索翻页：6",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=7&site=qingdao",
+        "title": "栏目/搜索翻页：7",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=8&site=qingdao",
+        "title": "栏目/搜索翻页：8",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=9&site=qingdao",
+        "title": "栏目/搜索翻页：9",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山&ref=10&site=qingdao",
+        "title": "栏目/搜索翻页：10",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 2,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 自然风光 视频&ref=1&site=qingdao",
+        "title": "栏目/搜索翻页：1",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E8%87%AA%E7%84%B6%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 自然风光 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=1&site=qingdao",
+        "title": "栏目/搜索翻页：1",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风光 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=1&site=qingdao",
+        "title": "栏目/搜索翻页：1",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=11&site=qingdao",
+        "title": "栏目/搜索翻页：11",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=12&site=qingdao",
+        "title": "栏目/搜索翻页：12",
+        "site_id": "dazhong",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 3,
+        "reason": "页面实际提供的翻页链接",
+        "branch": "//so.dzwww.com/df/?query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E6%99%AF+%E8%A7%86%E9%A2%91&site=qingdao",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/tour/202606/t20260629_17881212.htm",
+        "title": "来青岛奥帆必打卡！藏在天台的法式海景餐吧 La Vue 乐景，包揽整片浮山湾浪漫",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 2,
+        "depth": 1,
+        "reason": "主题：海景",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qingdao.dzwww.com/wzqd/202607/t20260723_17956128.htm",
+        "title": "参观海军博物馆需要预约吗？具体怎么操作？",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 2,
+        "depth": 1,
+        "reason": "主题：观海",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://qingdao.dzwww.com/tour/",
+        "title": "旅游",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://qingdao.dzwww.com/meishi/",
+        "title": "美食",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://qingdao.dzwww.com/hd/",
+        "title": "西海岸",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://qingdao.dzwww.com/wzqd/",
+        "title": "文旅资讯",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qingdao.dzwww.com/tour/lyzx/",
+        "title": "旅游资讯",
+        "site_id": "dazhong",
+        "kind": "column",
+        "score": 2,
+        "depth": 4,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qingdao.dzwww.com/sytp/qhpic/202611/t20261124_18327975.htm",
+        "title": "山海之间，尊崇如潮——青岛推动退役军人工作高质量发展综述",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 1,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202610/t20261009_18186792.htm",
+        "title": "山海为幕，品质作答！青岛国信会展酒店公司演绎假日消费活力“三重奏”",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 2,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89+%E8%A7%86%E9%A2%91",
+        "video_route": "",
+        "search_query": "崂山 风光 视频"
+      },
+      {
+        "url": "https://qingdao.dzwww.com/qingdaonews/202610/t20261029_18251383.htm",
+        "title": "2026承德秋冬文旅推介会走进青岛，山海携手共拓冬游市场",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 2,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?site=qingdao&query=%E5%B4%82%E5%B1%B1+%E9%A3%8E%E5%85%89",
+        "video_route": "",
+        "search_query": "崂山 风光"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/sytp/qhpic/202303/t20230326_11606908.htm",
+        "title": "青岛“国风”城市宣传片《山海诗韵》震撼发布 全网播放量已超五千万",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 3,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=3&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风光 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/qingdaonews/202303/t20230326_11606892.htm",
+        "title": "青岛“国风”城市宣传片《山海诗韵》震撼发布 全网播放量已超五千万",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 3,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风光 视频&ref=3&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风光 视频"
+      },
+      {
+        "url": "http://qingdao.dzwww.com/gjzzz/202401/t20240109_13477397.htm",
+        "title": "青岛：践行文化“两创” 文润山海扬今声",
+        "site_id": "dazhong",
+        "kind": "article",
+        "score": 1,
+        "depth": 3,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "https://so.dzwww.com/df/?query=崂山 风景 视频&ref=7&site=qingdao",
+        "video_route": "",
+        "search_query": "崂山 风景 视频"
+      }
+    ],
+    "gov": [],
+    "tourism": [],
+    "qingdaonews": [],
+    "natural_resources": []
+  },
+  "failure_count": 74,
+  "failures": [
+    {
+      "url": "https://www.qingdao.gov.cn/",
+      "title": "青岛市人民政府首页",
+      "reason": "站点访问规则暂时无法确认：读取失败/超时：www.qingdao.gov.cn（SSLError）"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Video-info-vid-21.html",
+      "title": "《崂山传奇——仙山寻踪》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Video-info-vid-22.html",
+      "title": "《崂山传奇——大道千秋》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Video-info-vid-23.html",
+      "title": "《崂山传奇——文山墨海》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/lspd/lsyw/202611/t20261104_18268404.htm",
+      "title": "青岛崂山：打通转化快车道 让科创成果从实验室走向生产线",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202607/t20260722_17954206.htm",
+      "title": "山海为幕织锦绣，文旅融合势如虹 ——青岛崂山区跻身旅游传播力综合实力全国十强",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+      "title": "山海风光惊艳海外视野！泰国文旅达人走进青岛 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+      "title": "青岛再登央视！朱迅、六小龄童都来崂山“打卡”→ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://news.qingdaonews.com/qingdao/2023-11/30/content_23515031.htm",
+      "title": "青岛这里藏着一处“赏枫看红叶”绝佳地",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Video-info-vid-24.html",
+      "title": "《崂山传奇——天地因缘》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Video-info-vid-25.html",
+      "title": "《崂山传奇——武乐传承》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6594.html",
+      "title": "跟着摩崖石刻游崂山｜华盖迎宾",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202605/t20260523_17764129.htm",
+      "title": "崂山区重磅发布“科境崂山·漫游未来”十大实景 打造科创文旅融合新地标",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202609/t20260906_18089009.htm",
+      "title": "绿茵聚力为崂山而战！崂山港帆足球队征战青岛城市足球争霸赛面向社会开放赛事赞助合作",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2025-03/21/content_23649582.htm",
+      "title": "青岛西海岸新区：春游藏马 风光无限",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6592.html",
+      "title": "跟着象形石游崂山｜飞凤崖",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-index-s1-1.html",
+      "reason": "该栏目连续多页没有新的相关文章，停止翻页"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2025-01/17/content_23635641.htm",
+      "title": "青岛平度市旧店镇：走进九里夼村 邂逅绝美冰瀑",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2025-01/13/content_23634664.htm",
+      "title": "青岛市即墨区：瑞雪映古城",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://news.qingdaonews.com/qingdao/2025-01/13/content_23634540.htm",
+      "title": "地震无情人有情 跨越山海青岛情！青岛援藏组协调捐款捐物支援西藏定日抗震救灾",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-12/25/content_23630562.htm",
+      "title": "青岛西海岸新区：乐享冰雪魅力 点燃运动激情",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-12/23/content_23630022.htm",
+      "title": "青岛明月·山海间：国潮盛典 喜迎新年",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Index-traffic.html",
+      "reason": "该栏目连续多页没有新的相关文章，停止翻页"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-510.html",
+      "title": "崂山海蜇",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-509.html",
+      "title": "崂山海参",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202009/t20200926_6695246.htm",
+      "title": "“香饽饽”“争奇斗艳” 崂山王哥庄大馒头文化节启幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202608/t20260826_10713723.shtml",
+      "title": "游玩小贴士",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-12/23/content_23630021.htm",
+      "title": "青岛胶州市洋河镇：山间迎初雪 美如水墨画",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://news.qingdaonews.com/qingdao/2025-01/13/content_23634567.htm",
+      "title": "“丰年”回瞰，青岛演唱会风景独好！2025年如何满足新期待？",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-12/09/content_23626297.htm",
+      "title": "青岛市城阳区：节气文化进校园——大雪",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-11/28/content_23623690.htm",
+      "title": "初雪来了 用AI给青岛换装",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-11/05/content_23617892.htm",
+      "title": "青岛莱西市：一路奔跑 一路风景 带你领略5000名跑者的“莱马”精彩时刻",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-490.html",
+      "title": "崂山绿茶",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-508.html",
+      "title": "崂山鲍鱼",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-507.html",
+      "title": "崂山拳头菜",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-506.html",
+      "title": "崂山金钩海米",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-491.html",
+      "title": "崂山樱桃",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202607/t20260727_10686540.shtml",
+      "title": "人“鼓”了，全城狂欢！不止西海岸、崂山、老城会场，还有……精彩持续！ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=19",
+      "reason": "该栏目连续多页没有新的相关文章，停止翻页"
+    },
+    {
+      "url": "https://www.qingdaonews.com/content/2024-10/24/content_23614785.htm",
+      "title": "青岛市即墨区：生态水库 景色如画",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-498.html",
+      "title": "崂山绿茶",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-511.html",
+      "title": "崂山红茶",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-468.html",
+      "title": "崂山矿泉水",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-467.html",
+      "title": "崂山可乐",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-466.html",
+      "title": "崂山白花蛇草水",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202009/t20200924_6675813.htm",
+      "title": "崂山：科技+田园=九省媒体走进特锐德和标山田园综合体",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202308/t20230823_12599648.htm",
+      "title": "“百年烟火气 醉享王哥庄” 第33届青岛国际啤酒节（崂山）王哥庄分会场闭幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261002_10746327.shtml",
+      "title": "文化快闪＋非遗大展！国庆来青岛，山海间邂逅文化盛宴 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+      "title": "今天，在青岛正式启动！万鸥赴山海，超多玩法等你解锁→ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/hydt/202611/t20261126_10786349.shtml",
+      "title": "“海洋温泉季”来了！来青岛泡汤、滑雪、访古城……超多玩法→ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+      "title": "收藏！橘子海、高空观景台、沿海公路……青岛宝藏日落机位一次集齐 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-483.html",
+      "title": "崂山关爷脸杏",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-482.html",
+      "title": "崂山樱桃",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/Jing-info-jid-611.html",
+      "title": "秋韵崂山",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/qingdaonews/202307/t20230722_12416140.htm",
+      "title": "1000架无人机灯光创意秀点亮崂山之夜”，第33届青岛国际啤酒节(崂山)盛大启幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779699.shtml",
+      "title": "山海康养，旅居青岛！2026青岛市旅居康养消费月正式启幕 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772159.shtml",
+      "title": "收藏！青岛“芦荻飞雪”打卡地图，随手一拍都是氛围感 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261022_10759292.shtml",
+      "title": "送船票！来青岛看“醉”美橘子海，收藏日落→ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6587.html",
+      "title": "珍奇植物在崂山丨垂丝卫矛：深秋山间那一抹悬垂的红",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/qdnxw/202602/t20260203_17391611.htm",
+      "title": "山海之间铸平安!青岛崂山旅游警务守护百年大集“烟火气”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6584.html",
+      "title": "跟着象形石游崂山｜神龟探海",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6559.html",
+      "title": "关于国庆旅游高峰期崂山风景区旅游专用路仰口至流清段通行管控的通告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6575.html",
+      "title": "崂山风景区出游必备停车指南！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202505/t20250519_15951798.htm",
+      "title": "崂山风景区在“5·19”中国旅游日和民法典宣传月掀起法治宣传热潮",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202503/t20250317_15669094.htm",
+      "title": "崂山区三个应用场景获评省级公共视频智能应用示范案例",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202501/t20250126_15447141.htm",
+      "title": "图书馆里过大年 | 崂山区图书馆举办 “新春韵 书香浓”迎新春年俗文化市集",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6565.html",
+      "title": "先预约再出行丨崂山风景区出游提示（附预约指南)",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6578.html",
+      "title": "好山好水又好客，崂山欢迎您再来！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202407/t20240712_14483806.htm",
+      "title": "规范商业经营 打造“美丽崂山” ——全域旅游暨崂山风景区商业运营管理工作会召开",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/qingdaonews/202501/t20250121_15424827.htm",
+      "title": "图书馆里过大年 崂山区图书馆举办 “新春韵 书香浓” 迎新春年俗文化市集",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202405/t20240519_14190414.htm",
+      "title": "畅游中国 幸福生活——崂山风景区“5·19”中国旅游日和民法典宣传月掀起法治宣传热潮",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qdlaoshan.cn/News-info-nid-6545.html",
+      "title": "崂山区首批约500余家经营业户签订《崂山区旅游沿线经营业户文明公约》",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202603/t20260311_17530071.htm",
+      "title": "投稿截止到本月底！青岛市崂山区第三届文创设计大赛征集火热进行中！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://qingdao.dzwww.com/gjzzz/202308/t20230803_12495192.htm",
+      "title": "青岛市崂山区：文明旅游新风尚让风景更走心",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    }
+  ],
+  "site_diagnostics": [
+    {
+      "site_id": "laoshan_scenic",
+      "name": "青岛崂山风景名胜区",
+      "url": "https://qdlaoshan.cn/",
+      "status": "reachable",
+      "pages_read": 60,
+      "page_failures": 0,
+      "error_samples": []
+    },
+    {
+      "site_id": "dazhong",
+      "name": "大众网青岛",
+      "url": "https://qingdao.dzwww.com/",
+      "status": "reachable",
+      "pages_read": 60,
+      "page_failures": 0,
+      "error_samples": []
+    },
+    {
+      "site_id": "gov",
+      "name": "青岛市人民政府",
+      "url": "https://www.qingdao.gov.cn/",
+      "status": "unavailable",
+      "pages_read": 0,
+      "page_failures": 1,
+      "error_samples": [
+        {
+          "url": "https://www.qingdao.gov.cn/",
+          "reason": "站点访问规则暂时无法确认：读取失败/超时：www.qingdao.gov.cn（SSLError）"
+        }
+      ]
+    },
+    {
+      "site_id": "tourism",
+      "name": "青岛市文化和旅游局",
+      "url": "http://whlyj.qingdao.gov.cn/",
+      "status": "reachable",
+      "pages_read": 38,
+      "page_failures": 0,
+      "error_samples": []
+    },
+    {
+      "site_id": "qingdaonews",
+      "name": "青岛新闻网",
+      "url": "https://www.qingdaonews.com/",
+      "status": "reachable",
+      "pages_read": 26,
+      "page_failures": 0,
+      "error_samples": []
+    },
+    {
+      "site_id": "natural_resources",
+      "name": "青岛市自然资源和规划局",
+      "url": "http://zrzygh.qingdao.gov.cn/",
+      "status": "reachable",
+      "pages_read": 1,
+      "page_failures": 0,
+      "error_samples": []
+    }
+  ],
+  "report_directory": "C:\\Users\\东方\\Desktop\\culture2\\validation_reports\\video_coverage_20261129_142735_8077fb"
+}

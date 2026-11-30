@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 from pathlib import Path
 from typing import Any, Callable
 
@@ -190,11 +191,18 @@ def generate_adaptations(
     research: dict[str, Any],
     evaluated: dict[str, Any],
     model_call: Callable[[str], dict[str, Any] | str],
+    *, on_progress=None,
 ) -> dict[str, Any]:
     """Generate adaptations using a callable that accepts a prompt and returns JSON."""
+    progress = on_progress or (lambda message: None)
+    progress("正在校验已选脚本并准备三个平台的适配请求")
     prompt, script, candidate_id, context = build_prompt(research, evaluated)
+    progress("平台适配请求已准备，正在等待模型响应")
     result = _decode_model_result(model_call(prompt))
-    return _assemble_output(result, script, candidate_id, context)
+    progress("模型回复已接收，正在校验平台字段、分镜和素材引用")
+    output = _assemble_output(result, script, candidate_id, context)
+    progress("三个平台的适配结果已校验完成")
+    return output
 
 
 def run_from_files(
@@ -214,7 +222,7 @@ def run_from_files(
     return result
 
 
-def create_dashscope_model_call() -> Callable[[str], str]:
+def create_dashscope_model_call(*, on_progress=None) -> Callable[[str], str]:
     """Create a streaming Qwen model call using the supplied DashScope endpoint."""
     api_key = os.getenv("DASHSCOPE_API_KEY")
     _require(bool(api_key), "请先设置 DASHSCOPE_API_KEY 环境变量")
@@ -224,26 +232,52 @@ def create_dashscope_model_call() -> Callable[[str], str]:
     except ImportError as exc:
         raise RuntimeError("缺少 openai Python SDK，请在 PyCharm 使用的解释器中安装 openai") from exc
 
-    client = OpenAI(
-        api_key=api_key,
-        base_url="https://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
-    )
-
     def model_call(prompt: str) -> str:
-        completion = client.chat.completions.create(
-            model="qwen3.5-flash",
-            messages=[{"role": "user", "content": prompt}],
-            extra_body={"enable_thinking": True},
-            stream=True,
+        progress = on_progress or (lambda message: None)
+        client = OpenAI(
+            api_key=api_key,
+            base_url="https://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+            timeout=60.0, max_retries=0,
         )
-        content_parts = []
-        for chunk in completion:
-            if not chunk.choices:
-                continue
-            content = chunk.choices[0].delta.content
-            if content:
-                content_parts.append(content)
-        return "".join(content_parts)
+        completion = None
+        try:
+            progress("正在连接平台适配模型，单次读取等待上限60秒，不自动重试")
+            completion = client.chat.completions.create(
+                model="qwen3.5-flash",
+                messages=[{"role": "user", "content": prompt}],
+                extra_body={"enable_thinking": True},
+                stream=True,
+            )
+            content_parts = []
+            answer_chars = 0
+            last_progress = None
+            for chunk in completion:
+                if not chunk.choices:
+                    continue
+                delta = chunk.choices[0].delta
+                content = getattr(delta, "content", None)
+                if content:
+                    content_parts.append(content)
+                    answer_chars += len(content)
+                now = time.monotonic()
+                if last_progress is None or now-last_progress >= 2:
+                    if answer_chars:
+                        progress(f"平台适配模型正在返回正文，已接收 {answer_chars} 字符")
+                    elif getattr(delta, "reasoning_content", None):
+                        progress("平台适配模型正在处理请求，尚未返回正文")
+                    else:
+                        progress("已连接平台适配模型，等待正文")
+                    last_progress = now
+            _require(bool(content_parts), "平台适配模型没有返回正文，未使用默认结果替代")
+            return "".join(content_parts)
+        except Exception as exc:
+            if type(exc).__name__ in {"APITimeoutError", "ReadTimeout", "ConnectTimeout"}:
+                raise TimeoutError("平台适配模型响应超时，未自动重试；已选脚本仍保留") from exc
+            raise
+        finally:
+            if completion is not None:
+                completion.close()
+            client.close()
 
     return model_call
 

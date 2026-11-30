@@ -7,6 +7,25 @@ from culture.types import Budget
 
 
 class CollectionConfigTests(unittest.TestCase):
+    def test_city_sources_and_delivery_are_separate(self):
+        sites = config.sites_for_city("青岛")
+        self.assertEqual(len(sites), 6)
+        self.assertEqual({site["id"] for site in sites},
+                         {"laoshan_scenic", "dazhong", "gov", "tourism", "qingdaonews",
+                          "natural_resources"})
+        self.assertEqual(config.output_dir_for_city("青岛"), config.ROOT / "data" / "青岛")
+        self.assertEqual(config.output_dir_for_city("聊城"), config.OUTPUT_DIR)
+        tourism = next(site for site in sites if site["id"] == "tourism")
+        self.assertIn("http://whlyj.qingdao.gov.cn/wlzx/index.shtml", tourism["entry_urls"])
+        scenic = next(site for site in sites if site["id"] == "laoshan_scenic")
+        self.assertIn("https://qdlaoshan.cn/News-index-s1-2.html", scenic["entry_urls"])
+        self.assertEqual(len(scenic["media_page_urls"]), 4)
+        self.assertIn("qdlaoshan.cn", scenic["hosts"])
+        gov = next(site for site in sites if site["id"] == "gov")
+        self.assertEqual(urlsplit(gov["url"]).scheme, "https")
+        with self.assertRaises(ValueError):
+            config.sites_for_city("济南")
+
     def test_seven_unique_sites_include_all_four_requested_sources(self):
         sites = config.OFFICIAL_SITES
         self.assertEqual(len(sites), 7)

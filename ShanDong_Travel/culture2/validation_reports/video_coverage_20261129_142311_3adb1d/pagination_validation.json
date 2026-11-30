@@ -1,0 +1,41 @@
+{
+  "scope": "Only configured Qingdao Municipal Culture and Tourism Bureau source",
+  "configured_entry": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+  "list_pages_read": 5,
+  "list_page_urls": [
+    "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+    "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=1",
+    "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=2",
+    "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=3",
+    "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=4"
+  ],
+  "new_article_links_discovered": 10,
+  "article_pages_actually_read": 4,
+  "article_urls_actually_read": [
+    "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+    "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+    "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+    "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml"
+  ],
+  "unique_video_candidates_extracted": 0,
+  "article_body_recognition_failures": 0,
+  "network_requests": 11,
+  "pages_total": 10,
+  "elapsed_seconds": 4.4,
+  "limits": {
+    "pages": 10,
+    "requests": 40,
+    "seconds": 180
+  },
+  "model_calls": 0,
+  "media_download_bytes": 0,
+  "media_requests": 0,
+  "formal_delivery_hashes_unchanged": true,
+  "webclient_robots_state": "robots_unavailable_4xx_allow_per_project_policy",
+  "robots_checked_by_webclient": true,
+  "robots_allows_configured_entry": null,
+  "robots_unavailable_policy": "WebClient policy; no bypass was added",
+  "stop_reason": "达到网页总额度 10；已发现0个去重视频地址，0个前置匹配；未执行下载或模型审核",
+  "coverage_status": "发现检查停止",
+  "directory": "C:\\Users\\东方\\Desktop\\culture2\\validation_reports\\video_coverage_20261129_142311_3adb1d"
+}

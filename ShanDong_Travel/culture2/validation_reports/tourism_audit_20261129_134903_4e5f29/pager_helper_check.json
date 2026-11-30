@@ -1,0 +1,9 @@
+{
+  "script_url": "http://whlyj.qingdao.gov.cn/images/pageTotalChangeInfo_newsList.js",
+  "referenced_by_saved_listing_html": true,
+  "attempted_once": true,
+  "result": "not_fetched",
+  "reason": "?????????????robots.txt ?? HTTP 502",
+  "script_or_json_data_requested": false,
+  "note": "?? WebClient ? robots ????????????? AJAX JSON/?????"
+}

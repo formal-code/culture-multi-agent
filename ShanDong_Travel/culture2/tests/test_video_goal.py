@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 import config
-from culture.collector import _collect_plan
+from culture.collector import _check_media, _collect_plan
 from culture.types import Budget, CollectionError, ModelUnavailable
 from culture.web import Response
 
@@ -104,7 +104,9 @@ class VideoGoalTests(unittest.TestCase):
         report, _, _ = self.run_fixture(("failed", "keep", "keep"), max_candidates=6)
         self.assertEqual(report["status"], "预算停止")
         self.assertEqual(report["candidates_attempted"], 6)
-        self.assertEqual(report["approved_counts"]["video"], 0)
+        # Mixed collection now yields after two image reviews, so this later
+        # video page gets a turn before the six-candidate cap is consumed.
+        self.assertEqual(report["approved_counts"]["video"], 2)
 
     def test_model_failure_saves_partial_assets(self):
         report, _, _ = self.run_fixture(("keep", "timeout"))
@@ -136,6 +138,57 @@ class VideoGoalTests(unittest.TestCase):
         self.assertEqual(report["status"], "采集完成")
         self.assertEqual(report["approved_counts"], {"total": 1, "image": 0, "video": 1})
         self.assertFalse(report["minimum_counts_enabled"])
+
+    def test_same_site_player_page_is_followed_but_external_embed_is_not(self):
+        site = {"id": "fixture", "name": "离线官网", "url": "https://example.org/",
+                "hosts": ["example.org"], "search_enabled": False}
+        article_url = "https://example.org/20261119/tower.html"
+        player_url = "https://example.org/player/clip.html"
+        external_url = "https://player.bilibili.com/player.html?bvid=fixture"
+        pages = {
+            site["url"]: "<a href='/20261119/tower.html'>光岳楼风光视频</a>",
+            article_url: """<h1>光岳楼风光视频</h1><div class='article-content'>
+                <p>聊城光岳楼山水风光介绍。</p>
+                <iframe id='video-player' src='/player/clip.html'></iframe>
+                <iframe src='https://player.bilibili.com/player.html?bvid=fixture'
+                        allowfullscreen></iframe></div>""",
+            player_url: "<video><source src='/media/clip.mp4' type='video/mp4'></video>",
+        }
+        plan = {"raw_request": "聊城光岳楼风光视频", "city": "聊城",
+                "targets": ["光岳楼"], "themes": ["风光"], "media_type": "video"}
+        budget = Budget(max_pages=10)
+        web, model = Mock(), Mock()
+        web.html.side_effect = lambda url, **kwargs: (url, pages[url])
+        web.download.side_effect = lambda url, dest, media_type, referer: (
+            Path(dest).write_bytes(b"fixture video"),
+            Response(url, b"", "video/mp4", None),
+        )[1]
+        model.complete.return_value = json.dumps({
+            "description": "光岳楼风光视频", "decision": "keep", "reason": "符合需求",
+            "requirement_status": "match", "requirement_evidence": "光岳楼",
+            "uncertainties": [], "tags": [], "is_museum_display": False,
+        })
+
+        with tempfile.TemporaryDirectory() as temp, \
+                patch.object(config, "OFFICIAL_SITES", [site]), \
+                patch.object(config, "OUTPUT_DIR", Path(temp) / "delivery"), \
+                patch("culture.collector._check_media"):
+            report = _collect_plan(plan, budget, model, web, lambda _: None)
+
+        self.assertEqual(report["approved_counts"], {"total": 1, "image": 0, "video": 1})
+        self.assertTrue(any(call.args[0] == player_url for call in web.html.call_args_list))
+        self.assertFalse(any("player.bilibili.com" in call.args[0]
+                             for call in web.html.call_args_list))
+        self.assertTrue(any(row.get("url") == "https://player.bilibili.com/player.html"
+                            and row.get("reason") == "外站播放器仅记录引用，不访问或下载"
+                            for row in report["failures"]))
+
+    def test_video_html_response_is_not_reviewed_as_a_video(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "player.mp4"
+            path.write_bytes(b"<html>not a video</html>")
+            with self.assertRaisesRegex(CollectionError, "不是视频文件"):
+                _check_media(path, "video", "text/html; charset=utf-8")
 
 
 if __name__ == "__main__":

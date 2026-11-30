@@ -25,6 +25,15 @@ def load_module(name, path):
     return module
 
 
+def research_progress_message(message, approved_count):
+    """Forward actual collector activity, not just changes to approved count."""
+    message = safe_message(message).strip()
+    match = re.search(r"通过\s*(\d+)\s*份", message)
+    if match:
+        approved_count = int(match[1])
+    return approved_count, f"当前通过 {approved_count} 份。{message[:220]}"
+
+
 def run_a(payload):
     a_root = ROOT / "culture2"
     if not (a_root / "culture/collector.py").is_file():
@@ -36,12 +45,13 @@ def run_a(payload):
     delivery = Path(payload["delivery"]).resolve()
     delivery.mkdir(parents=True, exist_ok=False)
     a_config.OUTPUT_DIR = delivery
+    approved_count = 0
     def progress(message):
+        nonlocal approved_count
         message = safe_message(message)
         print(message, flush=True)
-        match = re.search(r"通过\s*(\d+)\s*份", message)
-        if match:
-            emit("progress", message=f"正在搜集并审核素材，当前通过 {match[1]} 份")
+        approved_count, detail = research_progress_message(message, approved_count)
+        emit("progress", message=detail)
     # 保留A原有模型失败语义；模型停止时不偷偷继续付费调用其他Agent。
     report = collect(payload["prompt"], progress=progress)
     if report.get("approved_counts", {}).get("total", 0) < 1:
@@ -120,11 +130,25 @@ def run_b(payload):
     return {"raw_path": str(raw_path), "facts_path": str(facts_path)}
 
 
+def run_d(payload):
+    from integrated_agent import create_dashscope_model_call, generate_adaptations
+    request = read_json(payload["input_path"])
+    def progress(message):
+        emit("progress", message=safe_message(message))
+    progress("C测评已完成，正在启动平台适配")
+    result = generate_adaptations(request["research"], request["evaluated"],
+        create_dashscope_model_call(on_progress=progress), on_progress=progress)
+    output_path = Path(payload["output_path"]).resolve()
+    write_json(output_path, result)
+    return {"output_path": str(output_path)}
+
+
 def main():
     try:
         payload = json.loads(sys.stdin.read())
         stage = sys.argv[1]
-        result = run_a(payload) if stage == "a" else run_b(payload) if stage == "b" else None
+        runners = {"a": run_a, "b": run_b, "d": run_d}
+        result = runners[stage](payload) if stage in runners else None
         if result is None:
             raise ValueError("无效Agent阶段")
         emit("result", result=result)
