@@ -130,11 +130,25 @@ def run_b(payload):
     return {"raw_path": str(raw_path), "facts_path": str(facts_path)}
 
 
+def run_d(payload):
+    from integrated_agent import create_dashscope_model_call, generate_adaptations
+    request = read_json(payload["input_path"])
+    def progress(message):
+        emit("progress", message=safe_message(message))
+    progress("C测评已完成，正在启动平台适配")
+    result = generate_adaptations(request["research"], request["evaluated"],
+        create_dashscope_model_call(on_progress=progress), on_progress=progress)
+    output_path = Path(payload["output_path"]).resolve()
+    write_json(output_path, result)
+    return {"output_path": str(output_path)}
+
+
 def main():
     try:
         payload = json.loads(sys.stdin.read())
         stage = sys.argv[1]
-        result = run_a(payload) if stage == "a" else run_b(payload) if stage == "b" else None
+        runners = {"a": run_a, "b": run_b, "d": run_d}
+        result = runners[stage](payload) if stage in runners else None
         if result is None:
             raise ValueError("无效Agent阶段")
         emit("result", result=result)

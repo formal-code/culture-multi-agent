@@ -11,6 +11,7 @@ import subprocess
 import sys
 from threading import Thread
 import time
+from uuid import uuid4
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
@@ -175,13 +176,15 @@ def run_worker(stage, payload, *, timeout, on_progress=None):
     log_relay = WorkerLogRelay(stage)
     started, last_emit, closed, error, result = time.monotonic(), 0., False, None, None
     last_activity = started
-    detail = "正在搜集并审核本次素材" if stage == "a" else "正在策划并自查候选脚本"
+    detail = {"a": "正在搜集并审核本次素材", "b": "正在策划并自查候选脚本",
+              "d": "正在进行多平台适配"}.get(stage, "正在处理任务")
     try:
         process.stdin.write(json.dumps(payload, ensure_ascii=False))
         process.stdin.close()
         while not closed or process.poll() is None:
             if time.monotonic() - started > timeout:
-                raise TimeoutError("A采集等待超时" if stage == "a" else "B策划等待超时")
+                raise TimeoutError({"a": "A采集等待超时", "b": "B策划等待超时",
+                    "d": f"平台适配达到{timeout:g}秒上限，已终止本次适配进程；已选脚本仍保留"}.get(stage, "任务等待超时"))
             try:
                 line = messages.get(timeout=.25)
             except Empty:
@@ -223,6 +226,19 @@ def run_worker(stage, payload, *, timeout, on_progress=None):
         if not process.stdin.closed:
             process.stdin.close()
         log_relay.close()
+
+
+def adapt_platforms(research, evaluated, assets_base_dir, *, on_progress=None):
+    """Bound the complete adaptation, including a stalled streaming response."""
+    root = Path(assets_base_dir).resolve() / "platform_adaptation" / uuid4().hex
+    root.mkdir(parents=True, exist_ok=False)
+    input_path, output_path = root / "input.json", root / "output.json"
+    write_json(input_path, {"research": research, "evaluated": evaluated})
+    result = run_worker("d", {"input_path": str(input_path), "output_path": str(output_path)},
+                        timeout=240, on_progress=on_progress)
+    if Path(result.get("output_path", "")).resolve() != output_path:
+        raise ValueError("平台适配返回路径与本次任务不一致")
+    return read_json(output_path)
 
 
 def collect_with_a(prompt, work_dir, on_progress=None):
