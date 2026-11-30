@@ -24,6 +24,8 @@ class Plan:
     themes: list[str] = field(default_factory=list)
     exclude_terms: list[str] = field(default_factory=list)
     media_type: str = "all"
+    place_evidence: list[dict] = field(default_factory=list)
+    purpose: str = "文旅宣传"
 
     @property
     def district_aliases(self):
@@ -33,6 +35,11 @@ class Plan:
     def theme_keywords(self):
         from culture.intent import finalize_intent
         return finalize_intent(self)["theme_keywords"]
+
+    @property
+    def discovery_keywords(self):
+        from culture.intent import finalize_intent
+        return finalize_intent(self)["discovery_keywords"]
 
 
 @dataclass
@@ -64,6 +71,13 @@ class Article:
     published_at: str = ""
     body_selector: str = ""
     is_article: bool = False
+
+
+@dataclass
+class ReviewPolicy:
+    """Optional trial limits; never weaken content review requirements."""
+    max_images_per_article: int | None = None
+    reserved_video_calls: int = 0
 
 
 @dataclass

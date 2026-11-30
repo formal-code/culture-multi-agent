@@ -14,13 +14,16 @@ from uuid import uuid4
 from bs4 import BeautifulSoup
 
 import config
-from culture.extract import extract_article, find_links, official_page_url, article_matches_targets, pagination_branch
+from culture.extract import extract_article, find_links, official_page_url, article_matches_targets, pagination_branch, read_discovery_page, is_article_url
 from culture.intent import finalize_intent
 from culture.facts import populate_fact_links
 from culture.model import ModelClient, analyze_request, review_asset
-from culture.ranking import SiteQueue, article_score, page_key
-from culture.types import Article, Budget, BudgetExceeded, Candidate, CollectionError, Media, ModelUnavailable
+from culture.ranking import SiteQueue, article_context_rejection, article_score, page_key
+from culture.types import Article, Budget, BudgetExceeded, Candidate, CollectionError, Media, ModelUnavailable, ReviewPolicy
 from culture.web import WebClient
+from culture.extract import PlaceDiscoveryCache, navigation_matches_media
+from culture.geography import article_place_rows, image_place_rows
+from culture.media_selection import image_candidate_assessment
 
 
 def _json(path, value):
@@ -82,29 +85,63 @@ def _collection_progress(approved):
     return f"通过 {len(approved)} 份（图片 {len(approved) - videos}，视频 {videos}）"
 
 
-def collect(raw_request, *, progress=print):
-    budget = Budget(max_pages=config.MAX_PAGES, max_candidates=config.MAX_CANDIDATES,
+def collect(raw_request, *, progress=print, budget=None, review_policy=None,
+            article_urls=None, discover=True, output_dir=None, media_type_override=None):
+    if media_type_override not in {None, 'image', 'video', 'all'}:
+        raise ValueError('媒体类型应为image、video或all')
+    budget = budget if budget is not None else Budget(max_pages=config.MAX_PAGES, max_candidates=config.MAX_CANDIDATES,
                     max_calls=config.MAX_MODEL_CALLS, max_requests=config.MAX_REQUESTS,
                     max_seconds=config.MAX_SECONDS, max_download_bytes=config.MAX_DOWNLOAD_BYTES)
     model = ModelClient(budget)
     web = WebClient(budget, progress=progress)
     try:
-        plan = analyze_request(model, raw_request)
-        progress("需求解析：聊城；对象 " + ("、".join(plan["targets"]) or "（未指定具体对象）"))
+        plan = finalize_intent(analyze_request(model, raw_request))
+        if media_type_override is not None:
+            plan['media_type'] = media_type_override
+            progress('[验证范围] 本入口只审核：' + media_type_override)
+        progress(f"需求解析：{plan['city']}；对象 " + ("、".join(plan["targets"]) or "（未指定具体对象）"))
+        if plan.get("districts"):
+            progress("地域范围：" + "、".join(plan["districts"]))
+        progress("素材用途：" + plan["purpose"] + "（不作为内容关键词限制）")
         if plan.get("themes"):
             progress("需求主题：" + "、".join(plan["themes"]))
             progress("主题检索词：" + "、".join(plan.get("theme_keywords", [])))
-        progress(f"范围：{len(config.OFFICIAL_SITES)} 个站点；不设总素材、图片或视频的最低数量，不因已通过数量提前停止。")
+        else:
+            progress("需求主题：未指定，按地点与文旅宣传适用性筛选")
+        progress("发现辅助词（非必需匹配）：" + "、".join(plan["discovery_keywords"]))
+        if discover:
+            progress(f"范围：{len(config.sites_for_city(plan['city']))} 个站点；不设总素材、图片或视频的最低数量，不因已通过数量提前停止。")
+        else:
+            progress('范围：仅用户补充的文章，不启用自动发现')
         progress(f"额度：候选最多 {budget.max_candidates} 项（含下载失败及审核未通过）；网页 {budget.max_pages} 页；模型 {budget.max_calls} 次（含需求解析），可能计费；{budget.max_seconds // 60} 分钟；媒体下载总量 {budget.max_download_bytes / 1024**3:g} GiB")
-        return _collect_plan(plan, budget, model, web, progress)
+        return _collect_plan(plan, budget, model, web, progress, review_policy=review_policy,
+                             article_urls=article_urls, discover=discover, output_dir=output_dir)
     finally:
         model.close()
         web.close()
 
 
-def _collect_plan(plan, budget, model, web, progress):
+def _collect_plan(plan, budget, model, web, progress, *, review_policy=None,
+                  article_urls=None, discover=True, output_dir=None):
     plan = finalize_intent(plan)
-    sites = config.OFFICIAL_SITES
+    review_policy = review_policy or ReviewPolicy()
+    video_reviews = 0
+    sites = config.sites_for_city(plan["city"])
+    seeds = []
+    for value in article_urls or ():
+        supplied = urlsplit(value)
+        if supplied.scheme not in {'http', 'https'} or not supplied.hostname or supplied.username or supplied.password:
+            raise ValueError('补充入口必须是公开HTTP/HTTPS文章地址')
+        match = next((site for site in sites if supplied.hostname in site['hosts']), None)
+        if match is None:
+            raise ValueError('补充文章不属于本城市已配置的来源网站')
+        url = official_page_url(match['url'], value, match)
+        if not url or not is_article_url(url):
+            raise ValueError('补充入口应为文章页，不是首页、栏目、搜索页或视频文件')
+        seeds.append(Candidate(url, '用户补充文章（非自动发现）', match['id'],
+                               'article', 1001, 0, '用户明确提供的来源文章'))
+    if not discover and not seeds:
+        raise ValueError('单篇验证需要至少一个补充文章地址')
     site_by_id = {s["id"]: s for s in sites}
     queue = SiteQueue(site_by_id, batch=config.SITE_BATCH)
     failures = []
@@ -116,15 +153,23 @@ def _collect_plan(plan, budget, model, web, progress):
     known_article_links = set()
     empty_pages_by_branch = {}
     paused_branches = set()
+    place_cache = PlaceDiscoveryCache()
+    place_count = 0
+    seed_keys = {page_key(c.url) for c in seeds}
+    for candidate in seeds:
+        queue.add(candidate)
+    if seeds:
+        progress(f'[补充入口] {len(seed_keys)} 篇用户提供的文章；不计为自动搜索发现')
     # 首页不提取首页缩略图，只用于发现站内文章和栏目。
-    for site in sites:
+    for site in sites if discover else ():
         queue.add(Candidate(site["url"], site["name"] + "首页", site["id"], "home", 1000, 0, "官网入口"))
         for entry in site.get("entry_urls", []):
             url = official_page_url(site["url"], entry, site)
-            if url:
+            if url and navigation_matches_media(url, '', site, plan):
                 queue.add(Candidate(url, site["name"] + "文旅/视频栏目入口", site["id"],
                                     "column", 4, 1, "配置中已知的官网栏目入口"))
-    work_root = config.OUTPUT_DIR / "work"
+    output_dir = Path(output_dir) if output_dir is not None else config.output_dir_for_city(plan["city"])
+    work_root = output_dir / "work"
     if work_root.is_symlink():
         raise CollectionError("work 是符号链接，停止写入")
     if work_root.exists():
@@ -137,6 +182,8 @@ def _collect_plan(plan, budget, model, web, progress):
 
     try:
         while True:
+            if not discover and not len(queue):
+                break
             budget.check()
             if budget.candidates >= budget.max_candidates:
                 raise BudgetExceeded(f"达到候选素材总额度 {budget.max_candidates}")
@@ -154,26 +201,34 @@ def _collect_plan(plan, budget, model, web, progress):
             progress(f"[浏览 {budget.pages + 1}/{budget.max_pages}] {site['name']}：{candidate.title[:70]}")
             try:
                 budget.take("pages")
-                final_url, html = web.html(candidate.url, hosts=set(site["hosts"]))
-                links = find_links(html, final_url, site, plan, candidate.depth, page_kind=candidate.kind)
+                final_url, html, links = read_discovery_page(
+                    web, candidate.url, site, plan, candidate.depth, page_kind=candidate.kind)
+                if discover:
+                    links.extend(place_cache.refresh(html, final_url, site, plan, candidate.depth, candidate.kind))
+                if len(plan.get('place_evidence', [])) > place_count:
+                    place_count = len(plan['place_evidence'])
+                    progress(f'[区县原文关联] 已记录{place_count}条地点线索，仍需审核实际素材')
                 new_article_links = {page_key(link.url) for link in links
                                      if link.kind == "article"} - known_article_links
                 known_article_links.update(new_article_links)
                 if candidate.kind in {"column", "search", "pagination"}:
                     branch = candidate.branch or pagination_branch(final_url)
+                    queue.set_branch_productive(branch, bool(new_article_links))
                     empty_pages_by_branch[branch] = (0 if new_article_links else
                                                      empty_pages_by_branch.get(branch, 0) + 1)
                     if empty_pages_by_branch[branch] >= config.MAX_EMPTY_PAGINATION_PAGES:
                         paused_branches.add(branch)
                         progress(f"  [停止该栏翻页] 连续 {empty_pages_by_branch[branch]} 页未发现新的相关文章，继续探索其他入口")
                         failures.append({"url": final_url, "reason": "该栏目连续多页没有新的相关文章，停止翻页"})
-                for link in links:
+                for link in links if discover else ():
                     if link.kind != "pagination" or link.branch not in paused_branches:
                         queue.add(link)
                 visited.append({"url": final_url, "title": candidate.title, "site": site["name"],
                                 "status": "read", "kind": candidate.kind, "discovered_links": len(links),
                                 "new_article_links": len(new_article_links),
                                 "pagination_links": sum(link.kind == "pagination" for link in links)})
+                if page_key(candidate.url) in seed_keys:
+                    visited[-1]['entry_origin'] = 'user_provided_article'
                 if candidate.kind != "article":
                     progress(f"  发现 {len(links)} 个相关文章/栏目/搜索/翻页入口（含 {visited[-1]['pagination_links']} 个翻页链接）；按相关度择优")
                     continue
@@ -187,6 +242,11 @@ def _collect_plan(plan, budget, model, web, progress):
                 score, reason = article_score(article.title or candidate.title, plan)
                 visited[-1]["relevance_score"] = score
                 visited[-1]["relevance_reason"] = reason
+                context_reason = article_context_rejection(article.title or candidate.title, plan)
+                if context_reason:
+                    failures.append({"url": final_url, "title": article.title, "reason": context_reason})
+                    progress("  [文章预筛] " + context_reason + "；跳过下载和模型审核")
+                    continue
                 if not article_matches_targets(article, plan):
                     failures.append({"url": final_url, "title": article.title, "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"})
                     progress("  [需求过滤] 正文与图注不匹配指定对象或主题，跳过素材下载及模型审核")
@@ -196,7 +256,26 @@ def _collect_plan(plan, budget, model, web, progress):
                     continue
                 media_items = [m for m in article.media if plan["media_type"] == "all" or m.media_type == plan["media_type"]]
                 video_candidates += sum(m.media_type == "video" for m in media_items)
-                media_items.sort(key=lambda media: media.media_type != "video")
+                ranked = []
+                image_candidates = []
+                for media in media_items:
+                    priority, skip_reason = image_candidate_assessment(media, plan)
+                    if media.media_type == 'image':
+                        image_candidates.append({'url': media.url, 'caption': media.caption,
+                                                 'priority': priority, 'skip_reason': skip_reason})
+                    if skip_reason:
+                        failures.append({'url': media.url, 'article_url': article.url,
+                                         'stage': 'image_metadata_precheck',
+                                         'caption': media.caption, 'reason': skip_reason})
+                        progress('  [图片文字预筛] ' + skip_reason + '；不下载、不调用模型')
+                    else:
+                        ranked.append((media, priority))
+                if image_candidates:
+                    visited[-1]['image_candidates'] = image_candidates
+                ranked.sort(key=lambda item: (item[0].media_type != 'video', -item[1]))
+                media_items = [item[0] for item in ranked]
+                image_reviews = 0
+                policy_skips = set()
                 for media in media_items:
                     if budget.candidates >= budget.max_candidates:
                         break
@@ -205,6 +284,23 @@ def _collect_plan(plan, budget, model, web, progress):
                                         "reason": "HLS 播放清单不是可直接交付的视频文件"})
                         continue
                     if media.url in attempted:
+                        continue
+                    if budget.calls >= budget.max_calls:
+                        raise BudgetExceeded(f"达到calls总额度 {budget.max_calls}；不再下载需要模型审核的新素材")
+                    policy_reason = ''
+                    if media.media_type == 'image':
+                        if (review_policy.max_images_per_article is not None
+                                and image_reviews >= review_policy.max_images_per_article):
+                            policy_reason = '试跑单篇图片审核达到上限，继续探索其他文章'
+                        reserve = max(0, review_policy.reserved_video_calls - video_reviews)
+                        if plan['media_type'] == 'all' and budget.max_calls - budget.calls <= reserve:
+                            policy_reason = '剩余模型次数预留给视频，跳过图片并继续寻找视频文章'
+                    if policy_reason:
+                        if policy_reason not in policy_skips:
+                            policy_skips.add(policy_reason)
+                            progress('  [试跑额度分配] ' + policy_reason)
+                            failures.append({'url': final_url, 'title': article.title,
+                                             'reason': policy_reason})
                         continue
                     attempted.add(media.url)
                     budget.take("candidates")
@@ -217,11 +313,19 @@ def _collect_plan(plan, budget, model, web, progress):
                         temp.replace(final_file)
                         _check_media(final_file, media.media_type)
                         progress(f"[素材筛选] {media.media_type} {aid}")
+                        if media.media_type == 'image':
+                            image_reviews += 1
+                        else:
+                            video_reviews += 1
                         review = review_asset(model, media.media_type, final_file, article, media, plan)
                         progress("  [" + review["decision"] + "] " + review["description"])
+                        if review["decision"] != "keep" and review.get("reason"):
+                            progress("  [审核原因] " + str(review["reason"]))
                         record = {"id": aid, "media_type": media.media_type, "download": final_file,
                                   "url": media.url, "article": article, "media": media, "review": review}
-                        requirement_ok = (not plan.get("targets") or review.get("requirement_status") == "match")
+                        requires_match = bool(plan.get('targets') or
+                                              (media.media_type == 'image' and plan.get('districts')))
+                        requirement_ok = not requires_match or review.get('requirement_status') == 'match'
                         if review["decision"] == "keep" and requirement_ok and review.get("requirement_status") != "mismatch":
                             approved.append(record)
                         else:
@@ -231,6 +335,8 @@ def _collect_plan(plan, budget, model, web, progress):
                             failures.append({"id": aid, "url": media.url, "article_url": article.url,
                                 "title": article.title, "decision": review["decision"],
                                 "reason": review.get("reason", "未达到本轮需求匹配标准")})
+                            if review.get('evidence_validation'):
+                                failures[-1]['evidence_validation'] = review['evidence_validation']
                             final_file.unlink(missing_ok=True)
                     except ModelUnavailable:
                         raise
@@ -272,7 +378,7 @@ def _collect_plan(plan, budget, model, web, progress):
                   "started_at": run_started, "visited_pages": visited, "failures": failures,
                   "selected_asset_ids": [x["id"] for x in approved]}
         report.update(_collection_counts(approved, budget))
-        _publish(approved, plan, report, stage, progress)
+        _publish(approved, plan, report, stage, progress, output_dir=output_dir, sites=sites)
         return report
     except ModelUnavailable as exc:
         report = {"status": "模型停止", "reason": str(exc), "plan": plan, "pages_read": budget.pages,
@@ -284,7 +390,7 @@ def _collect_plan(plan, budget, model, web, progress):
         report.update(_collection_counts(approved, budget))
         report["reason"] += "；" + _collection_progress(approved)
         # No further model work: publish only records already reviewed in this run.
-        _publish(approved, plan, report, stage, progress)
+        _publish(approved, plan, report, stage, progress, output_dir=output_dir, sites=sites)
         raise
     except BudgetExceeded as exc:
         failures.append({"reason": str(exc)})
@@ -295,7 +401,21 @@ def _collect_plan(plan, budget, model, web, progress):
                   "selected_asset_ids": [x["id"] for x in approved]}
         report.update(_collection_counts(approved, budget))
         report["reason"] += "；" + _collection_progress(approved)
-        _publish(approved, plan, report, stage, progress)
+        _publish(approved, plan, report, stage, progress, output_dir=output_dir, sites=sites)
+        return report
+    except KeyboardInterrupt:
+        # A graceful stop must publish reviewed records before removing stage.
+        # The in-progress download/review is deliberately excluded from approved.
+        report = {"status": "用户停止",
+                  "reason": "用户中止采集；" + _collection_progress(approved),
+                  "plan": plan, "pages_read": budget.pages,
+                  "candidates_attempted": budget.candidates, "model_calls": budget.calls,
+                  "requests": budget.requests, "started_at": run_started,
+                  "elapsed_seconds": round(time.monotonic() - budget.started, 1),
+                  "visited_pages": visited, "failures": failures,
+                  "selected_asset_ids": [item["id"] for item in approved]}
+        report.update(_collection_counts(approved, budget))
+        _publish(approved, plan, report, stage, progress, output_dir=output_dir, sites=sites)
         return report
     finally:
         if stage.exists():
@@ -314,8 +434,9 @@ def remove_legacy_review(output_dir):
         shutil.rmtree(target)
 
 
-def _publish(approved, plan, report, stage, progress):
-    out = config.OUTPUT_DIR
+def _publish(approved, plan, report, stage, progress, *, output_dir=None, sites=None):
+    out = Path(output_dir or config.OUTPUT_DIR)
+    sites = sites or config.sites_for_city(plan.get("city", config.CITY))
     out.mkdir(parents=True, exist_ok=True)
     remove_legacy_review(out)
     if not approved:
@@ -333,11 +454,29 @@ def _publish(approved, plan, report, stage, progress):
         shutil.copy2(item["download"], dest)
         source_id = "source_" + hashlib.sha256(article.url.encode()).hexdigest()[:12]
         source_rows[source_id] = {"id": source_id, "type": "official_article", "title": article.title,
-            "publisher": next((s["name"] for s in config.OFFICIAL_SITES if urlsplit(article.url).hostname in s["hosts"]), "官网"),
+            "publisher": next((s["name"] for s in sites if urlsplit(article.url).hostname in s["hosts"]), "官网"),
             "url": article.url, "published_at": article.published_at, "accessed_at": now,
             "evidence": item["media"].caption or article.text[:1200] or article.title,
             "article_text": article.text,
             "media_locator": item["media"].locator}
+        asset_source_ids = [source_id]
+        geography = (image_place_rows(plan, item['media'].caption) if item['media'].media_type == 'image'
+                     else article_place_rows(article, plan))
+        for association in geography:
+            gid = 'source_' + hashlib.sha256(association['source_url'].encode()).hexdigest()[:12]
+            if gid not in source_rows:
+                source_rows[gid] = {'id': gid, 'type': 'official_article',
+                    'title': association['source_title'],
+                    'publisher': next((s['name'] for s in sites if
+                        urlsplit(association['source_url']).hostname in s['hosts']), '官网'),
+                    'url': association['source_url'], 'published_at': association.get('published_at', ''),
+                    'accessed_at': now, 'evidence': association['quote'],
+                    'article_text': association['quote'], 'media_locator': '区县地点归属原文；非媒体原文'}
+            elif (source_rows[gid]['media_locator'] == '区县地点归属原文；非媒体原文'
+                    and association['quote'] not in source_rows[gid]['article_text']):
+                source_rows[gid]['article_text'] += '\n' + association['quote']
+            if gid not in asset_source_ids:
+                asset_source_ids.append(gid)
         if item["media"].media_type == "video":
             desc = review["description"]
             basis = "source_article_text_video_not_visually_verified"
@@ -351,7 +490,7 @@ def _publish(approved, plan, report, stage, progress):
         relative = "assets/" + dest.name
         research_rows.append({"id": aid, "media_type": item["media"].media_type, "file_path": relative,
             "title": article.title, "description": desc, "description_basis": basis,
-            "source_url": article.url, "source_ids": [source_id], "fact_refs": [],
+            "source_url": article.url, "source_ids": asset_source_ids, "fact_refs": [],
             "media_caption": item["media"].caption,
             "request_match": {"status": review.get("requirement_status", "uncertain"),
                               "evidence": review.get("requirement_evidence", "")},
