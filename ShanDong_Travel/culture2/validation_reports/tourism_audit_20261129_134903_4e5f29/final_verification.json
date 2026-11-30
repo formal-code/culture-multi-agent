@@ -1,0 +1,64 @@
+{
+  "run_directory": "C:\\Users\\\u4e1c\u65b9\\Desktop\\culture2\\validation_reports\\tourism_audit_20261129_134903_4e5f29",
+  "video_file": "C:\\Users\\\u4e1c\u65b9\\Documents\\Codex\\2026-11-29\\wo-z\\outputs\\\u89c6\u9891\u4e0b\u8f7d\u9a8c\u8bc1\\20261129_134007_304627\\asset_ba865212612c1514.mp4",
+  "video_check": {
+    "container": "ISO Base Media/QuickTime (MP4)",
+    "duration_seconds": 70.041667,
+    "video_track": "H.264 High, 1280x720, 1681 decoded frames",
+    "audio_track": "AAC-LC, 44100 Hz stereo, 3015 decoded frames",
+    "ffprobe_exit_code": 0,
+    "full_stream_decode_exit_code": 0,
+    "decode_errors": "none",
+    "user_playback_confirmation": "Preserved from supplied report: user confirmed normal playback on 2026-11-29.",
+    "sha256": "e126f140fe37033d732339d56f73545b41132d969a3534498a45c75f4603b69b",
+    "topic_compliance": "not assessed",
+    "authorization": "not assessed"
+  },
+  "source_check": {
+    "report": "C:\\Users\\\u4e1c\u65b9\\Desktop\\culture2\\validation_reports\\tourism_audit_20261129_134903_4e5f29\\tourism_source_check.json",
+    "response_directory": "C:\\Users\\\u4e1c\u65b9\\Desktop\\culture2\\validation_reports\\tourism_audit_20261129_134903_4e5f29\\tourism_responses",
+    "html_pages": 6,
+    "network_requests_total": 8,
+    "limits": {
+      "html_pages": 10,
+      "requests": 40,
+      "seconds": 180
+    },
+    "model_calls": 0,
+    "media_downloads": 0,
+    "articles_recognized_after_fix": 3,
+    "video_addresses_extracted": 0,
+    "automatic_article_links": 3,
+    "demand_matches": 0,
+    "pagination": "not continued: robots check for linked JS pager returned HTTP 502",
+    "pagination_inline_evidence": {
+      "page_count": 490,
+      "page_index": 0,
+      "record_count": 4896,
+      "pager_container_empty": true,
+      "inline_code_references": {
+        "ajax_json": true,
+        "page_query_parameter": true
+      },
+      "static_article_links_in_list": 10,
+      "pager_script_src": "../images/pageTotalChangeInfo_newsList.js"
+    }
+  },
+  "repair": {
+    "files": [
+      "culture/extract.py",
+      "tests/test_qingdao_article.py"
+    ],
+    "change": "Add #Content .trs_editor_view only for whlyj.qingdao.gov.cn pages; preserve target/theme gate.",
+    "offline_tests_passed": 185
+  },
+  "formal_deliveries": {
+    "unchanged": true,
+    "files_hashed": 37
+  },
+  "notes": [
+    "No media downloaded, transcoded, removed or published.",
+    "No model API called.",
+    "No new eligible video candidate found in the three inspected articles."
+  ]
+}

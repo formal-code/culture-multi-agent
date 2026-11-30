@@ -1,0 +1,1125 @@
+{
+  "status": "发现检查停止",
+  "reason": "达到网页总额度 10；已发现0个去重视频地址，0个前置匹配；未执行下载或模型审核",
+  "plan": {
+    "raw_request": "青岛崂山自然风光视频",
+    "city": "青岛",
+    "districts": [],
+    "targets": [
+      "崂山"
+    ],
+    "themes": [
+      "自然风光"
+    ],
+    "exclude_terms": [],
+    "search_keywords": [
+      "崂山",
+      "自然风光",
+      "山景",
+      "山海",
+      "风景"
+    ],
+    "media_type": "video",
+    "museum_display_requested": false,
+    "museum_display_request_evidence": "",
+    "theme_keywords": [
+      "自然风光",
+      "风光",
+      "风景",
+      "景色",
+      "景观",
+      "山景",
+      "山水",
+      "山海",
+      "自然景观",
+      "日出",
+      "日落",
+      "云海",
+      "海景",
+      "观海",
+      "瀑布",
+      "秋瀑",
+      "冰瀑",
+      "溪流",
+      "山涧",
+      "山峰",
+      "雪",
+      "红叶",
+      "山花",
+      "田园风光",
+      "乡村风貌"
+    ],
+    "discovery_keywords": [
+      "崂山",
+      "自然风光",
+      "山景",
+      "山海",
+      "风景"
+    ],
+    "search_terms": [
+      "自然风光",
+      "风光",
+      "风景",
+      "云海",
+      "瀑布",
+      "山海",
+      "山景",
+      "山水",
+      "溪流",
+      "冰瀑",
+      "海景",
+      "红叶",
+      "雪景",
+      "观景",
+      "登山",
+      "日出",
+      "日落",
+      "田园风光",
+      "村落景观"
+    ]
+  },
+  "pages_read": 10,
+  "review_allocation": {
+    "limits": {},
+    "calls": {
+      "image": 0,
+      "video": 0
+    },
+    "skipped_before_download": {
+      "image": 0,
+      "video": 0
+    }
+  },
+  "candidates_attempted": 0,
+  "model_calls": 0,
+  "requests": 11,
+  "elapsed_seconds": 4.4,
+  "started_at": "2026-11-29T06:23:11+00:00",
+  "visited_pages": [
+    {
+      "url": "http://whlyj.qingdao.gov.cn/",
+      "title": "青岛市文化和旅游局首页",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 0,
+      "link_diagnostics": {
+        "links_seen": 110,
+        "invalid_or_unapproved_urls": 20,
+        "static_urls_skipped": 0,
+        "invalid_titles": 23,
+        "irrelevant_articles": 50,
+        "irrelevant_columns": 13,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/",
+            "title": "首页",
+            "reason": "栏目标题未命中需求主题或文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/jggl/index.shtml",
+            "title": "机构概览",
+            "reason": "栏目标题未命中需求主题或文旅线索"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/bsdt/index.shtml",
+            "title": "办事大厅",
+            "reason": "栏目标题未命中需求主题或文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/ggfw/index.shtml",
+            "title": "公共服务",
+            "reason": "栏目标题未命中需求主题或文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261119_10781160.shtml",
+            "title": "官宣！《青岛市旅游业发展“十五五”...",
+            "reason": "文章标题相关度不足：主题：旅游"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261030_10765528.shtml",
+            "title": "秋假来青岛，不虚此行！宝藏玩法已备好→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787253.shtml",
+            "title": "冬日遛娃看展两不误！青岛这些经典室内场馆，...",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+            "title": "收藏！橘子海、高空观景台、沿海公路……青岛...",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786401.shtml",
+            "title": "青岛银海国际游艇俱乐部旅游区闭园公告",
+            "reason": "文章标题相关度不足：主题：旅游"
+          }
+        ],
+        "accepted_links": 4,
+        "accepted_articles": 2,
+        "accepted_columns": 2,
+        "accepted_pagination": 0,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+      "title": "青岛市文化和旅游局文旅/视频栏目入口",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1,
+      "link_diagnostics": {
+        "links_seen": 10,
+        "invalid_or_unapproved_urls": 0,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 8,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787253.shtml",
+            "title": "冬日遛娃看展两不误！青岛这些经典室内场馆，周末安排上→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786401.shtml",
+            "title": "青岛银海国际游艇俱乐部旅游区闭园公告",
+            "reason": "文章标题相关度不足：主题：旅游"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786400.shtml",
+            "title": "道路交通博物馆临时闭馆公告",
+            "reason": "文章标题相关度不足：主题：博物馆"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786394.shtml",
+            "title": "最新榜单发布，青岛再“出圈”！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786388.shtml",
+            "title": "来青岛，实现“海鸥”自由！文末抽奖→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787253.shtml",
+            "title": "冬日遛娃看展两不误！青岛这些经典室内场馆，周末安排上→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786401.shtml",
+            "title": "青岛银海国际游艇俱乐部旅游区闭园公告",
+            "reason": "文章标题相关度不足：主题：旅游"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786400.shtml",
+            "title": "道路交通博物馆临时闭馆公告",
+            "reason": "文章标题相关度不足：主题：博物馆"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786394.shtml",
+            "title": "最新榜单发布，青岛再“出圈”！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261126_10786388.shtml",
+            "title": "来青岛，实现“海鸥”自由！文末抽奖→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "accepted_links": 3,
+        "accepted_articles": 2,
+        "accepted_columns": 0,
+        "accepted_pagination": 1,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=1",
+      "title": "文旅资讯分页：第 2 页",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 1,
+      "pagination_links": 1,
+      "link_diagnostics": {
+        "links_seen": 10,
+        "invalid_or_unapproved_urls": 0,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 9,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261119_10781160.shtml",
+            "title": "官宣！《青岛市旅游业发展“十五五”规划》发布，未来五年这样干→",
+            "reason": "文章标题相关度不足：主题：旅游"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779667.shtml",
+            "title": "金橙、红棕、焦糖色！青岛世博园水杉大道进入最佳观赏期",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779630.shtml",
+            "title": "“含金量”100%！这，就是青岛的八大关！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261116_10777632.shtml",
+            "title": "青岛啤酒博物馆关于暂停对外开放的公告",
+            "reason": "文章标题相关度不足：主题：博物馆"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261116_10777620.shtml",
+            "title": "是时候，重新认识青岛了！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261119_10781160.shtml",
+            "title": "官宣！《青岛市旅游业发展“十五五”规划》发布，未来五年这样干→",
+            "reason": "文章标题相关度不足：主题：旅游"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779667.shtml",
+            "title": "金橙、红棕、焦糖色！青岛世博园水杉大道进入最佳观赏期",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779630.shtml",
+            "title": "“含金量”100%！这，就是青岛的八大关！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261116_10777632.shtml",
+            "title": "青岛啤酒博物馆关于暂停对外开放的公告",
+            "reason": "文章标题相关度不足：主题：博物馆"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261116_10777620.shtml",
+            "title": "是时候，重新认识青岛了！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "accepted_links": 2,
+        "accepted_articles": 1,
+        "accepted_columns": 0,
+        "accepted_pagination": 1,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=2",
+      "title": "文旅资讯分页：第 3 页",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 2,
+      "pagination_links": 1,
+      "link_diagnostics": {
+        "links_seen": 10,
+        "invalid_or_unapproved_urls": 0,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 8,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261113_10775520.shtml",
+            "title": "这四部“青岛造”大剧，荣获国家级认可！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772190.shtml",
+            "title": "首个秋假，青岛“火”出圈！景区文博人气拉满，含“娃”量超标",
+            "reason": "文章标题相关度不足：主题：景区"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770857.shtml",
+            "title": "老狼、王啸坤、许钧都要来，青岛演出清单上新！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770838.shtml",
+            "title": "青岛“浪浪巴”上新！路线公布→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770831.shtml",
+            "title": "连休5天！青岛版秋假游玩攻略来了→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261113_10775520.shtml",
+            "title": "这四部“青岛造”大剧，荣获国家级认可！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772190.shtml",
+            "title": "首个秋假，青岛“火”出圈！景区文博人气拉满，含“娃”量超标",
+            "reason": "文章标题相关度不足：主题：景区"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770857.shtml",
+            "title": "老狼、王啸坤、许钧都要来，青岛演出清单上新！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770838.shtml",
+            "title": "青岛“浪浪巴”上新！路线公布→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261106_10770831.shtml",
+            "title": "连休5天！青岛版秋假游玩攻略来了→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "accepted_links": 3,
+        "accepted_articles": 2,
+        "accepted_columns": 0,
+        "accepted_pagination": 1,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+      "title": "当秋假遇上崂山彩林，九水赏秋正当时→",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "link_diagnostics": {
+        "links_seen": 3,
+        "invalid_or_unapproved_urls": 3,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 0,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          }
+        ],
+        "accepted_links": 0,
+        "accepted_articles": 0,
+        "accepted_columns": 0,
+        "accepted_pagination": 0,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      },
+      "city_match": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "崂山"
+      },
+      "relevance_score": 100,
+      "relevance_reason": "对象：崂山"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=3",
+      "title": "文旅资讯分页：第 4 页",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 2,
+      "pagination_links": 1,
+      "link_diagnostics": {
+        "links_seen": 10,
+        "invalid_or_unapproved_urls": 0,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 8,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261103_10768189.shtml",
+            "title": "山海冬韵，鸥遇青岛！11月，139项文旅主题活动等你来→",
+            "reason": "文章标题相关度不足：主题：文旅、山海"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261103_10768181.shtml",
+            "title": "快来参与！“鸥遇青岛·全城寻鸥”海鸥主题作品征集开始啦",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767116.shtml",
+            "title": "青岛文旅走进郑州，向中原游客发出邀约→",
+            "reason": "文章标题相关度不足：主题：文旅"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766024.shtml",
+            "title": "青岛红枫进入最佳观赏期，热门赏枫地一次收齐→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766029.shtml",
+            "title": "回来了！“先头部队”已抵达栈桥，预计周末人又要爆满！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261103_10768189.shtml",
+            "title": "山海冬韵，鸥遇青岛！11月，139项文旅主题活动等你来→",
+            "reason": "文章标题相关度不足：主题：文旅、山海"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261103_10768181.shtml",
+            "title": "快来参与！“鸥遇青岛·全城寻鸥”海鸥主题作品征集开始啦",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767116.shtml",
+            "title": "青岛文旅走进郑州，向中原游客发出邀约→",
+            "reason": "文章标题相关度不足：主题：文旅"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766024.shtml",
+            "title": "青岛红枫进入最佳观赏期，热门赏枫地一次收齐→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766029.shtml",
+            "title": "回来了！“先头部队”已抵达栈桥，预计周末人又要爆满！",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "accepted_links": 3,
+        "accepted_articles": 2,
+        "accepted_columns": 0,
+        "accepted_pagination": 1,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+      "title": "赏秋地图出炉！崂山红枫vs银杏，一站式打卡→",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "link_diagnostics": {
+        "links_seen": 3,
+        "invalid_or_unapproved_urls": 3,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 0,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          }
+        ],
+        "accepted_links": 0,
+        "accepted_articles": 0,
+        "accepted_columns": 0,
+        "accepted_pagination": 0,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      },
+      "city_match": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "崂山"
+      },
+      "relevance_score": 100,
+      "relevance_reason": "对象：崂山"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+      "title": "山海风光惊艳海外视野！泰国文旅达人走进青岛",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "link_diagnostics": {
+        "links_seen": 3,
+        "invalid_or_unapproved_urls": 3,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 0,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          }
+        ],
+        "accepted_links": 0,
+        "accepted_articles": 0,
+        "accepted_columns": 0,
+        "accepted_pagination": 0,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      },
+      "city_match": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "青岛"
+      },
+      "relevance_score": 16,
+      "relevance_reason": "主题：风光、山海"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=4",
+      "title": "文旅资讯分页：第 5 页",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 2,
+      "pagination_links": 1,
+      "link_diagnostics": {
+        "links_seen": 10,
+        "invalid_or_unapproved_urls": 0,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 8,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261029_10763976.shtml",
+            "title": "去济州更近了，去万象也更方便了！青岛两条国际航线已上新",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766031.shtml",
+            "title": "免费入园、地铁可达！青岛这里秋日浓度已达100%……",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261027_10762857.shtml",
+            "title": "共55处！青岛限定“黄金地毯”即将上线！附打卡指南→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261027_10762856.shtml",
+            "title": "汪苏泷：“谢谢青岛”！11.2万人奔赴，青岛的好真的夸不完……",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261025_10760814.shtml",
+            "title": "青岛近郊藏着“秋日限定甜”！40分钟直达→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "rejected_article_samples": [
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261029_10763976.shtml",
+            "title": "去济州更近了，去万象也更方便了！青岛两条国际航线已上新",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766031.shtml",
+            "title": "免费入园、地铁可达！青岛这里秋日浓度已达100%……",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261027_10762857.shtml",
+            "title": "共55处！青岛限定“黄金地毯”即将上线！附打卡指南→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261027_10762856.shtml",
+            "title": "汪苏泷：“谢谢青岛”！11.2万人奔赴，青岛的好真的夸不完……",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          },
+          {
+            "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261025_10760814.shtml",
+            "title": "青岛近郊藏着“秋日限定甜”！40分钟直达→",
+            "reason": "文章标题相关度不足：缺少明确文旅线索"
+          }
+        ],
+        "accepted_links": 3,
+        "accepted_articles": 2,
+        "accepted_columns": 0,
+        "accepted_pagination": 1,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      }
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+      "title": "青岛再登央视！朱迅、六小龄童都来崂山“打卡”→",
+      "site": "青岛市文化和旅游局",
+      "site_id": "tourism",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "link_diagnostics": {
+        "links_seen": 3,
+        "invalid_or_unapproved_urls": 3,
+        "static_urls_skipped": 0,
+        "invalid_titles": 0,
+        "irrelevant_articles": 0,
+        "irrelevant_columns": 0,
+        "samples": [
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          },
+          {
+            "url": "",
+            "title": "",
+            "reason": "无效地址或不在该站主机名白名单"
+          }
+        ],
+        "accepted_links": 0,
+        "accepted_articles": 0,
+        "accepted_columns": 0,
+        "accepted_pagination": 0,
+        "accepted_search_entries": 0,
+        "accepted_embedded_players": 0
+      },
+      "city_match": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "青岛"
+      },
+      "relevance_score": 100,
+      "relevance_reason": "对象：崂山"
+    }
+  ],
+  "failures": [
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+      "title": "山海风光惊艳海外视野！泰国文旅达人走进青岛 - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+      "title": "青岛再登央视！朱迅、六小龄童都来崂山“打卡”→ - 青岛市文化和旅游局",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "reason": "达到网页总额度 10"
+    }
+  ],
+  "selected_asset_ids": [],
+  "city_match_counts": {
+    "confirmed": 4,
+    "mismatch": 0,
+    "uncertain": 0
+  },
+  "site_diagnostics": [
+    {
+      "site_id": "tourism",
+      "name": "青岛市文化和旅游局",
+      "url": "http://whlyj.qingdao.gov.cn/",
+      "status": "reachable",
+      "pages_read": 10,
+      "page_failures": 0,
+      "error_samples": []
+    }
+  ],
+  "funnel_counts": {
+    "overall": {
+      "search_pages_opened": 0,
+      "article_titles_rejected": 91,
+      "article_links_discovered": 10,
+      "article_pages_opened": 4,
+      "article_bodies_recognized": 4,
+      "articles_with_confirmed_location": 4,
+      "articles_matching_request": 2,
+      "media_found": 0,
+      "media_downloaded": 0,
+      "assets_reviewed": 0,
+      "review_keep": 0,
+      "review_uncertain": 0,
+      "review_reject": 0,
+      "assets_delivered": 0
+    },
+    "by_site": {
+      "tourism": {
+        "name": "青岛市文化和旅游局",
+        "search_pages_opened": 0,
+        "article_titles_rejected": 91,
+        "article_links_discovered": 10,
+        "article_pages_opened": 4,
+        "article_bodies_recognized": 4,
+        "articles_with_confirmed_location": 4,
+        "articles_matching_request": 2,
+        "media_found": 0,
+        "media_downloaded": 0,
+        "assets_reviewed": 0,
+        "review_keep": 0,
+        "review_uncertain": 0,
+        "review_reject": 0,
+        "assets_delivered": 0
+      }
+    },
+    "by_query": {}
+  },
+  "minimum_counts_enabled": false,
+  "approved_counts": {
+    "total": 0,
+    "image": 0,
+    "video": 0
+  },
+  "download_bytes": 0,
+  "limits": {
+    "pages": 10,
+    "candidates": 500,
+    "model_calls": 0,
+    "requests": 40,
+    "seconds": 180,
+    "download_bytes": 0
+  },
+  "check_type": "production_video_discovery_coverage",
+  "discovery": {
+    "articles": [
+      {
+        "site_id": "tourism",
+        "article_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+        "page_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+        "title": "当秋假遇上崂山彩林，九水赏秋正当时→ - 青岛市文化和旅游局",
+        "body_selector": "#Content .trs_editor_view",
+        "article_text_excerpt": "各地家长们看过来！ 今年秋天藏着一份全家出游好时机 国内多地秋假集中安排在11月中上旬 假期时段刚好契合 崂山秋季景观最佳观赏期 非常适合亲子游览 九水游览区主打绝美溪谷秋色 简直是大自然掐准时间的炫技时刻！ 孩子放秋假 山间枫叶漫红 刚好安排一场 全家进山的秋日旅行 图｜崂山风景区特约摄影师 李正斌 九水溪水还是清的 山却已经换上了多种颜色 红枫、黄栌、银杏 槭树、乌桕、松林 一层压着一层，一潭映着一层 不是普通秋色， 是九水彩林。 图｜崂山风景区特约摄影师 李正斌 近期正是上山看彩林的好时候 九水游览区 在此期间绚烂绽放 红枫遍染山谷 潭水映红叶，景致正好 秋游研学丨崂山九水 很多人来九水只为打卡彩林清溪，其实这里还是一座天然地质课堂。流水沿着岩石节理不断冲刷、侵蚀，切出这条V型峡谷，雕琢出九水十八潭一潭一景的模样。 图丨崂山风景区特约摄影师 逄少将 沿路可以带着孩子辨认花岗岩，观察岩石上的裂隙、球状风化痕迹，读懂流水如何当 “雕刻师”；溪流搬运砾石、潭穴的形成，都是地理课本里流水地貌的实景范本。 图丨崂山风景区特约摄影师 逄少将 徒步途中还能同步做自然观察：识别槭树、盐肤木等秋日变色树种，收集不同形状的秋叶，对比常绿和落叶植物的区别。 一边呼吸高负氧离子的新鲜空气，一边触摸岩石、观察溪流、认识秋叶，把书本上的地质、生物知识搬进山野，看风景的同时收获满满知识点。 出发前先看这些 景区开放时间 景区开放时间：7:00-17:30，15:30停止售票 怎么买票 微信搜「崂山风景区」或「青岛崂山风景名胜区」公众号，点开菜单栏【票卡中心】→【门票预约购买】就能直接下单。在携程、美团这些常用平台搜“崂山风景区”，也能正常预约购票。预约成功后不用换纸质票，直接带本人身份证，刷证就能检票入园。 优惠门票 60岁以上老人：门票免费，观光车票半价。 6周岁以下或身高1.4米以下儿童：门票、观光车票免费。 6—18周岁未成年人、全日制大学及以下在校学生：门票半价，观光车票无优惠。 其他优惠人群等按景区政策享受相应优惠。 怎么去 地铁：乘蓝谷快线【北九水站B出入口出】直达九水换乘中心，乘景区观光车便捷直达。 自驾：导航“崂山九水游客服务中心停车场”，停车后统一换乘观光车进山。 九水赏秋指南 乘坐景区观光车到达观崂停车场，可到枫叶大道赏完红枫后，沿木栈道进入内三水检票口。这条路平缓、好走，彩林密度也高。 九水赏秋线路推荐： 九水地铁换乘中心/九水游客服务中心→换乘观光车（约20分钟）→观崂停车场下车→枫叶大道→沿木栈道至内三水检票口检票入园→内三水→无极潭→自取潭→俱化潭→打卡大龙门→继续前行步行20分钟到达潮音瀑（沿途可赏彩林）→体力充沛的可继续上行至蔚竹观走大循环（用时约40分钟），不想前行的可原路返回至观崂停车场（用时约60分钟）→换乘观光车返程九水地铁换乘中心/九水游客",
+        "city_match": {
+          "status": "confirmed",
+          "evidence_type": "title",
+          "evidence": "崂山"
+        },
+        "request_matches": true,
+        "passes_pre_model_filter": true,
+        "videos": [],
+        "player_urls": []
+      },
+      {
+        "site_id": "tourism",
+        "article_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+        "page_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+        "title": "赏秋地图出炉！崂山红枫vs银杏，一站式打卡→ - 青岛市文化和旅游局",
+        "body_selector": "#Content .trs_editor_view",
+        "article_text_excerpt": "秋风入崂山，秋色分两色： 红枫热烈，银杏温柔。 红枫推荐 巨峰、九水、仰口游览区 山巅、溪谷之间层林尽染； 银杏推荐 太清、华严、华楼游览区 古观庭院中银杏纷飞， 氛围感拉满。 海上仙山，秋意渐浓， 2026崂山赏秋地图上线！ 快来打卡崂山的限定秋色 ↓↓↓ 崂山赏秋指南 巨峰游览区｜登高观云海，漫山红叶燃山海 最佳观赏期：10月下旬 —11月中旬 作为中国大陆海岸线上第一高峰，巨峰的秋色来得最早、格局最壮阔。沿着登山步道、枫林苑一路前行，榉树、鸡爪槭、三桠乌药次第变红，漫山彩林像被秋风打翻的调色盘。推荐搭乘巨峰索道凌空俯瞰，红橙交错的山林铺向远方，晴好清晨或是雨后，云雾漫过山脊，红叶、奇石、黄海同框，是崂山秋景里最震撼的画面。 往年资料图 丨拍摄 王胜亮 适合人群：登山爱好者、摄影达人，追求云海、全景大片 主要观赏点：枫叶苑和登山路（红枫）、索道俯瞰秋景、八卦门循环游览线、灵旗峰观景台 推荐游览路线： 崂山（大河东）游客服务中心检票入园→乘坐巨峰方向观光车抵达天地淳和广场→徒步登山约15分钟，途经枫林苑（可赏红枫）→步行登高至海上名山第一石刻、离门→登顶灵旗峰→索道下山观赏秋色或体力充沛可走环山八卦大环线赏秋色→换乘观光车返程崂山（大河东）游客服务中心。 巨峰索道运营时间： 上午8:30开机，下午5:00停机。（运营时间可能会随天气做调整，请关注@崂山风景区官方微博 查看每日索道运营情况） 交通指南： 乘地铁4号线【大河东站A出入口出】，直达大河东客服中心，选择前往巨峰游览区的观光车。 九水游览区｜溪涧映红叶，山谷寻秋色 最佳观赏期：10 月下旬 —11 月中旬 九水十八潭，红叶落清潭，九水是崂山最温柔治愈的赏秋地，老少皆宜。溪水叮咚相伴，两岸枫树热烈如火，红枫倒影落在碧绿潭水中，木栈道、清泉、彩叶构成油画感画面。往深处走，蔚竹观藏于山林之间，古银杏静立庭院，秋风一吹，金叶簌簌飘落。潮音瀑水量适中，红叶配飞瀑，氛围感绝佳。 往年资料图丨图1崔超 图2李丽；图3李正斌 适合人群：亲子出游、休闲漫步、人像拍照 主要观赏点：蔚竹观（银杏）、枫叶大道和登山路径（红枫）。 推荐游览路线： 九水地铁换乘中心/九水游客服务中心→换乘观光车（约20分钟）→观崂停车场下车→枫叶大道→沿木栈道至内三水检票口检票入园→内三水→无极潭→自取潭→俱化潭→蔚竹观观赏银杏→原路下山返程 交通指南： 乘蓝谷快线【北九水站B出入口出】直达九水换乘中心，乘景区观光车便捷直达。游览完九水游览区，可以换乘景区观光车前往华楼游览区。 华楼游览区｜古杏落金庭，叠石伴秋光 最佳观赏期：10 月下旬 —11 月中旬 华楼游览区是崂山小众银杏秘境。华楼宫内伫立着树龄700余年的古银杏，秋风掠过，万千金扇簌簌飘落，登高可俯瞰澄澈的崂山水库，碧水、红林、怪石同框，趣味十足。 往年资料图 适合人群：小众漫游、奇",
+        "city_match": {
+          "status": "confirmed",
+          "evidence_type": "title",
+          "evidence": "崂山"
+        },
+        "request_matches": true,
+        "passes_pre_model_filter": true,
+        "videos": [],
+        "player_urls": []
+      },
+      {
+        "site_id": "tourism",
+        "article_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+        "page_url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+        "title": "山海风光惊艳海外视野！泰国文旅达人走进青岛 - 青岛市文化和旅游局",
+        "body_selector": "#Content .trs_editor_view",
+        "article_text_excerpt": "秋意正好，山海如画。近日，来自泰国的知名文旅博主、摄影达人组成采风团走进青岛，沉浸式感受青岛独特的山海风情、城市魅力与烟火生活，用镜头记录这座海滨城市的温柔与精彩。 本次活动依托第四届“我想去中国”泰国短视频创意大赛优质资源开展，由中国驻曼谷旅游办事处精心组织，25名泰国文旅创作者齐聚青岛，开启为期两天的深度踩线采风之旅。 采风团先后走进云上海天、五四广场、台东步行街、青岛啤酒博物馆、八大关、栈桥等城市经典地标。从壮阔蔚蓝的海滨风光、干净清新的城市风貌，到热闹鲜活的夜间烟火、独具特色的工业文旅底蕴，青岛一步一景、四季如画的城市质感，让海外达人纷纷驻足、沉浸式拍摄。 采风过程中，达人们用国际化视角，细腻捕捉青岛的自然之美、人文之美、潮流之美。活动结束后，优质原创短视频作品将通过官方平台集中对外展示，同时由泰国网红达人在海外社交矩阵持续传播，让更多海外网友认识青岛、喜欢青岛、向往青岛。 借助本次境外达人采风宣传，青岛文旅将进一步打开东南亚市场，持续提升城市国际知名度与美誉度。 供稿丨对外交流与合作处",
+        "city_match": {
+          "status": "confirmed",
+          "evidence_type": "title",
+          "evidence": "青岛"
+        },
+        "request_matches": false,
+        "passes_pre_model_filter": false,
+        "videos": [],
+        "player_urls": []
+      },
+      {
+        "site_id": "tourism",
+        "article_url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+        "page_url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml",
+        "title": "青岛再登央视！朱迅、六小龄童都来崂山“打卡”→ - 青岛市文化和旅游局",
+        "body_selector": "#Content .trs_editor_view",
+        "article_text_excerpt": "秋日山海正好， “海上仙山”崂山 迎来精彩文化活动， 央视矩阵直播、纪录片开机 两大活动相继落地， 把崂山的风光与底蕴推向全国！ 近日，央视主持人朱迅 来青岛沉浸式感受崂山风土。 多次来青岛跑马拉松的她， 却是第一次从崂山之巅俯瞰山海， 由衷赞叹青岛山海壮美。 朱迅在山间学太极、 品崂山茶、尝本地萝卜， 体验地道崂山养生日常。 还分享暖心趣事： 倪萍每年都会寄王哥庄大馒头， 这道特色 “山珍” 令人难忘。 此次，央视直播 走进崂山风景区仰口游览区， 央视频、央视文艺等 多个账号联动直播， 网友们在云端 共赏崂山秋色与非遗魅力。 此外， 崂山还迎来另一重磅文化活动！ 2026年恰逢86版《西游记》 播出四十周年， 大型纪录片《老子与道德经》 开机仪式在崂山风景区举行。 来源：青岛崂山风景名胜区 著名表演艺术家六小龄童 出任该片总导演与特邀主演， 现场和游客亲切互动， 再现经典孙悟空经典pose！ 六小龄童表示， 希望借助纪录片， 让中华文脉走进大众， 让传统文化焕发新生。 来源：青岛崂山风景名胜区 直播探访与纪录片拍摄同落崂山， 以文化赋能山水， 既是一场深度文化寻访， 更是文旅融合的生动实践。 欢迎大家走进青岛， 探访海上仙山崂山。 赴一场山水与文化的相遇， 共赏崂山独有的山海风华。 来源丨崂山风景名胜区、崂山融媒、浪涨新闻等",
+        "city_match": {
+          "status": "confirmed",
+          "evidence_type": "title",
+          "evidence": "青岛"
+        },
+        "request_matches": false,
+        "passes_pre_model_filter": false,
+        "videos": [],
+        "player_urls": []
+      }
+    ],
+    "video_addresses": [],
+    "unique_video_addresses_before_filter": 0,
+    "unique_video_addresses_matching_request": 0,
+    "by_site": [
+      {
+        "site_id": "tourism",
+        "name": "青岛市文化和旅游局",
+        "pages_attempted": 10,
+        "articles_examined": 4,
+        "video_addresses_before_filter": 0,
+        "video_addresses_matching_request": 0,
+        "matching_articles_without_video": 2,
+        "player_references": 0,
+        "pending_pages": 8,
+        "pending_paused_pages": 0,
+        "pending_video_route_pages": 0,
+        "search_pages_opened": 0,
+        "page_limit_reached": true,
+        "article_pages_opened": 4,
+        "article_titles_rejected": 91,
+        "body_recognition_failures": 0
+      }
+    ],
+    "pending_candidates": [
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzy/index.shtml",
+        "title": "文旅资源",
+        "site_id": "tourism",
+        "kind": "column",
+        "score": 2,
+        "depth": 1,
+        "reason": "文旅或视频栏目入口",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+        "title": "今天，在青岛正式启动！万鸥赴山海，...",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 1,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/hydt/202611/t20261126_10786349.shtml",
+        "title": "“海洋温泉季”来了！来青岛泡汤、滑雪、访古城...",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 1,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+        "title": "收藏！橘子海、高空观景台、沿海公路……青岛宝藏日落机位一次集齐",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 2,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261118_10779699.shtml",
+        "title": "山海康养，旅居青岛！2026青岛市旅居康养消费月正式启幕",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 3,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772159.shtml",
+        "title": "收藏！青岛“芦荻飞雪”打卡地图，随手一拍都是氛围感",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 4,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=5",
+        "title": "文旅资讯分页：第 6 页",
+        "site_id": "tourism",
+        "kind": "pagination",
+        "score": 8,
+        "depth": 6,
+        "reason": "页面声明的 i=N 分页参数及 JSON 列表数据",
+        "branch": "//whlyj.qingdao.gov.cn/wlzx/",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      },
+      {
+        "url": "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261022_10759292.shtml",
+        "title": "送船票！来青岛看“醉”美橘子海，收藏日落→",
+        "site_id": "tourism",
+        "kind": "article",
+        "score": 1,
+        "depth": 6,
+        "reason": "标题有城市和主题线索，指定对象留待正文复核",
+        "branch": "",
+        "parent_url": "",
+        "video_route": "",
+        "search_query": ""
+      }
+    ],
+    "deferred_by_site_limit": [],
+    "deferred_paused_pages": [],
+    "paused_branches": [],
+    "max_pages_per_site": 10,
+    "model_calls": 0,
+    "download_bytes": 0,
+    "media_requests": 0,
+    "download_verified": false,
+    "model_review_verified": false,
+    "download_status": "not_run",
+    "model_review_status": "not_run",
+    "coverage_gaps": [
+      "本轮站内关键词搜索执行0次；本次依靠栏目链接和标题筛选，不能当作已完成站内搜索",
+      "青岛市文化和旅游局达到每站页数上限，尚有8个页面未浏览，其中视频路线0个"
+    ],
+    "complete_site_search_verified": false,
+    "formal_delivery_written": false
+  },
+  "output_dir": "C:\\Users\\东方\\Desktop\\culture2\\validation_reports\\video_coverage_20261129_142311_3adb1d",
+  "verification": {
+    "plan_report": "C:\\Users\\东方\\Desktop\\culture2\\data\\_trial_runs\\20261129_125910_a90a42\\collection_report.json",
+    "model_calls": 0,
+    "media_download_bytes": 0,
+    "formal_delivery_hashes_unchanged": true,
+    "formal_delivery_files_checked": 37,
+    "manual_article_seeded": false,
+    "video_download_or_review_verified": false
+  },
+  "pagination_validation": {
+    "scope": "Only configured Qingdao Municipal Culture and Tourism Bureau source",
+    "configured_entry": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+    "list_pages_read": 5,
+    "list_page_urls": [
+      "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+      "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=1",
+      "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=2",
+      "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=3",
+      "http://whlyj.qingdao.gov.cn/wlzx/index.shtml?i=4"
+    ],
+    "new_article_links_discovered": 10,
+    "article_pages_actually_read": 4,
+    "article_urls_actually_read": [
+      "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261109_10772147.shtml",
+      "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261101_10766028.shtml",
+      "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261102_10767117.shtml",
+      "http://whlyj.qingdao.gov.cn/wlzx/202610/t20261021_10758477.shtml"
+    ],
+    "unique_video_candidates_extracted": 0,
+    "article_body_recognition_failures": 0,
+    "network_requests": 11,
+    "pages_total": 10,
+    "elapsed_seconds": 4.4,
+    "limits": {
+      "pages": 10,
+      "requests": 40,
+      "seconds": 180
+    },
+    "model_calls": 0,
+    "media_download_bytes": 0,
+    "media_requests": 0,
+    "formal_delivery_hashes_unchanged": true,
+    "webclient_robots_state": "robots_unavailable_4xx_allow_per_project_policy",
+    "robots_checked_by_webclient": true,
+    "robots_allows_configured_entry": null,
+    "robots_unavailable_policy": "WebClient policy; no bypass was added",
+    "stop_reason": "达到网页总额度 10；已发现0个去重视频地址，0个前置匹配；未执行下载或模型审核",
+    "coverage_status": "发现检查停止",
+    "directory": "C:\\Users\\东方\\Desktop\\culture2\\validation_reports\\video_coverage_20261129_142311_3adb1d"
+  }
+}

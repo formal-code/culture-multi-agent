@@ -24,7 +24,7 @@ class Plan:
     themes: list[str] = field(default_factory=list)
     exclude_terms: list[str] = field(default_factory=list)
     media_type: str = "all"
-    purpose: str = "文旅宣传"
+    search_keywords: list[str] = field(default_factory=list)
 
     @property
     def district_aliases(self):
@@ -51,6 +51,9 @@ class Candidate:
     depth: int = 0
     reason: str = ""
     branch: str = ""
+    parent_url: str = ""
+    video_route: str = ""
+    search_query: str = ""
 
 
 @dataclass
@@ -59,6 +62,7 @@ class Media:
     media_type: str
     caption: str = ""
     locator: str = ""
+    nearby_context: str = ""
 
 
 @dataclass
@@ -70,6 +74,7 @@ class Article:
     published_at: str = ""
     body_selector: str = ""
     is_article: bool = False
+    video_embed_urls: list[str] = field(default_factory=list)
 
 
 @dataclass

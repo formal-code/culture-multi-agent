@@ -101,11 +101,15 @@ class WebClient:
                         target = response.headers.get("Location")
                         if not target:
                             raise CollectionError("网页跳转缺少目标地址")
-                        url = urljoin(url, target)
+                        redirected_url = urljoin(url, target)
+                        if p.scheme == "https" and urlsplit(redirected_url).scheme != "https":
+                            raise CollectionError("拒绝从 HTTPS 降级到 HTTP 的跳转，未关闭 TLS 验证")
+                        url = redirected_url
                         continue
-                    if robots and response.status_code in {403, 404, 410}:
-                        # A robots 403 means the rules file is unavailable, not a Disallow rule
-                        # for every resource (RFC 9309, 2.3.1.3). Media errors still stop below.
+                    if robots and response.status_code in {400, 403, 404, 410}:
+                        # RFC 9309 section 2.3.1.3 classifies robots 4xx as
+                        # unavailable, not an explicit Disallow. Keep 401/429
+                        # conservative and enforce all actual resource errors.
                         return Response(url, b"", "", None, response.status_code)
                     if response.status_code >= 400:
                         kind = "规则文件" if robots else ("媒体文件" if destination else "网页")
@@ -145,11 +149,11 @@ class WebClient:
         if origin not in self.robots:
             try:
                 response = self._raw(origin + "/robots.txt", 512 * 1024, 8, robots=True)
-                if response.status in {403, 404, 410}:
+                if response.status in {400, 403, 404, 410}:
                     self.robots[origin] = None
-                    if response.status == 403:
-                        self.progress(f"[访问诊断] {origin}/robots.txt 返回403，规则文件不可用；"
-                                      "继续检查页面提供的公开地址，媒体文件若返回403仍停止。")
+                    if response.status in {400, 403}:
+                        self.progress(f"[访问诊断] {origin}/robots.txt 返回{response.status}，规则文件不可用；"
+                                      "继续检查页面提供的公开地址，媒体文件若返回400/401/403/429仍停止。")
                 else:
                     if "html" in response.content_type:
                         raise CollectionError("robots 返回异常 HTML")

@@ -1,0 +1,381 @@
+{
+  "prior_plan": {
+    "raw_request": "\u9752\u5c9b\u5d02\u5c71\u98ce\u5149\u7684\u56fe\u7247\u548c\u89c6\u9891",
+    "targets": [
+      "\u5d02\u5c71"
+    ],
+    "themes": [
+      "\u98ce\u5149"
+    ],
+    "theme_keywords": [
+      "\u98ce\u5149",
+      "\u98ce\u666f",
+      "\u666f\u8272",
+      "\u666f\u89c2",
+      "\u5c71\u666f",
+      "\u5c71\u6c34",
+      "\u5c71\u6d77",
+      "\u81ea\u7136\u666f\u89c2",
+      "\u65e5\u51fa",
+      "\u65e5\u843d",
+      "\u4e91\u6d77",
+      "\u6d77\u666f",
+      "\u89c2\u6d77",
+      "\u7011\u5e03",
+      "\u79cb\u7011",
+      "\u51b0\u7011",
+      "\u6eaa\u6d41",
+      "\u5c71\u6da7",
+      "\u5c71\u5cf0",
+      "\u96ea",
+      "\u7ea2\u53f6",
+      "\u5c71\u82b1",
+      "\u7530\u56ed\u98ce\u5149",
+      "\u4e61\u6751\u98ce\u8c8c",
+      "\u5c71\u5ce6",
+      "\u5c71\u8272"
+    ],
+    "search_terms": [
+      "\u98ce\u5149",
+      "\u98ce\u666f",
+      "\u4e91\u6d77",
+      "\u7011\u5e03",
+      "\u5c71\u6d77",
+      "\u5c71\u666f",
+      "\u5c71\u6c34",
+      "\u6eaa\u6d41",
+      "\u51b0\u7011",
+      "\u6d77\u666f",
+      "\u7ea2\u53f6",
+      "\u96ea\u666f",
+      "\u89c2\u666f",
+      "\u767b\u5c71",
+      "\u65e5\u51fa",
+      "\u65e5\u843d",
+      "\u7530\u56ed\u98ce\u5149",
+      "\u6751\u843d\u666f\u89c2",
+      "\u5c71\u5ce6",
+      "\u5c71\u8272"
+    ]
+  },
+  "listing_results": [
+    {
+      "page": "http://whlyj.qingdao.gov.cn/",
+      "kind": "home",
+      "accepted": [
+        {
+          "kind": "column",
+          "title": "\u6587\u65c5\u8d44\u6e90",
+          "url": "http://whlyj.qingdao.gov.cn/wlzy/index.shtml",
+          "score": 2,
+          "reason": "\u6587\u65c5\u6216\u89c6\u9891\u680f\u76ee\u5165\u53e3"
+        },
+        {
+          "kind": "column",
+          "title": "\u6587\u65c5\u8d44\u8baf",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+          "score": 2,
+          "reason": "\u6587\u65c5\u6216\u89c6\u9891\u680f\u76ee\u5165\u53e3"
+        },
+        {
+          "kind": "article",
+          "title": "\u4eca\u5929\uff0c\u5728\u9752\u5c9b\u6b63\u5f0f\u542f\u52a8\uff01\u4e07\u9e25\u8d74\u5c71\u6d77\uff0c...",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+          "score": 1,
+          "reason": "\u6807\u9898\u6709\u57ce\u5e02\u548c\u4e3b\u9898\u7ebf\u7d22\uff0c\u6307\u5b9a\u5bf9\u8c61\u7559\u5f85\u6b63\u6587\u590d\u6838"
+        },
+        {
+          "kind": "article",
+          "title": "\u201c\u6d77\u6d0b\u6e29\u6cc9\u5b63\u201d\u6765\u4e86\uff01\u6765\u9752\u5c9b\u6ce1\u6c64\u3001\u6ed1\u96ea\u3001\u8bbf\u53e4\u57ce...",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/t20261126_10786349.shtml",
+          "score": 1,
+          "reason": "\u6807\u9898\u6709\u57ce\u5e02\u548c\u4e3b\u9898\u7ebf\u7d22\uff0c\u6307\u5b9a\u5bf9\u8c61\u7559\u5f85\u6b63\u6587\u590d\u6838"
+        }
+      ],
+      "rejected": [
+        {
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+          "title": "\u6536\u85cf\uff01\u6a58\u5b50\u6d77\u3001\u9ad8\u7a7a\u89c2\u666f\u53f0\u3001\u6cbf\u6d77\u516c\u8def\u2026\u2026\u9752\u5c9b...",
+          "reason": "\u6587\u7ae0\u6807\u9898\u76f8\u5173\u5ea6\u4e0d\u8db3\uff1a\u7f3a\u5c11\u660e\u786e\u6587\u65c5\u7ebf\u7d22"
+        }
+      ]
+    },
+    {
+      "page": "http://whlyj.qingdao.gov.cn/wlzx/index.shtml",
+      "kind": "column",
+      "accepted": [
+        {
+          "kind": "article",
+          "title": "\u6536\u85cf\uff01\u6a58\u5b50\u6d77\u3001\u9ad8\u7a7a\u89c2\u666f\u53f0\u3001\u6cbf\u6d77\u516c\u8def\u2026\u2026\u9752\u5c9b\u5b9d\u85cf\u65e5\u843d\u673a\u4f4d\u4e00\u6b21\u96c6\u9f50",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+          "score": 1,
+          "reason": "\u6807\u9898\u6709\u57ce\u5e02\u548c\u4e3b\u9898\u7ebf\u7d22\uff0c\u6307\u5b9a\u5bf9\u8c61\u7559\u5f85\u6b63\u6587\u590d\u6838"
+        },
+        {
+          "kind": "article",
+          "title": "\u4eca\u5929\uff0c\u5728\u9752\u5c9b\u6b63\u5f0f\u542f\u52a8\uff01\u4e07\u9e25\u8d74\u5c71\u6d77\uff0c\u8d85\u591a\u73a9\u6cd5\u7b49\u4f60\u89e3\u9501\u2192",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+          "score": 1,
+          "reason": "\u6807\u9898\u6709\u57ce\u5e02\u548c\u4e3b\u9898\u7ebf\u7d22\uff0c\u6307\u5b9a\u5bf9\u8c61\u7559\u5f85\u6b63\u6587\u590d\u6838"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "page": "http://whlyj.qingdao.gov.cn/wlzy/index.shtml",
+      "kind": "column",
+      "accepted": [],
+      "rejected": []
+    }
+  ],
+  "target_body_probe": [
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261120_10782186.shtml",
+      "title": "\u4eca\u5929\uff0c\u5728\u9752\u5c9b\u6b63\u5f0f\u542f\u52a8\uff01\u4e07\u9e25\u8d74\u5c71\u6d77\uff0c\u8d85\u591a\u73a9\u6cd5\u7b49\u4f60\u89e3\u9501\u2192 - \u9752\u5c9b\u5e02\u6587\u5316\u548c\u65c5\u6e38\u5c40",
+      "before": {
+        "is_article": false,
+        "selector": "",
+        "text_length": 0
+      },
+      "observed_exact_selector_present": true,
+      "text_length": 1451,
+      "text_sample": "\u9e25\u9e23\u843d\u5cb8\u542f\u51ac\u5e8f\uff0c \u5c71\u6d77\u76f8\u7ea6\u805a\u9752\u5c9b\u3002 11\u670820\u65e5\uff0c2026\u201c\u53d1\u73b0\u5b9d\u85cf\u5c71\u4e1c\u201d\u51ac\u5b63\u63a8\u5e7f\u6d3b\u52a8\u66a8\u201c\u5c71\u6d77\u51ac\u97f5\u00b7\u9e25\u9047\u9752\u5c9b\u201d\u9752\u5c9b\u6d77\u9e25\u5b63\u6d3b\u52a8\u542f\u52a8\u4eea\u5f0f\u5728\u9752\u5c9b\u5965\u6797\u5339\u514b\u5e06\u8239\u4e2d\u5fc3\u516b\u89d2\u5e7f\u573a\u4e3e\u884c\u3002 \u6d3b\u52a8\u7531\u5c71\u4e1c\u7701\u6587\u5316\u548c\u65c5\u6e38\u5385\u4e3b\u529e\uff0c\u9752\u5c9b\u5e02\u6587\u5316\u548c\u65c5\u6e38\u5c40\u3001\u5e02\u5357\u533a\u4eba\u6c11\u653f\u5e9c\u3001\u9752\u5c9b\u65c5\u6e38\u96c6\u56e2\u627f\u529e\uff0c\u672c\u6b21\u63a8\u5e7f\u6d3b\u52a8\u6574\u5408\u53d1\u5e03\u4e00\u6279\u51ac\u5b63\u6587\u65c5\u8d44\u6e90\u3001\u65c5\u6e38\u7ebf\u8def\u3001\u4e3b\u9898\u4ea7\u54c1\uff0c\u642d\u5efa\u51ac\u6e38\u5c71\u4e1c\u4e0e\u9752\u5c9b\u6d77\u9e25\u5b63\u7684\u8054\u52a8\u63a8\u5e7f\u5e73\u53f0\u3002\u9e25\u9e23\u8d77\u5904\uff0c\u51ac\u6e38\u5c71\u4e1c\u7684\u5e8f\u5e55\u4e0e\u9752\u5c9b\u6d77\u9e25\u5b63\u7684\u9080\u7ea6\u5728\u540c\u4e00\u7247\u6d77\u6e7e\u4ea4\u6c47\uff0c\u5c71\u6d77\u3001\u57ce\u5e02\u4e0e\u6e38\u5ba2\u7531\u6b64\u5171\u8d74\u4e00\u573a\u51ac\u65e5\u4e4b\u7ea6\u3002 \u4e00\u56fe\u8bc6\u5f97\u9f50\u9c81\u51ac\uff0c\u56db\u683c\u8ba4\u9886\u4eba\u95f4\u6696\u3002\u4ece\u51b0\u96ea\u6e29\u6cc9\u5230\u70ed\u6c14\u7f8e\u98df\uff0c\u4ece\u5019\u9e1f\u89c2\u9e25\u5230\u6f14\u827a\u6587\u535a\uff0c\u5c71\u4e1c\u7684\u51ac\u5929\u4ece\u4e0d\u7f3a\u573a\u666f\uff0c\u65e0\u8bba\u54ea\u79cd\u4eba\u683c\u90fd\u80fd\u89e3\u9501\u9002\u5408\u81ea\u5df1\u7684\u5b9d\u85cf\u73a9\u6cd5\u30022026\u201c\u53d1\u73b0\u5b9d\u85cf\u5c71\u4e1c\u201d\u51ac\u5b63\u63a8\u5e7f\u6d3b\u52a8\u4ee5\u5168\u7701\u51ac\u5b63\u6587\u65c5\u8d44\u6e90\u6574\u5408\u4e3a\u4e3b\u7ebf\uff0c\u628a\u8d44\u6e90\u5c55\u793a\u3001\u4ea7\u54c1\u63a8\u4ecb\u4e0e\u6e20\u9053\u5408\u4f5c\u62e7\u6210\u4e00\u80a1\u7ef3\u3002 \u6d3b\u52a8\u73b0\u573a\u4ee5\u7fa4\u53e3\u76f8\u58f0\u300a\u51ac\u5b63\u7684\u4eba\u683c\u300b\u5f00\u5c55\u60c5\u666f\u63a8\u4ecb\uff0c\u53d1\u5e03\u300a\u5c71\u4e1c\u51ac\u5b63\u65c5\u6e38\u4f53\u611f\u56fe\u9274\u300b\uff0c\u4ee5\u201c\u51b0\u706b\u3001\u5019\u9e1f\u3001\u70df\u706b\u3001\u6696\u5e90\u201d\u56db\u79cd\u4eba\u683c\u5bf9\u5e94\u51b0\u96ea\u6e29\u6cc9\u3001\u89c2\u9e1f\u6cbb\u6108\u3001\u70ed\u6c14\u7f8e\u98df\u3001\u6f14\u827a\u975e\u9057\uff0c\u53d1\u8d77#\u9009\u62e9\u4f60\u7684\u5c71\u4e1c\u51ac\u5b63\u4eba\u683c#\u5168\u7f51\u8bdd\u9898\uff0c\u8ba9\u6e38\u5ba2",
+      "media_count": 10,
+      "media_types": {
+        "image": 10,
+        "video": 0
+      },
+      "all_in_body_urls": [
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658440065965.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658441979313.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658442999269.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658443999218.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658444424027.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658445702558.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658446049739.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658446623740.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658446840939.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261120658447038935.png",
+          "locator": "\u6b63\u6587 img"
+        }
+      ],
+      "target_and_theme_match": false,
+      "city_evidence": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "\u9752\u5c9b"
+      },
+      "scripted_video_text_in_body": 0
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/hydt/202611/t20261126_10786349.shtml",
+      "title": "\u201c\u6d77\u6d0b\u6e29\u6cc9\u5b63\u201d\u6765\u4e86\uff01\u6765\u9752\u5c9b\u6ce1\u6c64\u3001\u6ed1\u96ea\u3001\u8bbf\u53e4\u57ce\u2026\u2026\u8d85\u591a\u73a9\u6cd5\u2192 - \u9752\u5c9b\u5e02\u6587\u5316\u548c\u65c5\u6e38\u5c40",
+      "before": {
+        "is_article": false,
+        "selector": "",
+        "text_length": 0
+      },
+      "observed_exact_selector_present": true,
+      "text_length": 844,
+      "text_sample": "\u4e0a\u5348\u8e0f\u5165\u4e2d\u65c5\u9752\u5c9b\u6d77\u6cc9\u6e7e\u5ea6\u5047\u533a\u6216\u5929\u6cf0\u6e29\u6cc9\u7684\u6696\u6c64\u91cc\uff0c\u628a\u51ac\u65e5\u7684\u5bd2\u6c14\u5168\u63c9\u8fdb\u6e29\u70ed\u7684\u6cc9\u6c34\u4e2d\uff0c\u7b4b\u9aa8\u6162\u6162\u8212\u5c55\uff0c\u6574\u4e2a\u4eba\u90fd\u6d78\u5728\u6162\u60a0\u60a0\u7684\u60ec\u610f\u91cc\u3002 \u4e0b\u5348\u8f6c\u573a\u91d1\u5c71\u6ed1\u96ea\u573a\uff0c\u8e29\u7740\u96ea\u677f\u5728\u96ea\u9053\u4e0a\u7545\u5feb\u6ed1\u884c\uff0c\u628a\u901f\u5ea6\u4e0e\u98ce\u90fd\u6525\u5728\u624b\u91cc\uff0c\u5b9e\u6253\u5b9e\u4f53\u9a8c\u4e00\u628a\u201c\u6696\u6c64\u8fc7\u540e\u649e\u8fdb\u96ea\u6d6a\u201d\u7684\u53cd\u5dee\u4e50\u8da3\u3002 Day 1\uff1a\u4e0a\u5348\u5230\u8bbf\u9752\u5c9b\u77ff\u6676\u535a\u7269\u9986\uff0c\u770b\u4ebf\u4e07\u5e74\u524d\u5730\u7403\u6512\u4e0b\u7684\u7480\u74a8\u5b9d\u85cf\uff1b\u6216\u662f\u8d70\u8fdb\u519b\u521b\u535a\u7269\u9986\uff0c\u89e6\u6478\u519b\u4e8b\u6587\u5316\u91cc\u85cf\u7740\u7684\u6eda\u70eb\u5bb6\u56fd\u6545\u4e8b\u3002 \u4e0b\u5348\u5f80\u9e64\u5c71\u6df1\u5904\u8d70\uff0c\u5bfb\u4e00\u5bfb\u201c\u62db\u9e64\u56de\u9e23\u201d\u201c\u6c34\u9e23\u5929\u68af\u201d\u7684\u5947\u5999\u610f\u8da3\uff0c\u7ad9\u5728\u5c71\u5dc5\u628a\u5373\u58a8\u4e1c\u90e8\u7684\u5c71\u6d77\u76db\u666f\u5c3d\u6536\u773c\u5e95\u3002 \u665a\u4e0a\u843d\u811a\u6e29\u6cc9\u5468\u8fb9\u9152\u5e97\uff0c\u4e00\u5934\u624e\u8fdb\u6696\u878d\u878d\u7684\u6d77\u6d0b\u6e29\u6cc9\u91cc\uff0c\u51ac\u591c\u7684\u98ce\u518d\u51c9\uff0c\u7a97\u5185\u5168\u662f\u677e\u5f1b\u7684\u6696\u610f\u3002 Day 2\uff1a\u4e0a\u5348\u6162\u6e38\u83b2\u82b1\u7530\u56ed\u5e02\u7ea7\u7f8e\u4e3d\u4e61\u6751\u793a\u8303\u7247\u533a\uff0c\u4eb2\u624b\u6478\u4e00\u6478\u86cb\u96d5\u3001\u6307\u58a8\u753b\u7684\u975e\u9057\u6e29\u5ea6\uff0c\u5728\u534e\u4e1c\u5199\u751f\u57fa\u5730\u968f\u624b\u6d82\u4e24\u7b14\u95f2\u60c5\uff0c\u5728\u82b1\u6d77\u4e50\u56ed\u91cc\u63a5\u4f4f\u4e61\u91ce\u5439\u8fc7\u6765\u7684\u8f6f\u98ce\u3002 \u4e0b\u5348\u8d70\u8fdb\u5373\u58a8\u8001\u9152\u535a\u7269\u9986\u6216\u5999\u5e9c\u8001\u9152\u535a\u7269\u9986\uff0c\u7ffb\u5f00\u56db\u5343\u5e74\u8001\u9152\u917f\u9020\u7684\u539a\u91cd\u4e66\u9875\uff0c\u62bf\u4e00\u53e3\u201c\u65a4\u7c73\u917f\u65a4\u9152\u201d\u7684\u539f\u6d46\uff0c\u8ba9\u5c81\u6708\u7684\u9187\u9999\u5728\u820c\u5c16\u6162\u6162\u6563\u5f00\u3002 Day1\uff1a\u5148\u628a\u201c\u6ed1\u96ea+\u6696\u6c64\u201d\u7684\u7ecf\u5178\u7ec4\u5408\u73a9\u5c3d\u5174\uff0c\u518d\u5230\u84dd\u8c37\u4eba\u624d\u516c\u56ed\u6cbf\u6d77\u5cb8\u7ebf\u6563\u6b65",
+      "media_count": 13,
+      "media_types": {
+        "image": 13,
+        "video": 0
+      },
+      "all_in_body_urls": [
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600045083219.gif",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600046063726.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600046262736.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600046670254.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600047517130.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600047794759.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600048323959.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600048584342.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600048857373.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600049079153.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600049727270.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600050326914.jpg",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/hydt/202611/W020261126600050594856.jpg",
+          "locator": "\u6b63\u6587 img"
+        }
+      ],
+      "target_and_theme_match": false,
+      "city_evidence": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "\u9752\u5c9b"
+      },
+      "scripted_video_text_in_body": 0
+    },
+    {
+      "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/t20261127_10787086.shtml",
+      "title": "\u6536\u85cf\uff01\u6a58\u5b50\u6d77\u3001\u9ad8\u7a7a\u89c2\u666f\u53f0\u3001\u6cbf\u6d77\u516c\u8def\u2026\u2026\u9752\u5c9b\u5b9d\u85cf\u65e5\u843d\u673a\u4f4d\u4e00\u6b21\u96c6\u9f50 - \u9752\u5c9b\u5e02\u6587\u5316\u548c\u65c5\u6e38\u5c40",
+      "before": {
+        "is_article": false,
+        "selector": "",
+        "text_length": 0
+      },
+      "observed_exact_selector_present": true,
+      "text_length": 1422,
+      "text_sample": "\u9752\u5c9b\u7684\u508d\u665a\uff0c\u7ea2\u65e5\u897f\u6c89\uff0c\u6d77\u9762\u5148\u4eae\uff0c\u5929\u7a7a\u518d\u6162\u6162\u8c03\u51fa\u7ea2\u3001\u6a58\u3001\u7c89\u3001\u7d2b\uff0c\u6574\u5ea7\u57ce\u50cf\u88ab\u6309\u4e0b\u4e86\u6696\u8272\u7684\u5f00\u5173\uff0c\u7eff\u6811\u7684\u5f71\u5b50\u88ab\u62c9\u957f\uff0c\u7ea2\u74e6\u7684\u5c4b\u9876\u9576\u4e0a\u91d1\u8fb9\u3002\u5728\u9752\u5c9b\uff0c\u843d\u65e5\u4ece\u6765\u4e0d\u6b62\u4e00\u573a\uff0c\u5b83\u5728\u5929\u6865\u4e0a\u3001\u6d77\u6e7e\u91cc\u3001\u9ad8\u697c\u4e4b\u95f4\uff0c\u4e0a\u6f14\u7740\u6bcf\u4e00\u5929\u67d4\u548c\u7684\u8c22\u5e55\u548c\u4e00\u6b21\u6b21\u522b\u6837\u7684\u6d6a\u6f2b\u3002 \u6d6e\u5c71\u6e7e \u6d6e\u5c71\u6e7e\u662f\u9752\u5c9b\u9ec4\u660f\u7684\u5c71\u6d77\u8bd7\u884c\u3002 \u508d\u665a\u5148\u7ea2\u7684\u662f\u5929\u3002\u706b\u70e7\u4e91\u538b\u5728\u57ce\u5e02\u4e0a\u7a7a\uff0c\u4e91\u5e95\u6a58\u7ea2\uff0c\u8fb9\u7f18\u9576\u91d1\uff0c\u60c5\u4eba\u575d\u7684\u767d\u706f\u5854\u4f38\u8fdb\u6c34\u9762\uff0c\u5e06\u8239\u4e0e\u6e21\u8f6e\u505c\u5728\u91d1\u5149\u91cc\uff0c\u6d6e\u5c71\u6e7e\u5929\u9645\u7ebf\u8f6e\u5ed3\u5206\u660e\uff0c\u5982\u51e0\u4f55\u827a\u672f\u4e00\u822c\u77d7\u7acb\u3002\u5728\u8fd9\u91cc\uff0c\u4e00\u534a\u662f\u5c71\u6d77\u81ea\u7136\u7684\u9759\u8c27\uff0c\u4e00\u534a\u662f\u90fd\u5e02\u7e41\u534e\u7684\u7480\u74a8\u3002 \u84dd\u8c03\u65f6\u523b\uff0c\u5c31\u8be5\u53bb\u7b2c\u4e09\u6d77\u6c34\u6d74\u573a\uff0c\u6c99\u6ee9\u6b63\u5bf9\u6d6e\u5c71\u6e7e\uff0c\u80cc\u540e\u662f\u516b\u5927\u5173\u7684\u7ea2\u74e6\u7eff\u6811\uff0c\u9762\u524d\u662f\u9ad8\u5c42\u697c\u7fa4\u4e00\u5b57\u6392\u5f00\uff0c\u7a97\u91cc\u7684\u706f\u521a\u521a\u4eae\u8d77\u3002\u5929\u662f\u6df1\u7684\u84dd\uff0c\u697c\u662f\u51b7\u7684\u7070\uff0c\u706f\u662f\u6696\u7684\u9ec4\uff0c\u4e09\u79cd\u989c\u8272\u53e0\u5728\u4e00\u8d77\uff0c\u89c1\u8bc1\u9752\u5c9b\u4ece\u767d\u663c\u6d3b\u529b\u5230\u591c\u665a\u6e29\u67d4\u7684\u5207\u6362\u3002 \u65e5\u843d\u4e0d\u662f\u7ec8\u70b9\uff0c\u591c\u5e55\u4f4e\u5782\uff0c\u6d6e\u5c71\u6e7e\u706f\u5149\u79c0\u7480\u74a8\u767b\u573a\uff1a\u4e94\u5341\u591a\u680b\u9ad8\u697c\u5316\u8eab\u5149\u5f71\u753b\u5e03\uff0c\u6d41\u5149\u6ea2\u5f69\u7684\u9713\u8679\u4e0e\u8fde\u7ef5\u6d77\u5cb8\u7ebf\u4ea4\u76f8\u8f89\u6620\uff0c\u6d6a\u82b1\u8f7b\u62cd\u5cb8\u5824\uff0c\u5012\u5f71\u88ab\u6d6a\u63c9\u788e\uff0c\u5c3d\u663e\u5c71\u6d77\u4e4b\u57ce\u7684\u7075\u52a8\u4e0e\u7eda\u70c2\u3002 \u4e91\u4e0a\u6d77\u5929 \u60f3\u770b\u9752\u5c9b\u9ec4\u660f\u7684\u5168\u8c8c\uff0c\u8981\u5f80\u9ad8\u5904\u53bb\u3002\u5728\u6d77\u5929\u4e2d\u5fc3T2\u5854\u697c\uff0c45\u79d2",
+      "media_count": 11,
+      "media_types": {
+        "image": 11,
+        "video": 0
+      },
+      "all_in_body_urls": [
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503445814969.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503446480294.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503447138645.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503447824007.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503448764091.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503449608898.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503450366127.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503451287586.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503451781689.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503452479711.png",
+          "locator": "\u6b63\u6587 img"
+        },
+        {
+          "type": "image",
+          "url": "http://whlyj.qingdao.gov.cn/wlzx/202611/W020261127503453629864.png",
+          "locator": "\u6b63\u6587 img"
+        }
+      ],
+      "target_and_theme_match": false,
+      "city_evidence": {
+        "status": "confirmed",
+        "evidence_type": "title",
+        "evidence": "\u9752\u5c9b"
+      },
+      "scripted_video_text_in_body": 0
+    }
+  ]
+}
