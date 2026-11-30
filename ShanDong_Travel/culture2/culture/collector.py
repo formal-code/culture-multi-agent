@@ -148,6 +148,8 @@ def _collect_plan(plan, budget, model, web, progress):
                 raise BudgetExceeded(f"达到网页总额度 {budget.max_pages}")
             candidate = queue.pop()
             if candidate is None:
+                progress(f"[发现结束] 当前待浏览队列已耗尽；已浏览 {budget.pages}/{budget.max_pages} 页，"
+                         "网页上限不是必须浏览数量，不代表站点没有其他素材")
                 break
             if candidate.kind == "pagination" and candidate.branch in paused_branches:
                 continue
@@ -199,6 +201,14 @@ def _collect_plan(plan, budget, model, web, progress):
                     failures.append({"url": final_url, "title": article.title, "reason": "文章标题相关度不足"})
                     continue
                 media_items = [m for m in article.media if plan["media_type"] == "all" or m.media_type == plan["media_type"]]
+                visited[-1]["extracted_media"] = {"image": sum(m.media_type == "image" for m in article.media),
+                                                   "video": sum(m.media_type == "video" for m in article.media)}
+                progress(f"  [正文解析] 提取图片 {visited[-1]['extracted_media']['image']} 个、"
+                         f"视频 {visited[-1]['extracted_media']['video']} 个")
+                if not media_items:
+                    failures.append({"url": final_url, "title": article.title,
+                                     "reason": "需求匹配，但当前正文提取器未找到所需类型的素材地址"})
+                    progress("  [素材提取] 需求匹配，但未提取到所需类型地址；不代表页面没有素材")
                 video_candidates += sum(m.media_type == "video" for m in media_items)
                 media_items.sort(key=lambda media: media.media_type != "video")
                 for media in media_items:

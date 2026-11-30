@@ -40,6 +40,8 @@ def article_score(title, plan):
     targets = [x for x in get("targets") if x in title]
     themes = [x for x in get("themes") if x in title]
     related_themes = [x for x in get("theme_keywords") if x in title]
+    discovery_hints = ([x for x in get("discovery_keywords") if x in title]
+                       if not get("themes") else [])
     tourism = [x for x in TOURISM_TERMS if x in title]
     aliases = get("district_aliases", None)
     if aliases is None:
@@ -48,6 +50,8 @@ def article_score(title, plan):
     noise = [x for x in NEWS_NOISE if x in title]
     # 对象命中明显高于区县命中；区县自身不会让无关新闻合格。
     score = 100 * len(targets) + 18 * len(themes) + min(32, 8 * len(related_themes)) + min(24, 6 * len(tourism))
+    # Optional broad hints restore discovery coverage, never the content gate.
+    score += min(32, 8 * len(discovery_hints))
     score += 4 if districts else 0
     score -= 35 * len(noise)
     if get("targets") and not targets:
@@ -56,6 +60,7 @@ def article_score(title, plan):
         score -= 30
     reason = "；".join(filter(None, ["对象：" + "、".join(targets) if targets else "",
         "主题：" + "、".join(themes or related_themes or tourism) if themes or related_themes or tourism else "",
+        "发现辅助词：" + "、".join(discovery_hints) if discovery_hints else "",
         "区县辅助命中" if districts else "", "新闻事务降权" if noise else ""]))
     return score, reason or "缺少明确文旅线索"
 

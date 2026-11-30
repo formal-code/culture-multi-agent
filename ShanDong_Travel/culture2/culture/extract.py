@@ -136,7 +136,7 @@ def find_links(html, page_url, site, plan, depth=0, *, page_kind=None):
             continue
         if not is_article:
             # 栏目只进入带主题/对象/区县或视频线索的入口，不穷举网站。
-            hints = (*plan.targets, *plan.themes, *plan.theme_keywords, *plan.districts, *plan.district_aliases,
+            hints = (*plan.targets, *plan.themes, *plan.discovery_keywords, *plan.districts, *plan.district_aliases,
                      *TOURISM_TERMS, "视频", "视听", "影像", "全景")
             if not any(t in title for t in hints):
                 continue
@@ -171,6 +171,14 @@ def search_links(soup, page_url, site, plan, depth):
             media_terms = ('视频', '航拍') if plan.media_type in {'all', 'video'} else ('图片', '摄影')
             queries = [location, *(location + ' ' + term for term in media_terms
                        if term not in plan.exclude_terms), *queries]
+    if len(plan.targets) == 1:
+        # Keep the unqualified target and city query, then diversify within
+        # the current query allowance using explicit themes and media hints.
+        target = plan.targets[0]
+        media_terms = ('视频', '航拍') if plan.media_type in {'all', 'video'} else ('图片', '摄影')
+        modifiers = [*plan.themes[:2], *media_terms]
+        queries.extend(target + ' ' + term for term in modifiers
+                       if term not in target and not any(x in term for x in plan.exclude_terms))
     queries = list(dict.fromkeys(queries))[:config.MAX_SEARCH_QUERIES]
     for form in soup.find_all("form"):
         if form.get("method", "get").lower() != "get":
