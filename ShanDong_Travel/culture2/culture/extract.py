@@ -50,7 +50,7 @@ def normalize_plan(plan):
     return Plan(raw_request=plan.get("raw_request", ""), city=plan.get("city", "聊城"),
                 districts=plan.get("districts", []), targets=plan.get("targets", []),
                 themes=plan.get("themes", []), exclude_terms=plan.get("exclude_terms", []),
-                media_type=plan.get("media_type", "all"))
+                media_type=plan.get("media_type", "all"), purpose=plan["purpose"])
 
 
 def pagination_branch(url):
@@ -164,7 +164,13 @@ def search_links(soup, page_url, site, plan, depth):
         queries.append(plan.city + " " + target)
     if not queries:
         prefix = plan.districts[:1] or [plan.city]
-        queries = [" ".join([*prefix, term]) for term in (plan.theme_keywords or ["文旅"])]
+        queries = [" ".join([*prefix, term]) for term in plan.discovery_keywords]
+        if not plan.themes:
+            # Search the place itself before optional tourism hints.
+            location = prefix[0]
+            media_terms = ('视频', '航拍') if plan.media_type in {'all', 'video'} else ('图片', '摄影')
+            queries = [location, *(location + ' ' + term for term in media_terms
+                       if term not in plan.exclude_terms), *queries]
     queries = list(dict.fromkeys(queries))[:config.MAX_SEARCH_QUERIES]
     for form in soup.find_all("form"):
         if form.get("method", "get").lower() != "get":

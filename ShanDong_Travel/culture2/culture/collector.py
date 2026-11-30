@@ -89,11 +89,15 @@ def collect(raw_request, *, progress=print):
     model = ModelClient(budget)
     web = WebClient(budget, progress=progress)
     try:
-        plan = analyze_request(model, raw_request)
+        plan = finalize_intent(analyze_request(model, raw_request))
         progress("需求解析：聊城；对象 " + ("、".join(plan["targets"]) or "（未指定具体对象）"))
+        progress("素材用途：" + plan["purpose"] + "（不作为内容关键词限制）")
         if plan.get("themes"):
             progress("需求主题：" + "、".join(plan["themes"]))
             progress("主题检索词：" + "、".join(plan.get("theme_keywords", [])))
+        else:
+            progress("需求主题：未指定，按地点与文旅宣传适用性筛选")
+        progress("发现辅助词（非必需匹配）：" + "、".join(plan["discovery_keywords"]))
         progress(f"范围：{len(config.OFFICIAL_SITES)} 个站点；不设总素材、图片或视频的最低数量，不因已通过数量提前停止。")
         progress(f"额度：候选最多 {budget.max_candidates} 项（含下载失败及审核未通过）；网页 {budget.max_pages} 页；模型 {budget.max_calls} 次（含需求解析），可能计费；{budget.max_seconds // 60} 分钟；媒体下载总量 {budget.max_download_bytes / 1024**3:g} GiB")
         return _collect_plan(plan, budget, model, web, progress)

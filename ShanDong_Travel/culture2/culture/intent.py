@@ -27,6 +27,12 @@ THEME_GROUPS = (
 )
 BROAD_THEMES = {name for names, _ in THEME_GROUPS for name in names}
 
+# A creation purpose is not a subject that an article must mention.
+PURPOSE_TERMS = {"文旅宣传", "文旅推广", "旅游宣传", "旅游推广", "城市宣传", "城市推广",
+                 "宣传用途", "宣传推广"}
+DEFAULT_DISCOVERY_KEYWORDS = ("文旅", "旅游", "景点", "景区", "风光", "古城",
+                              "文化", "非遗", "美食", "博物馆", "民俗")
+
 
 def museum_displays_requested(plan):
     """Require an affirmative, verbatim request for displays, not just a museum name."""
@@ -50,8 +56,10 @@ def finalize_intent(plan):
     for term in targets:
         if term in BROAD_THEMES:
             themes.append(term)
-    value["targets"] = list(dict.fromkeys(term for term in targets if term not in BROAD_THEMES))
-    value["themes"] = list(dict.fromkeys(themes))
+    value["purpose"] = "文旅宣传"
+    value["targets"] = list(dict.fromkeys(term for term in targets
+                              if term not in BROAD_THEMES and term not in PURPOSE_TERMS))
+    value["themes"] = list(dict.fromkeys(term for term in themes if term not in PURPOSE_TERMS))
     excluded = value.get("exclude_terms", [])
     words = list(value["themes"])
     for names, synonyms in THEME_GROUPS:
@@ -59,4 +67,8 @@ def finalize_intent(plan):
             words.extend(synonyms)
     value["theme_keywords"] = [word for word in dict.fromkeys(words)
                                if not any(term in word for term in excluded)]
+    # Discovery hints must not become mandatory content requirements.
+    value["discovery_keywords"] = (list(value["theme_keywords"]) if value["themes"] else
+        [word for word in DEFAULT_DISCOVERY_KEYWORDS
+         if not any(term in word for term in excluded)])
     return value
