@@ -39,7 +39,7 @@ class PipelineTests(unittest.TestCase):
                   "category": "古建筑", "requirement_status": "match", "requirement_evidence": "光岳楼",
                   "uncertainties": [], "tags": ["光岳楼"], "is_museum_display": museum_display}
         article_url = "https://example.org/20261119/tower.html"
-        html = ("<h1>光岳楼</h1><div class='article-content'><p>光岳楼坐落在聊城东昌府区古城，"
+        html = ("<h1>光岳楼</h1><div class='article-content'><p>光岳楼坐落在聊城古城，"
                 "文章介绍这座古建筑的楼阁、屋檐与建筑轮廓，为图片提供明确地点来源线索。</p>"
                 "<img src='/tower.jpg' alt='光岳楼'></div>")
         if fail_after_success:

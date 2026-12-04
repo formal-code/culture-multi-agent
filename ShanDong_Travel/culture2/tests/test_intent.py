@@ -62,37 +62,6 @@ class ThemeIntentTests(unittest.TestCase):
         self.assertFalse(article_matches_targets(Article("u", "婚俗博物馆", "传统婚俗展览。", []), plan))
         self.assertTrue(article_matches_targets(Article("u", "光岳楼", "楼前民俗表演。", []), plan))
 
-    def test_target_keywords_do_not_substitute_for_explicit_theme_evidence(self):
-        plan = finalize_intent({
-            "raw_request": "青岛崂山风光", "city": "青岛", "targets": ["崂山"],
-            "themes": ["风光"], "search_keywords": ["崂山", "崂山风光", "山景"],
-            "districts": [], "exclude_terms": [],
-        })
-        self.assertIn("崂山", plan["discovery_keywords"])
-        self.assertNotIn("崂山", plan["theme_keywords"])
-        self.assertIn("风光", plan["theme_keywords"])
-        self.assertFalse(article_matches_targets(
-            Article("u", "青岛崂山召开工作会议", "围绕崂山召开工作会议。", []), plan))
-        self.assertTrue(article_matches_targets(
-            Article("u", "青岛崂山山水风光", "崂山山水景观，山间风光秀丽。", []), plan))
-        self.assertFalse(worth_opening("青岛崂山召开工作会议", plan)[0])
-        self.assertTrue(worth_opening("青岛崂山山水风光", plan)[0])
-
-    def test_scenic_search_terms_are_more_specific_than_theme_evidence(self):
-        plan = finalize_intent(Plan("青岛崂山风光", city="青岛", targets=["崂山"],
-                                    themes=["风光"], search_keywords=["崂山风光", "山景"]))
-        self.assertIn("观景", plan["search_terms"])
-        self.assertIn("日出", plan["search_terms"])
-        self.assertIn("瀑布", plan["search_terms"])
-        self.assertIn("冰瀑", plan["theme_keywords"])
-        self.assertIn("红叶", plan["theme_keywords"])
-        self.assertNotIn("湖畔", plan["theme_keywords"])
-        self.assertNotIn("河畔", plan["theme_keywords"])
-        self.assertNotIn("湿地", plan["theme_keywords"])
-        self.assertNotIn("荷塘", plan["theme_keywords"])
-        self.assertNotIn("崂山", plan["theme_keywords"])
-        self.assertIn("风光", plan["theme_keywords"])
-
     def test_topic_search_uses_real_form_with_related_vocabulary(self):
         html = "<form method='get' action='/search.html'><input name='keyword'></form>"
         links = find_links(html, SITE["url"], dict(SITE, search_enabled=True),

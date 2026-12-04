@@ -12,7 +12,7 @@ from uuid import uuid4
 import app_config as config
 import team_interfaces as team
 from script_adapter import normalize_selected_script
-from integrated_agent import _validate_inputs, generate_adaptations
+from integrated_agent import _validate_inputs, create_dashscope_model_call, generate_adaptations
 
 STAGES = ('research', 'planning', 'evaluation', 'adaptation', 'video')
 StageCallback = Callable[[str, str, str], None]
@@ -51,22 +51,14 @@ def validate_research(data: dict[str, Any]) -> None:
 
 def run_content_workflow(state: WorkflowState, on_event: StageCallback, model_call=None) -> WorkflowState:
     """依次调用团队模块。异常交给前端处理，state 中已完成结果不会丢失。"""
+    def emit(stage: str, status: str, message: str) -> None:
+        state.stages[stage] = (status, message)
+        on_event(stage, status, message)
+
     if not state.prompt.strip():
         raise ValueError('创作要求不能为空')
     if config.PIPELINE_MODE not in {'agents', 'local'}:
         raise ValueError('TRAVEL_PIPELINE_MODE 只能为 agents 或 local')
-    from team_ab_bridge import WorkerLogRelay
-    log_relay = WorkerLogRelay("工作流")
-    last_logged, last_log_time = None, 0.0
-    def emit(stage: str, status: str, message: str) -> None:
-        nonlocal last_logged, last_log_time
-        state.stages[stage] = (status, message)
-        now = time.monotonic()
-        if (stage, status) != last_logged or now-last_log_time >= 15:
-            log_relay.write(f"{stage} {status}：{message}")
-            last_logged, last_log_time = (stage, status), now
-        on_event(stage, status, message)
-
     local = config.PIPELINE_MODE == 'local'
     active = 'research'
     try:
@@ -198,7 +190,7 @@ def run_content_workflow(state: WorkflowState, on_event: StageCallback, model_ca
         )
 
         active = 'adaptation'
-        emit(active, 'running', 'C测评已完成，正在生成三个平台版本，本次适配最多等待240秒……')
+        emit(active, 'running', '正在生成抖音、快手和小红书版本……')
         if (
                 local
                 and not config.USE_REAL_C_IN_LOCAL
@@ -211,13 +203,8 @@ def run_content_workflow(state: WorkflowState, on_event: StageCallback, model_ca
                 raise ValueError('本地适配结果与当前筛选脚本主题或编号不一致')
             state.adaptations = _assemble_output(data, candidate['script'], candidate['candidate_id'], {'topic': state.evaluated['topic']})
         else:
-            if model_call is not None:
-                state.adaptations = generate_adaptations(state.research, state.evaluated, model_call)
-            else:
-                from team_ab_bridge import adapt_platforms
-                state.adaptations = adapt_platforms(
-                    state.research, state.evaluated, state.assets_base_dir,
-                    on_progress=lambda message: emit("adaptation", "running", message))
+            call = model_call if model_call is not None else create_dashscope_model_call()
+            state.adaptations = generate_adaptations(state.research, state.evaluated, call)
         emit(active, 'complete', '三个平台版本已就绪')
         emit('video', 'pending', '请选择一个平台生成视频')
         return state
@@ -227,8 +214,6 @@ def run_content_workflow(state: WorkflowState, on_event: StageCallback, model_ca
     except Exception:
         emit(active, 'error', '当前步骤未完成，请稍后重试或联系项目维护者')
         raise
-    finally:
-        log_relay.close()
 
 
 def run_video_review(state: WorkflowState, platform: str, on_progress=None):

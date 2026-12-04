@@ -5,13 +5,12 @@ from copy import deepcopy
 import json
 import os
 from pathlib import Path
-from queue import Empty, Full, Queue
+from queue import Empty, Queue
 import re
 import subprocess
 import sys
 from threading import Thread
 import time
-from uuid import uuid4
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
@@ -105,56 +104,6 @@ def normalize_research(raw, delivery_dir):
     return result
 
 
-def worker_progress_status(detail, started, last_activity, now):
-    """Separate total phase duration from time since the worker last spoke."""
-    message = f"{detail}。本阶段累计 {int(max(0, now-started))} 秒"
-    idle = int(max(0, now-last_activity))
-    if idle >= 30:
-        message += f"；距后台上次消息 {idle} 秒，正在等待响应"
-    return message
-
-
-class WorkerLogRelay:
-    """Keep a slow console/log sink out of the result and heartbeat loop."""
-    def __init__(self, stage):
-        self.stage = stage
-        self.pending = Queue(maxsize=128)
-        self.dropped = 0
-        self.thread = Thread(target=self._run, daemon=True)
-        self.thread.start()
-
-    def _run(self):
-        while True:
-            message = self.pending.get()
-            if message is None:
-                return
-            try:
-                print(f"[{self.stage.upper()}] {message}", flush=True)
-            except Exception:
-                # Console availability must never decide workflow success.
-                pass
-
-    def write(self, message):
-        try:
-            self.pending.put_nowait(safe_message(message))
-        except Full:
-            # Only duplicate console lines are expendable; protocol events
-            # continue through the separate worker-message queue unchanged.
-            self.dropped += 1
-
-    def close(self):
-        # Bound shutdown even when the console is blocked permanently.
-        try:
-            self.pending.put_nowait(None)
-        except Full:
-            try:
-                self.pending.get_nowait()
-            except Empty:
-                pass
-            self.pending.put_nowait(None)
-        self.thread.join(timeout=0.2)
-
-
 def run_worker(stage, payload, *, timeout, on_progress=None):
     """子进程隔离A的顶层config/culture导入，避免污染Streamlit及C的配置。"""
     child_env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
@@ -173,39 +122,33 @@ def run_worker(stage, payload, *, timeout, on_progress=None):
             messages.put(None)
     reader_thread = Thread(target=reader, daemon=True)
     reader_thread.start()
-    log_relay = WorkerLogRelay(stage)
     started, last_emit, closed, error, result = time.monotonic(), 0., False, None, None
-    last_activity = started
-    detail = {"a": "正在搜集并审核本次素材", "b": "正在策划并自查候选脚本",
-              "d": "正在进行多平台适配"}.get(stage, "正在处理任务")
+    detail = "正在搜集并审核本次素材" if stage == "a" else "正在策划并自查候选脚本"
     try:
         process.stdin.write(json.dumps(payload, ensure_ascii=False))
         process.stdin.close()
         while not closed or process.poll() is None:
             if time.monotonic() - started > timeout:
-                raise TimeoutError({"a": "A采集等待超时", "b": "B策划等待超时",
-                    "d": f"平台适配达到{timeout:g}秒上限，已终止本次适配进程；已选脚本仍保留"}.get(stage, "任务等待超时"))
+                raise TimeoutError("A采集等待超时" if stage == "a" else "B策划等待超时")
             try:
                 line = messages.get(timeout=.25)
             except Empty:
                 line = ""
-            if line:
-                last_activity = time.monotonic()
             if line is None:
                 closed = True
             elif line.startswith(EVENT_PREFIX):
                 event = json.loads(line[len(EVENT_PREFIX):])
                 if event.get("kind") == "progress":
-                    detail = safe_message(event["message"])
+                    detail = str(event["message"])
                 elif event.get("kind") == "result":
                     result = event["result"]
                 elif event.get("kind") == "error":
                     error = safe_message(event["message"])
             elif line:
-                log_relay.write(line)
+                print(f"[{stage.upper()}] {safe_message(line)}", flush=True)
             now = time.monotonic()
             if on_progress and now-last_emit >= 1:
-                on_progress(worker_progress_status(detail, started, last_activity, now))
+                on_progress(f"{detail}，已等待 {int(now-started)} 秒……")
                 last_emit = now
         code = process.wait(timeout=5)
         if code or error or result is None:
@@ -225,20 +168,6 @@ def run_worker(stage, payload, *, timeout, on_progress=None):
         process.stdout.close()
         if not process.stdin.closed:
             process.stdin.close()
-        log_relay.close()
-
-
-def adapt_platforms(research, evaluated, assets_base_dir, *, on_progress=None):
-    """Bound the complete adaptation, including a stalled streaming response."""
-    root = Path(assets_base_dir).resolve() / "platform_adaptation" / uuid4().hex
-    root.mkdir(parents=True, exist_ok=False)
-    input_path, output_path = root / "input.json", root / "output.json"
-    write_json(input_path, {"research": research, "evaluated": evaluated})
-    result = run_worker("d", {"input_path": str(input_path), "output_path": str(output_path)},
-                        timeout=240, on_progress=on_progress)
-    if Path(result.get("output_path", "")).resolve() != output_path:
-        raise ValueError("平台适配返回路径与本次任务不一致")
-    return read_json(output_path)
 
 
 def collect_with_a(prompt, work_dir, on_progress=None):
