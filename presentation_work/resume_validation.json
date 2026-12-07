@@ -1,0 +1,14 @@
+{
+  "ppt/media/": true,
+  "ppt/slideMasters/": true,
+  "ppt/slideLayouts/": true,
+  "ppt/theme/": true,
+  "slides": 20,
+  "exact_geometry_and_typography_preserved": true,
+  "all_shape_ids_and_order_preserved": true,
+  "pptx_opens_in_powerpoint": true,
+  "source_template_sha256": "4bfca987493a41ba87767613541a551beaf36f0584d56926e324682df1950289",
+  "output_sha256": "3b945bc96b16ee77594348021724af8d84be0bf1f6d9cd8da7194bbc634d4553",
+  "output_bytes": 56172724,
+  "scope": "Text filling only. Original media and chart artwork retained as requested. Unknown team details left blank."
+}

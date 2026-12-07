@@ -114,11 +114,21 @@ def build_prompt(angle_name, angle_desc, facts, user_input, brief):
     asset_list = "\n".join(asset_rows) or "(没有可用素材)"
     fact_ids = "、".join(f["id"] for f in facts["facts"])
     dur = brief["target_duration"]["value"]
+    min_segment_seconds = min(8, dur)
+    min_segments = (dur + 14) // 15
+    max_segments = dur // min_segment_seconds
     extra = ""
     if brief["audience"]["value"]:
         extra += "\n目标受众：%s" % brief["audience"]["value"]
     if brief["goal"]["value"]:
         extra += "\n传播目标：%s" % brief["goal"]["value"]
+    extra += (
+        f"\n时长规则：目标总时长为{dur}秒；"
+        f"分镜数量为{min_segments}至{max_segments}段；"
+        f"每段{min_segment_seconds}至15秒，使用整数秒；"
+        f"所有分镜时长合计必须恰好等于{dur}秒。"
+        "每段配音按约3字/秒编写，保留停顿时间。"
+    )
     return """你是短视频策划。用户想做：%s%s
 
 请从【%s】的角度写一份%d秒竖版短视频脚本。%s。
@@ -151,14 +161,15 @@ def build_prompt(angle_name, angle_desc, facts, user_input, brief):
 - subtitle 里出现 [F01] 这类事实编号（编号只能写在 fact_ids 数组里）
 - 某段 fact_ids 里出现该素材「可配事实」之外的编号
 - 某段 visual 没有原样包含该素材的「画面原样使用」文字
-- 单段时长不在 8-15 秒
+- 单段时长不符合上面的时长规则
 - 某段 vo 字数低于 duration×2
 - 同一个素材被用了两次以上
 
-输出要求：4-6段，总时长必须=%d秒。
-先写每段 vo：每段 40-60 字（含标点），只说一个信息点，不要堆砌修饰语。
-再按 4 字/秒 反推 duration：duration = round(vo字数/4)，必须在 8-15 秒之间，各段相加必须正好 %d 秒。
-从素材清单里挑 4-6 个最贴合本角度的素材，每个素材只能使用一次，不要重复用同一个文件。
+输出要求：段数遵守上面的时长规则，总时长必须=%d秒。
+先按总时长安排分镜，再写每段 vo，字数约为该段秒数的3倍，只说一个信息点，不要堆砌修饰语。
+duration 以分镜时间安排为准，不要为容纳更多文案而延长；
+文案读不完时优先精简，各段相加必须正好 %d 秒。
+按分镜数量，从素材清单里挑最贴合本角度的素材，每个素材只能使用一次，不要重复用同一个文件。
 素材清单（文件｜可配事实｜画面原样使用）：
 %s
 （asset_type：.mp4写"video"，图片写"image"）；fact_ids只能从该段素材的「可配事实」里选（全部可选范围：%s），没有就写[]。vo 只能说事实和素材描述里有的内容，不许自行补画面。""" % (user_input, extra, angle_name, dur, angle_desc, facts_text, elements, dur, dur, dur, asset_list, fact_ids)
@@ -185,20 +196,34 @@ def parse_json(text):
         text = text[text.find("{"): text.rfind("}") + 1]
     return json.loads(text)
 
-def check_script(script, asset_map=None):
+def check_script(script, asset_map=None, expected_duration=None):
     asset_map = asset_map or {}
     issues = []
     segs = script.get("segments", [])
     if not segs:
         return ["segments 为空"]
     total = sum(s.get("duration", 0) for s in segs)
-    want = script.get("total_duration", 60)
+    want = (
+        expected_duration
+        if expected_duration is not None
+        else script.get("total_duration", 60)
+    )
+
+    if script.get("total_duration") != want:
+        issues.append(
+            "脚本总时长必须为用户要求的%s秒，当前为%s秒"
+            % (want, script.get("total_duration"))
+        )
     if total != want:
         issues.append("时长合计 %s 秒，应为 %s 秒" % (total, want))
     for s in segs:
         dur = s.get("duration", 0)
-        if dur < 8 or dur > 15:
-            issues.append("第%s段时长 %s 秒，应在 8-15 秒之间" % (s.get("no"), dur))
+        minimum = min(8, want)
+        if dur < minimum or dur > 15:
+            issues.append(
+                "第%s段时长%s秒，应在%s至15秒之间"
+                % (s.get("no"), dur, minimum)
+            )
         n = len(s.get("vo", ""))
         limit = dur * 4
         low = dur * 2
@@ -252,7 +277,11 @@ def gen_one(angle, facts, user_input, brief, asset_map=None, max_try=3):
     script, issues = None, []
     for attempt in range(max_try):
         script = parse_json(call_llm(prompt))
-        issues = check_script(script, asset_map)
+        issues = check_script(
+            script,
+            asset_map,
+            expected_duration=brief["target_duration"]["value"],
+        )
         if not issues:
             break
         print("  【%s】第%d版不合格：%s" % (name, attempt + 1, " / ".join(issues)))

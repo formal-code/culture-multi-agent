@@ -1,0 +1,9 @@
+{
+  "job_id": "b2ad4ef7b4b4478e836ec27f3556776f",
+  "stage": "planning",
+  "status": "complete",
+  "fixture_task_id": "shandong_mixed_media_fixture_20261121",
+  "fixture_directory": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001",
+  "source_fact_count": 0,
+  "source_facts_absent": true
+}

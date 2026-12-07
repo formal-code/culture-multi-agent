@@ -1,0 +1,686 @@
+{
+  "status": "采集完成",
+  "reason": "当前发现的相关文章/栏目队列已探索完毕；通过 1 份（图片 0，视频 1）",
+  "plan": {
+    "raw_request": "生成一条关于聊城东昌湖的视频，30s",
+    "city": "聊城",
+    "districts": [],
+    "targets": [
+      "东昌湖"
+    ],
+    "themes": [],
+    "exclude_terms": [],
+    "media_type": "video",
+    "museum_display_requested": false,
+    "museum_display_request_evidence": "",
+    "theme_keywords": []
+  },
+  "pages_read": 50,
+  "candidates_attempted": 1,
+  "model_calls": 2,
+  "requests": 61,
+  "elapsed_seconds": 100.8,
+  "started_at": "2026-12-05T10:04:15+00:00",
+  "visited_pages": [
+    {
+      "url": "https://www.lcxw.cn/",
+      "title": "聊城新闻网首页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/yaowen/shehui/20261201/192252.html",
+      "title": "东昌湖畔的变与不变——聊城市2026年民生亮点主题系列报道①",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 100,
+      "relevance_reason": "对象：东昌湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/yaowen/liaochengzhengqing/20261202/192299.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 65,
+      "relevance_reason": "对象：东昌湖；新闻事务降权"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/",
+      "title": "视听",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "title": "10 精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 100,
+      "relevance_reason": "对象：东昌湖"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/",
+      "title": "聊城市人民政府首页",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 1,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11232/doc_6b10da2a59ea89307cd49a51.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11744/",
+      "title": "聊城市人民政府文旅/视频栏目入口",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 3,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_16533/doc_662cb1c49294374d1ab2ad93.html",
+      "title": "莘县红庙红色文化旅游景区",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/",
+      "title": "聊城市文化和旅游局首页",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949caeaca39563852dcd11.html",
+      "title": "东昌湖",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 100,
+      "relevance_reason": "对象：东昌湖"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/",
+      "title": "聊城市文化和旅游局文旅/视频栏目入口",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 8,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_6394941caca39563852dadb1.html",
+      "title": "​聊城中国运河文化博物馆婚俗分馆",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949422aca39563852dadb7.html",
+      "title": "聊城中国运河文化博物馆契约分馆",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "http://www.dongchangfu.gov.cn/",
+      "title": "东昌府区人民政府首页",
+      "site": "东昌府区人民政府",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/",
+      "title": "大众网聊城首页",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/jcsp/",
+      "title": "视频",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/",
+      "title": "文旅聊城",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202402/t20240227_13733089.htm",
+      "title": "游古城、看非遗、赏民俗！聊城市民俗文化节年味“拉满”",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/",
+      "title": "中国运河文化博物馆首页",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 8,
+      "new_article_links": 8,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1085/15.html",
+      "title": "社教活动 运河文化博物馆开展非遗面塑里的红色传承之旅核心价值观主题活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 3,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1116/1.html",
+      "title": "05/22 2026 五一收官！运博的快乐回忆请查收~ 五天假期，顷刻落幕；“趣”游运博，暖意相伴。这个五一，中国运河文化博物馆游人如织、暖意融融，市民游客奔赴而来，在千年运河中，赴一场集展览、手工、科普、非遗于一体的文化之约，用欢笑与收获，定格这个假期最美好的瞬间。假日好时光，文博不打烊！即刻解锁假日小确幸一起回顾这场五一之旅～特展吸睛，解锁AI新玩法“AI游聊城”数智文旅体验展内人头攒动，市民游客慕名而来，现",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": -12,
+      "relevance_reason": "缺少明确文旅线索"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1101/15.html",
+      "title": "社教活动 中国运河文化博物馆举办“考古探源 匠心续脉”国际博物馆日系列活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1102/15.html",
+      "title": "社教活动 聊城市5·18国际博物馆日系列活动启动仪式在中国运河文化博物馆举办",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/",
+      "title": "短视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/",
+      "title": "视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/2.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/2.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/3.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_16533/doc_639482b9f8ab1b326469ea5e.html",
+      "title": "景阳冈酒文化旅游景区",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26879/",
+      "title": "聊城市文化和旅游局文旅/视频栏目入口",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26899/",
+      "title": "文旅动态",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26905/",
+      "title": "旅游商品",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/",
+      "title": "物质文化遗产",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/",
+      "title": "非物质文化遗产",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 7,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1092/15.html",
+      "title": "社教活动 中国运河文化博物馆开展童心颂古诗·赤诚爱国情青少年核心价值观主题教育活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119/4.html",
+      "title": "06/02 2026 2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1114/1.html",
+      "title": "05/18 2026 5 · 18 国际博物馆日 | 架运河之桥 连古今之脉 中国运河文化博物馆讲好运河故事",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1100/3.html",
+      "title": "公益鉴定 | 中国运河文化博物馆将举办“大运甄宝·宝藏新生”文物公益鉴定活动 2025-06-03",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/3.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_682fd475d9c1b65f8555127e.html",
+      "title": "文化和旅游部办公厅关于开展2025年 “文化和自然遗产日”非遗宣传 展示活动的通知",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：旅游、非遗、文化"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_678e086798c71fda738b2667.html",
+      "title": "菜屯镇：赶“运河大集”赏“非遗”文化",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：非遗、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1049/4.html",
+      "title": "聊城运河文化博物馆“五一”专家讲解公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048/4.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：博物馆、文化、运河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061/4.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0
+    }
+  ],
+  "failures": [
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11232/doc_6b10da2a59ea89307cd49a51.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_16533/doc_639482a8f8ab1b326469ea4c.html",
+      "title": "东昌湖景区",
+      "reason": "读取失败/超时：www.liaocheng.gov.cn（ReadTimeout）"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_16533/doc_662cb1c49294374d1ab2ad93.html",
+      "title": "莘县红庙红色文化旅游景区",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_6394941caca39563852dadb1.html",
+      "title": "聊城市文化和旅游局 - 旅游景区 - ​聊城中国运河文化博物馆婚俗分馆",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949422aca39563852dadb7.html",
+      "title": "聊城市文化和旅游局 - 旅游景区 - 聊城中国运河文化博物馆契约分馆",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202402/t20240227_13733089.htm",
+      "title": "游古城、看非遗、赏民俗！聊城市民俗文化节年味“拉满”",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://zrghj.liaocheng.gov.cn/",
+      "title": "聊城市自然资源和规划局首页",
+      "reason": "域名解析失败：zrghj.liaocheng.gov.cn"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1085/15.html",
+      "title": "社教活动 运河文化博物馆开展非遗面塑里的红色传承之旅核心价值观主题活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1116/1.html",
+      "title": "五一收官！运博的快乐回忆请查收~",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1101/15.html",
+      "title": "社教活动 中国运河文化博物馆举办“考古探源 匠心续脉”国际博物馆日系列活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1102/15.html",
+      "title": "社教活动 聊城市5·18国际博物馆日系列活动启动仪式在中国运河文化博物馆举办",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/3.html",
+      "reason": "该栏目连续多页没有新的相关文章，停止翻页"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_16533/doc_639482b9f8ab1b326469ea5e.html",
+      "title": "景阳冈酒文化旅游景区",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1092/15.html",
+      "title": "社教活动 中国运河文化博物馆开展童心颂古诗·赤诚爱国情青少年核心价值观主题教育活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119/4.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1114/1.html",
+      "title": "5 · 18 国际博物馆日 | 架运河之桥 连古今之脉 中国运河文化博物馆讲好运河故事",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1100/3.html",
+      "title": "公益鉴定 | 中国运河文化博物馆将举办“大运甄宝·宝藏新生”文物公益鉴定活动",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/3.html",
+      "reason": "该栏目连续多页没有新的相关文章，停止翻页"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_682fd475d9c1b65f8555127e.html",
+      "title": "聊城市文化和旅游局 - 非物质文化遗产 - 文化和旅游部办公厅关于开展2025年 “文化和自然遗产日”非遗宣传 展示活动的通知",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_678e086798c71fda738b2667.html",
+      "title": "聊城市文化和旅游局 - 非物质文化遗产 - 菜屯镇：赶“运河大集”赏“非遗”文化",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1049/4.html",
+      "title": "聊城运河文化博物馆“五一”专家讲解公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048/4.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061/4.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "reason": "未识别到独立文章正文"
+    }
+  ],
+  "selected_asset_ids": [
+    "asset_53b21b75b5ac00fa"
+  ],
+  "minimum_counts_enabled": false,
+  "approved_counts": {
+    "total": 1,
+    "image": 0,
+    "video": 1
+  },
+  "download_bytes": 105110840,
+  "limits": {
+    "pages": 280,
+    "candidates": 500,
+    "model_calls": 501,
+    "requests": 1800,
+    "seconds": 5400,
+    "download_bytes": 16106127360
+  }
+}

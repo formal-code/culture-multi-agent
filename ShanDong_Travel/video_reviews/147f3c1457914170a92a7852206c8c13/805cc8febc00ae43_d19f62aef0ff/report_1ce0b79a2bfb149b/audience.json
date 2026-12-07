@@ -1,0 +1,8 @@
+{
+  "conclusion": "用户未指定明确受众；从视频内容推断可能面向关注聊城本地文化、体育赛事或文旅发展的群体",
+  "evidence_ids": [
+    "TASK"
+  ],
+  "nature": "合理推断",
+  "uncertainty": "brief中target_audience为null，无直接观众画像数据支持具体人群划分"
+}

@@ -1,0 +1,3843 @@
+{
+  "status": "预算停止",
+  "reason": "达到网页总额度 280；通过 12 份（图片 0，视频 12）",
+  "plan": {
+    "raw_request": "创作地点：山东省，聊城市。\n目标景区或文化对象：聊城东昌湖。\n视频总时长：严格30秒，分镜合计必须一致。\n创作目的：景区介绍。\n主要受众：大众游客。\n表达风格：轻松活泼。表达轻快、有趣，使用简洁口语，不夸大事实。\n内容重点：自然风光、建筑特色。\n仅使用实际素材与有来源的信息，不编造地点、历史或服务信息。",
+    "city": "聊城",
+    "districts": [],
+    "targets": [
+      "东昌湖"
+    ],
+    "themes": [
+      "自然风光",
+      "建筑特色"
+    ],
+    "exclude_terms": [],
+    "media_type": "video",
+    "museum_display_requested": false,
+    "museum_display_request_evidence": "",
+    "theme_keywords": [
+      "自然风光",
+      "建筑特色",
+      "风光",
+      "风景",
+      "湖",
+      "河",
+      "湿地",
+      "山水",
+      "荷塘",
+      "自然景观",
+      "落日",
+      "日出"
+    ]
+  },
+  "pages_read": 280,
+  "candidates_attempted": 28,
+  "model_calls": 14,
+  "requests": 333,
+  "elapsed_seconds": 423.2,
+  "started_at": "2026-12-05T12:07:58+00:00",
+  "visited_pages": [
+    {
+      "url": "https://www.lcxw.cn/",
+      "title": "聊城新闻网首页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 6,
+      "new_article_links": 4,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/yaowen/shehui/20261201/192252.html",
+      "title": "东昌湖畔的变与不变——聊城市2026年民生亮点主题系列报道①",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/yaowen/liaochengzhengqing/20261202/192299.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 81,
+      "relevance_reason": "对象：东昌湖；主题：湖、河；新闻事务降权"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/",
+      "title": "视听",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "title": "10 精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/",
+      "title": "聊城市人民政府首页",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 1,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11232/doc_6b10da2a59ea89307cd49a51.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "site": "聊城市人民政府",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/",
+      "title": "聊城市文化和旅游局首页",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 8,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949caeaca39563852dcd11.html",
+      "title": "东昌湖",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/",
+      "title": "聊城市文化和旅游局文旅/视频栏目入口",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 9,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_6394941caca39563852dadb1.html",
+      "title": "​聊城中国运河文化博物馆婚俗分馆",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949422aca39563852dadb7.html",
+      "title": "聊城中国运河文化博物馆契约分馆",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/",
+      "title": "大众网聊城首页",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/jcsp/",
+      "title": "视频",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lbt/202607/t20260729_17975541.htm",
+      "title": "这座聊城地标，凭什么是“千里运河第一楼”？",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 0,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/",
+      "title": "文旅聊城",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 8,
+      "new_article_links": 6,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202402/t20240227_13733089.htm",
+      "title": "游古城、看非遗、赏民俗！聊城市民俗文化节年味“拉满”",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/",
+      "title": "中国运河文化博物馆首页",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "home",
+      "discovered_links": 15,
+      "new_article_links": 15,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1085/15.html",
+      "title": "社教活动 运河文化博物馆开展非遗面塑里的红色传承之旅核心价值观主题活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 4,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1116/1.html",
+      "title": "05/22 2026 五一收官！运博的快乐回忆请查收~ 五天假期，顷刻落幕；“趣”游运博，暖意相伴。这个五一，中国运河文化博物馆游人如织、暖意融融，市民游客奔赴而来，在千年运河中，赴一场集展览、手工、科普、非遗于一体的文化之约，用欢笑与收获，定格这个假期最美好的瞬间。假日好时光，文博不打烊！即刻解锁假日小确幸一起回顾这场五一之旅～特展吸睛，解锁AI新玩法“AI游聊城”数智文旅体验展内人头攒动，市民游客慕名而来，现",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": -12,
+      "relevance_reason": "缺少明确文旅线索"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1101/15.html",
+      "title": "社教活动 中国运河文化博物馆举办“考古探源 匠心续脉”国际博物馆日系列活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1102/15.html",
+      "title": "社教活动 聊城市5·18国际博物馆日系列活动启动仪式在中国运河文化博物馆举办",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/",
+      "title": "短视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/",
+      "title": "视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/2.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/2.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/3.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26879/",
+      "title": "聊城市文化和旅游局文旅/视频栏目入口",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_639491b4aca39563852da688.html",
+      "title": "茌平四照楼风景区",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：风景"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26899/",
+      "title": "文旅动态",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26905/",
+      "title": "旅游商品",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/",
+      "title": "物质文化遗产",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 8,
+      "new_article_links": 3,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202503/t20250320_15681476.htm",
+      "title": "临清充分发挥运河文化资源优势，2024年共吸引游客510万人次",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202401/t20240122_13553538.htm",
+      "title": "2024春节山东乡村文化旅游节暨山东省“冬季黄河大集”（聊城）启动仪式举行",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202511/t20251118_16737283.htm",
+      "title": "“两河明珠 ‘京’彩绽放” 前门・中华美食荟山东周暨聊城文商农旅北京宣推活动举办",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202511/t20251118_16737282.htm",
+      "title": "第十七届江北水城・两河明珠（聊城）葫芦文化艺术节举行",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202503/t20250320_15681473.htm",
+      "title": "AI看聊城｜Deepseek眼中的聊城：舌尖上的运河记忆与农耕风情",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1092/15.html",
+      "title": "社教活动 中国运河文化博物馆开展童心颂古诗·赤诚爱国情青少年核心价值观主题教育活动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119/4.html",
+      "title": "06/02 2026 2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1114/1.html",
+      "title": "05/18 2026 5 · 18 国际博物馆日 | 架运河之桥 连古今之脉 中国运河文化博物馆讲好运河故事",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1100/3.html",
+      "title": "公益鉴定 | 中国运河文化博物馆将举办“大运甄宝·宝藏新生”文物公益鉴定活动 2025-06-03",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20261019/189617.html",
+      "title": "来第十八届江北水城·两河明珠（聊城）葫芦文化艺术节 感受云南澜沧非遗手作",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/",
+      "title": "视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/",
+      "title": "横屏视频",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/3.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/4.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_684aa091929dd8b5c8ffb7a5.html",
+      "title": "文化和自然遗产日｜聊城古八景流动展览及非遗文化走进湖北社区",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：湖"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_67e6179b34a0dcd1e37e072a.html",
+      "title": "聊诚评丨黄河水利遗产：黄河文化的有形 “注脚”",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_676a6b26bd7535fb17603483.html",
+      "title": "运河传韵 铸就齐鲁辉煌",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/",
+      "title": "非物质文化遗产",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 7,
+      "new_article_links": 2,
+      "pagination_links": 0
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_678e086798c71fda738b2667.html",
+      "title": "菜屯镇：赶“运河大集”赏“非遗”文化",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/whjh/",
+      "title": "网红江湖",
+      "site": "大众网聊城",
+      "status": "read",
+      "kind": "column",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1049/4.html",
+      "title": "聊城运河文化博物馆“五一”专家讲解公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 2,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048/4.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061/4.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/4.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260911/187319.html",
+      "title": "国际青年中国行 一运河文化遗产行（聊城站）：惊艳！一场跨越国界的国风之旅",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/5.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/5.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/6.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_682fd475d9c1b65f8555127e.html",
+      "title": "文化和旅游部办公厅关于开展2025年 “文化和自然遗产日”非遗宣传 展示活动的通知",
+      "site": "聊城市文化和旅游局",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 6,
+      "relevance_reason": "主题：旅游、非遗、文化"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1115/1.html",
+      "title": "水脉•地域•运河—运河地域特色与文化共生主题学术交流会暨“运通九州—大运河与五大水系的千年对话”展开幕",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/list/2.html",
+      "title": "运河之窗",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 9,
+      "new_article_links": 4,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1000/2.html",
+      "title": "01/12 2024 展览 | 聊城中国运河文化博物馆25件文物亮相“汤汤大河 生生不息”——山东地区黄河文明特展",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/930/2.html",
+      "title": "12/12 2020 【新添宝贝】清康熙帝御碑被聊城中国运河文化博物馆收藏 2020年10月，梁水镇邱庄发现一通清康熙帝御碑，上书：“绿水本无忧，因风皱□”，右上角钤印“渊鉴斋”（清康熙帝的书斋名，在畅春园内），此碑残长135厘米，宽 35厘米，厚 12厘米，底部残损缺失。据清嘉庆版《东昌府志》记载：“四十二年（1703）癸未，南巡由水路经聊城等处。所过州县，去年未完地丁钱粮，通行蠲（juān 释义：积存）免。又五月大雨，饥，诏免田",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/zt/3.html",
+      "title": "常设展览 四楼九号展厅 运河风情展厅",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 1,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260514/177000.html",
+      "title": "黄昏时分 收船归来 落日下的东昌湖",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 116,
+      "relevance_reason": "对象：东昌湖；主题：湖、落日"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/2.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 7,
+      "new_article_links": 5,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/6.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/7.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260507/172880.html",
+      "title": "游船如织 景美如画 东昌湖水上观光升温",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1103/15.html",
+      "title": "社教活动 “流动的史诗”大运河聊城段图片展暨纪念反法西斯战争胜利80周年红色精神展进校园活动正式启动",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1059/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（永通闸、梁乡闸、土桥闸） 2024-05-29",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1057/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（周家店、通济桥闸） 2024-05-23 如果说大运河是首流淌的歌那么运河闸就是篇凝固的诗宋代苏辙有佳句“扁舟未遽解，坐待两闸平”形容乘船过运河闸古人的智慧令人叹为观止运河上的座座船闸见证了古代中国人驾驭大自然的智慧、技术和伟力周家店闸始建于元代大德四年（公元1300年），因临近周家店村而得名。民国改建为箱形现代船闸，称周家店船闸，又名周店闸。位于今聊城市东昌府区周店村西运河故道上。该闸南至七级下闸",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1056/2.html",
+      "title": "转承启合——中国大运河聊城段船闸 2024-05-20",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1044/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（阿城上、下闸） 2024-04-25",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260506/171850.html",
+      "title": "聊城中国运河文化博物馆单日客流量突破1万人次",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/3.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/7.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260429/168897.html",
+      "title": "2026中国大运河（临清）戏剧美食文化交流暨全市职工综合体能挑战大赛即将开幕",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/8.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/803.html",
+      "title": "大运河流经城市简介",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1041/2.html",
+      "title": "04/19 2024 转承启合——中国大运河聊城段船闸（荆门上、下闸）",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/401/2.html",
+      "title": "01/30 2018 大运河风情聊城故事之渔夫与梅花鹿 在鲁西流传这样一个故事 。从前，有一个渔夫出海去打鱼，突然遇上了暴风雨，海面上波涛骤起，渔夫急忙把船划向附近的一个小岛，用绳索把小船系到岛下的一块礁石上，冒雨爬上了小岛，想找个地方避避风雨。一会儿雨停了，又过了一会，晴空万里，灿烂的阳光普照整个小岛。渔夫沿着崎岖的山路登上了一个小山头，只见雨后的岛上树木葱茏，遍地奇花异草，散发着阵阵清香。远处山头上几股清泉飘",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 2,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/397/2.html",
+      "title": "聊城中国运河文化博物馆章程",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/881/2.html",
+      "title": "大运河“申遗”进入关键期",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/4.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/8.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/9.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260330/158633.html",
+      "title": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 122,
+      "relevance_reason": "对象：东昌湖；主题：风景、湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260320/157924.html",
+      "title": "春日的东昌湖畔热闹非凡 快乐真的会传染",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/802/2.html",
+      "title": "阳谷全力打造运河古镇",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/403/2.html",
+      "title": "大运河风情聊城故事之姊妹俩与黄金花",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/880/2.html",
+      "title": "大运河申遗地方发力 济宁年底前修缮申遗点",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/803/2.html",
+      "title": "大运河流经城市简介",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/407/2.html",
+      "title": "大运河风情聊城故事之教授与猎人",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/5.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/9.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/10.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/6.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20260127/152200.html",
+      "title": "冰封东昌湖 候鸟舞翩跹",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/410/2.html",
+      "title": "大运河风情聊城故事之厨师择业的故事",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/413/2.html",
+      "title": "大运河风情聊城故事之替人挨打",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/416/2.html",
+      "title": "大运河风情聊城故事之月古门市",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/418/2.html",
+      "title": "大运河风情聊城故事之殿试选能",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/421/2.html",
+      "title": "大运河风情聊城故事之刨银子",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/10.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/11.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 9,
+      "new_article_links": 7,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260206/153795.html",
+      "title": "新春走基层丨水文“哨兵” 守护东昌湖碧水清波",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260127/152201.html",
+      "title": "“非遗贺新春 寻味中国年” 2026聊城黄河・运河大集开集",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/7.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/424/2.html",
+      "title": "大运河风情聊城故事之朱元璋与醋",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/426/2.html",
+      "title": "大运河风情聊城故事之爱占便宜的秀才",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/429/2.html",
+      "title": "大运河风情聊城故事之儿子钉木盒",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/433/2.html",
+      "title": "大运河风情聊城故事之智者与狂生",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/436/2.html",
+      "title": "大运河风情聊城故事之巧断案",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/11.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260214/154915.html",
+      "title": "聊城水上古城喊你来逛庙会、看非遗、吃湖鲜啦！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/12.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/8.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/12.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/439/2.html",
+      "title": "大运河风情聊城故事之看风水",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/443/2.html",
+      "title": "大运河风情聊城故事之大力丸",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/448/2.html",
+      "title": "大运河风情聊城故事之阴宅破“阴招”",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/451/2.html",
+      "title": "大运河风情聊城故事之县令与送水老汉",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/453/2.html",
+      "title": "大运河风情聊城故事之苏才子三难邓状元",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/13.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/9.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/13.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20251011/151736.html",
+      "title": "10月12日15:00，东昌湖畔·光岳楼下，聊城传奇邀您共赴一场足球之约",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260112/150686.html",
+      "title": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/455/2.html",
+      "title": "大运河风情聊城故事之四个菜",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/458/2.html",
+      "title": "大运河风情聊城故事之临终前的心愿",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/463/2.html",
+      "title": "大运河风情聊城故事之县官与野医",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/467/2.html",
+      "title": "大运河风情聊城故事之义盗脱险",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/470/2.html",
+      "title": "大运河风情聊城故事之江南秀才东昌赏春联",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/14.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/10.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/14.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/15.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/11.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 8,
+      "new_article_links": 6,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/471/2.html",
+      "title": "大运河风情聊城故事之海会寺的传说",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/474/2.html",
+      "title": "大运河风情聊城故事之纤夫姻缘",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/477/2.html",
+      "title": "大运河风情聊城故事之武松阳谷学艺",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/479/2.html",
+      "title": "大运河风情聊城故事之巧对结连理",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/484/2.html",
+      "title": "大运河风情聊城故事之江南画师东昌避难记",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250709/121402.html",
+      "title": "镜头略过东昌湖，成群的野鸭在南湖栖居，还有其他鸟类在荷花丛中。这里是鸟类的天然乐园！东昌湖良好的湿地生态，孕育了数十种珍稀鸟类，快跟着镜头，一起感受“湖光鸟影共徘徊”的景色吧！（摄制：洪祥 编校：顾杨洋 侯莎莎 审核：刘飞）",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 116,
+      "relevance_reason": "对象：东昌湖；主题：湖、湿地"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250605/117952.html",
+      "title": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120495.html",
+      "title": "”2025大运河非遗旅游大会暨河和之契：黄河流域、大运河沿线非遗交流展示周“在聊城水上古城开幕",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 20,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120494.html",
+      "title": "【风华聊城 非遗新韵】夜游古城 非遗盛宴！登光岳楼听额尔古纳！看聊城把非遗玩成“江湖livehouse”",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120497.html",
+      "title": "黄河流域、大运河沿线非遗协同发展交流分享会在聊城市举办",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/487/2.html",
+      "title": "大运河风情聊城故事之诚信换奇方",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/488/2.html",
+      "title": "大运河风情聊城故事之巧答免地租",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/490/2.html",
+      "title": "国家文物局召开大运河文化带建设工作座谈会",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/494/2.html",
+      "title": "大运河风情聊城故事之运河娃娃鱼",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/496/2.html",
+      "title": "大运河风情聊城故事之邓钟岳猜灯谜",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/15.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/16.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/12.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/16.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/17.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 7,
+      "new_article_links": 5,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/501/2.html",
+      "title": "大运河风情聊城故事之临清戏迷挑“刺”",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/503/2.html",
+      "title": "大运河风情聊城故事之临清人与狮猫",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/506/2.html",
+      "title": "大运河风情聊城故事之巧对兴义学",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/507/2.html",
+      "title": "大运河风情聊城故事之解酒醉 一针见效",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/509/2.html",
+      "title": "大运河风情聊城故事之风雨夜 灶房坐禅",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250929/130683.html",
+      "title": "雾染东昌湖 秋在水云间",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20251011/131642.html",
+      "title": "自然风光与人文景观相融 临清运河秋色的诗意画卷 这里曾是京杭大运河的重要枢纽",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 42,
+      "relevance_reason": "主题：自然风光"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20251003/131007.html",
+      "title": "早上好，今天是10月3日，“逐梦两河·滑动水城”2025全国轮滑公开赛（聊城站）今日开赛，让我们相约九州洼月季旅游景区！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/13.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/17.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/511/2.html",
+      "title": "大运河风情聊城故事之露绝技 鬼子胆寒",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/514/2.html",
+      "title": "大运河风情聊城故事之医道佛心",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/515/2.html",
+      "title": "大运河风情聊城故事之千里姻缘 巧联一线牵",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/519/2.html",
+      "title": "大运河风情聊城故事之运河葫芦娃",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/521/2.html",
+      "title": "大运河风情聊城故事之美猴王拜师记",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/18.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250903/127303.html",
+      "title": "和风送爽 景美如画 秋日东昌湖邀你来打卡",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250821/125859.html",
+      "title": "【央视新闻】报道聊城 从东昌湖划向世界的“北方水师”",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/14.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250207/105837.html",
+      "title": "运河风情纳八方游客 佳节年味襄文旅盛宴",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/524/2.html",
+      "title": "大运河风情聊城故事之运河漂来三尊佛",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/526/2.html",
+      "title": "大运河风情聊城故事——序",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/527/2.html",
+      "title": "大运河新乡段重要遗产点合河石桥动土维修",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/529/2.html",
+      "title": "全国人大代表孙菁： 七次为大运河复航代言",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 7,
+      "new_article_links": 1,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/531/2.html",
+      "title": "朱民阳阐述运河在城市发展过程中的重要作用",
+      "site": "中国运河文化博物馆",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 6,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 2,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/18.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/19.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250813/124904.html",
+      "title": "《山东新闻联播》聚焦聊城：东昌湖水墨初秋",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250725/123087.html",
+      "title": "从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/15.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 7,
+      "new_article_links": 5,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250107/103153.html",
+      "title": "在聊城的冬天，总有一场让人难忘的晚霞 在东昌湖边，看橘色日落",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/19.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250912/128533.html",
+      "title": "秋意初萌 湖色渐染，初秋的东昌湖静谧如画",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250630/120496.html",
+      "title": "《山东新闻联播》聚焦聊城：2025大运河非遗旅游大会拉开帷幕",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/16.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/21.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250603/117709.html",
+      "title": "看男团，就来聊城东昌湖",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250625/120114.html",
+      "title": "【2025大运河非遗旅游大会】山东大鼓非遗传承人闫雯诚邀您，6月27—29日三天，来聊城一起感受非遗的魅力！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/17.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 6,
+      "new_article_links": 4,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20241003/85553.html",
+      "title": "2024“壹吊钱熏鱼杯”聊城市东昌湖首届捕鱼节暨鱼鹰表演活动举办",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20241015/87357.html",
+      "title": "葫芦美食新体验 运河葫芦宴席菜品设计独具匠心",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/21.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250728/123230.html",
+      "title": "“铭记历史—甲午海战暨甲午沉舰水下考古展”在聊城中国运河文化博物馆展出",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/22.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/18.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/22.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/23.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/19.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20240812/77340.html",
+      "title": "8月10日，“原风耳动”我家门前有条河原创音乐巡游计划在九州洼·月季旅游景区甜蜜开唱！#寻美聊城#聊聊我的城#这就是聊城#打卡聊城",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/23.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 6,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250603/117713.html",
+      "title": "东昌湖已连续多年举办全国性赛事。南方网友看过来，北方的网友请回避！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250603/117712.html",
+      "title": "谁说北方不善水战！官宣——东昌湖就是秘密基地",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250603/117711.html",
+      "title": "东昌湖现“水上跑车” 水中的“超跑”你见过吗",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/24.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20240715/72909.html",
+      "title": "落日音乐派对“我在东昌湖畔等你”开麦",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 116,
+      "relevance_reason": "对象：东昌湖；主题：湖、落日"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/24.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/25.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250307/108474.html",
+      "title": "湖南少年东昌湖遇险 网约车司机果断救援 路人合力传递无名温暖",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/21.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/25.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/26.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/22.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/26.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/27.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/23.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/27.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/28.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20241217/100966.html",
+      "title": "起猛了 竟然看到聊城运河文化博物馆文物“动”起来了？",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250106/103050.html",
+      "title": "山东省“运河大集”启动暨冬游临清贺年会还有3天！#当运河大集遇上临清美食#逛运河大集选聊城优品",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/24.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/28.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/29.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/25.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20240219/55148.html",
+      "title": "“望岳湖”旅游风景道入选“山东省旅游风景道”",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 5,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 10,
+      "relevance_reason": "主题：风景、湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/29.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/30.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/26.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/30.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/31.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20241104/92296.html",
+      "title": "【央视新闻频道】点赞山东冠县：林湖鸟相映成趣，马颊河湿地美如画。",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 12,
+      "relevance_reason": "主题：湖、河、湿地"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/27.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/31.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 6,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20240502/100979.html",
+      "title": "聊城城市宣传歌曲《东昌湖》MV发布， 江北水城——聊城欢迎您的到来！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241203/98593.html",
+      "title": "听董宇辉讲述 聊城与京杭大运河的故事 历史悠久 美食丰富",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/32.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/32.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 6,
+      "new_article_links": 3,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241113/94347.html",
+      "title": "董宇辉谈博物馆——蕴含无穷的财富#董宇辉#好客好品好山东 #E起兴聊·网眼看民生 #这就是聊城 #寻美聊城 #中国运河文化博物馆",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241121/96136.html",
+      "title": "黄河畔听鱼山梵呗，孟冬时节来东阿打卡曹植墓风景区",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 10,
+      "relevance_reason": "主题：风景、河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/33.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240929/84790.html",
+      "title": "2024年大运河 (临清) 戏剧美食文化季十一启幕！多位明星达人给临清发来贺电！让我们一起猫在聊城临清，品美食，看大戏！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 14,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/33.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/34.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240907/80639.html",
+      "title": "两河之约·快乐聊城：欢迎大家来九州洼月季旅游景区打卡喷泉灯光秀！",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/34.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 5,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241009/86108.html",
+      "title": "“告诉你一个不同凡响的葫芦”——第十六届中国江北水城·两河明珠（聊城）葫芦文化艺术节将于10月12日至10月14日在山东聊城——中华水上古城举办。",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/35.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/35.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20240925/83930.html",
+      "title": "两河之约·快乐聊城｜传承大运河文化 展现大运河魅力：2024年“京杭大运河”皮划艇马拉松系列赛（聊城站）9月28日-29日在聊城举办",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 8,
+      "relevance_reason": "主题：河"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/36.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240812/77343.html",
+      "title": "【央视新闻】点赞聊城七夕新“婚尚”，东昌湖上情定今生，集体婚礼浪漫爆棚",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 108,
+      "relevance_reason": "对象：东昌湖；主题：湖"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/36.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/37.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/37.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/38.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/38.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/39.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 2,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240626/70066.html",
+      "title": "最聊城｜东昌湖十里荷塘：暑气炎炎正若焚 荷花于此见天真",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "article",
+      "discovered_links": 4,
+      "new_article_links": 0,
+      "pagination_links": 0,
+      "relevance_score": 116,
+      "relevance_reason": "对象：东昌湖；主题：湖、荷塘"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/39.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 3,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/40.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 2,
+      "new_article_links": 0,
+      "pagination_links": 1
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/40.html",
+      "title": "栏目/搜索翻页：下一页",
+      "site": "聊城新闻网",
+      "status": "read",
+      "kind": "pagination",
+      "discovered_links": 4,
+      "new_article_links": 1,
+      "pagination_links": 1
+    }
+  ],
+  "failures": [
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11232/doc_6b10da2a59ea89307cd49a51.html",
+      "title": "张百顺调研东昌湖幸福河湖建设工作",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://www.liaocheng.gov.cn/channel_t_156_11744/",
+      "title": "聊城市人民政府文旅/视频栏目入口",
+      "reason": "读取失败/超时：www.liaocheng.gov.cn（ConnectionError）"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_6394941caca39563852dadb1.html",
+      "title": "聊城市文化和旅游局 - 旅游景区 - ​聊城中国运河文化博物馆婚俗分馆",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_63949422aca39563852dadb7.html",
+      "title": "聊城市文化和旅游局 - 旅游景区 - 聊城中国运河文化博物馆契约分馆",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://www.dongchangfu.gov.cn/",
+      "title": "东昌府区人民政府首页",
+      "reason": "读取失败/超时：www.dongchangfu.gov.cn（ConnectionError）"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lbt/202607/t20260729_17975541.htm",
+      "title": "这座聊城地标，凭什么是“千里运河第一楼”？",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202402/t20240227_13733089.htm",
+      "title": "游古城、看非遗、赏民俗！聊城市民俗文化节年味“拉满”",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://zrghj.liaocheng.gov.cn/",
+      "title": "聊城市自然资源和规划局首页",
+      "reason": "域名解析失败：zrghj.liaocheng.gov.cn"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1085/15.html",
+      "title": "社教活动 运河文化博物馆开展非遗面塑里的红色传承之旅核心价值观主题活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1116/1.html",
+      "title": "五一收官！运博的快乐回忆请查收~",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1101/15.html",
+      "title": "社教活动 中国运河文化博物馆举办“考古探源 匠心续脉”国际博物馆日系列活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1102/15.html",
+      "title": "社教活动 聊城市5·18国际博物馆日系列活动启动仪式在中国运河文化博物馆举办",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26904/doc_639491b4aca39563852da688.html",
+      "title": "聊城市文化和旅游局 - 旅游景区 - 茌平四照楼风景区",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202503/t20250320_15681476.htm",
+      "title": "临清充分发挥运河文化资源优势，2024年共吸引游客510万人次",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202401/t20240122_13553538.htm",
+      "title": "2024春节山东乡村文化旅游节暨山东省“冬季黄河大集”（聊城）启动仪式举行",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202511/t20251118_16737283.htm",
+      "title": "“两河明珠 ‘京’彩绽放” 前门・中华美食荟山东周暨聊城文商农旅北京宣推活动举办",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202511/t20251118_16737282.htm",
+      "title": "第十七届江北水城・两河明珠（聊城）葫芦文化艺术节举行",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://liaocheng.dzwww.com/lcyj/202503/t20250320_15681473.htm",
+      "title": "AI看聊城｜Deepseek眼中的聊城：舌尖上的运河记忆与农耕风情",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1092/15.html",
+      "title": "社教活动 中国运河文化博物馆开展童心颂古诗·赤诚爱国情青少年核心价值观主题教育活动",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119/4.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1114/1.html",
+      "title": "5 · 18 国际博物馆日 | 架运河之桥 连古今之脉 中国运河文化博物馆讲好运河故事",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1100/3.html",
+      "title": "公益鉴定 | 中国运河文化博物馆将举办“大运甄宝·宝藏新生”文物公益鉴定活动",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1119.html",
+      "title": "2026年文化和自然遗产日聊城中国运河文化博物馆公益鉴宝活动公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20261019/189617.html",
+      "title": "来第十八届江北水城·两河明珠（聊城）葫芦文化艺术节 感受云南澜沧非遗手作",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_684aa091929dd8b5c8ffb7a5.html",
+      "title": "聊城市文化和旅游局 - 物质文化遗产 - 文化和自然遗产日｜聊城古八景流动展览及非遗文化走进湖北社区",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_67e6179b34a0dcd1e37e072a.html",
+      "title": "聊城市文化和旅游局 - 物质文化遗产 - 聊诚评丨黄河水利遗产：黄河文化的有形 “注脚”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26906/doc_676a6b26bd7535fb17603483.html",
+      "title": "聊城市文化和旅游局 - 物质文化遗产 - 运河传韵 铸就齐鲁辉煌",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_678e086798c71fda738b2667.html",
+      "title": "聊城市文化和旅游局 - 非物质文化遗产 - 菜屯镇：赶“运河大集”赏“非遗”文化",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1049/4.html",
+      "title": "聊城运河文化博物馆“五一”专家讲解公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1048/4.html",
+      "title": "聊城运河文化博物馆“五一”假期开放公告",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1061/4.html",
+      "title": "公告 | 聊城运河文化博物馆端午假期开放公告",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260911/187319.html",
+      "title": "国际青年中国行 一运河文化遗产行（聊城站）：惊艳！一场跨越国界的国风之旅",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "http://wlj.liaocheng.gov.cn/channel_t_296_26907/doc_682fd475d9c1b65f8555127e.html",
+      "title": "聊城市文化和旅游局 - 非物质文化遗产 - 文化和旅游部办公厅关于开展2025年 “文化和自然遗产日”非遗宣传 展示活动的通知",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1115/1.html",
+      "title": "水脉•地域•运河—运河地域特色与文化共生主题学术交流会暨“运通九州—大运河与五大水系的千年对话”展开幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/list/2.html",
+      "title": "运河之窗",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1000/2.html",
+      "title": "展览 | 聊城中国运河文化博物馆25件文物亮相“汤汤大河 生生不息”——山东地区黄河文明特展",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/930/2.html",
+      "title": "【新添宝贝】清康熙帝御碑被聊城中国运河文化博物馆收藏",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/zt/3.html",
+      "title": "运河风情展厅 - 聊城中国运河文化博物馆官方网站",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1103/15.html",
+      "title": "“流动的史诗”大运河聊城段图片展暨纪念反法西斯战争胜利80周年红色精神展进校园活动正式启动",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1059/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（永通闸、梁乡闸、土桥闸）",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1057/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（周家店、通济桥闸）",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1056/2.html",
+      "title": "转承启合——中国大运河聊城段船闸",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1044/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（阿城上、下闸）",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260506/171850.html",
+      "title": "聊城中国运河文化博物馆单日客流量突破1万人次",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260429/168897.html",
+      "title": "2026中国大运河（临清）戏剧美食文化交流暨全市职工综合体能挑战大赛即将开幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/803.html",
+      "title": "大运河流经城市简介",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/1041/2.html",
+      "title": "转承启合——中国大运河聊城段船闸（荆门上、下闸）",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/401/2.html",
+      "title": "大运河风情聊城故事之渔夫与梅花鹿",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/397/2.html",
+      "title": "聊城中国运河文化博物馆章程",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/881/2.html",
+      "title": "大运河“申遗”进入关键期",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_50f63d893697ed06",
+      "url": "https://lcadmin.lcxw.cn/uploadfile/2026/0320/20260320142151976.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20260320/157924.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/802/2.html",
+      "title": "阳谷全力打造运河古镇",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/403/2.html",
+      "title": "大运河风情聊城故事之姊妹俩与黄金花",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/880/2.html",
+      "title": "大运河申遗地方发力 济宁年底前修缮申遗点",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/803/2.html",
+      "title": "大运河流经城市简介",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/407/2.html",
+      "title": "大运河风情聊城故事之教授与猎人",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/410/2.html",
+      "title": "大运河风情聊城故事之厨师择业的故事",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/413/2.html",
+      "title": "大运河风情聊城故事之替人挨打",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/416/2.html",
+      "title": "大运河风情聊城故事之月古门市",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/418/2.html",
+      "title": "大运河风情聊城故事之殿试选能",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/421/2.html",
+      "title": "大运河风情聊城故事之刨银子",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_d3a31c98594eed1b",
+      "url": "http://api.lcxw.cn/upload/mp4/2026/02/05195233EFZO.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20260206/153795.html",
+      "title": "新春走基层丨水文“哨兵” 守护东昌湖碧水清波",
+      "decision": "review",
+      "reason": "标题明确出现指定对象东昌湖，且不属于会议或调研类新闻，但报道主题是水文监测人员的守护工作，正文仅有编辑、审核署名，无任何关于东昌湖自然风光或建筑特色的实质介绍，难以判定其可直接用于景区介绍类创作，故留待复核。"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260127/152201.html",
+      "title": "“非遗贺新春 寻味中国年” 2026聊城黄河・运河大集开集",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/424/2.html",
+      "title": "大运河风情聊城故事之朱元璋与醋",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/426/2.html",
+      "title": "大运河风情聊城故事之爱占便宜的秀才",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/429/2.html",
+      "title": "大运河风情聊城故事之儿子钉木盒",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/433/2.html",
+      "title": "大运河风情聊城故事之智者与狂生",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/436/2.html",
+      "title": "大运河风情聊城故事之巧断案",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260214/154915.html",
+      "title": "聊城水上古城喊你来逛庙会、看非遗、吃湖鲜啦！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/439/2.html",
+      "title": "大运河风情聊城故事之看风水",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/443/2.html",
+      "title": "大运河风情聊城故事之大力丸",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/448/2.html",
+      "title": "大运河风情聊城故事之阴宅破“阴招”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/451/2.html",
+      "title": "大运河风情聊城故事之县令与送水老汉",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/453/2.html",
+      "title": "大运河风情聊城故事之苏才子三难邓状元",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_1ccfc0731202a1b1",
+      "url": "https://lcadmin.lcxw.cn/uploadfile/2026/0122/20260122171414882.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20251011/151736.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/455/2.html",
+      "title": "大运河风情聊城故事之四个菜",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/458/2.html",
+      "title": "大运河风情聊城故事之临终前的心愿",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/463/2.html",
+      "title": "大运河风情聊城故事之县官与野医",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/467/2.html",
+      "title": "大运河风情聊城故事之义盗脱险",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/470/2.html",
+      "title": "大运河风情聊城故事之江南秀才东昌赏春联",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/471/2.html",
+      "title": "大运河风情聊城故事之海会寺的传说",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/474/2.html",
+      "title": "大运河风情聊城故事之纤夫姻缘",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/477/2.html",
+      "title": "大运河风情聊城故事之武松阳谷学艺",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/479/2.html",
+      "title": "大运河风情聊城故事之巧对结连理",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/484/2.html",
+      "title": "大运河风情聊城故事之江南画师东昌避难记",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_7c21961dc0129813",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0709/20250709085955755.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/hengpinshipin/20250709/121402.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120495.html",
+      "title": "”2025大运河非遗旅游大会暨河和之契：黄河流域、大运河沿线非遗交流展示周“在聊城水上古城开幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120494.html",
+      "title": "【风华聊城 非遗新韵】夜游古城 非遗盛宴！登光岳楼听额尔古纳！看聊城把非遗玩成“江湖livehouse”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250630/120497.html",
+      "title": "黄河流域、大运河沿线非遗协同发展交流分享会在聊城市举办",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/487/2.html",
+      "title": "大运河风情聊城故事之诚信换奇方",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/488/2.html",
+      "title": "大运河风情聊城故事之巧答免地租",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/490/2.html",
+      "title": "国家文物局召开大运河文化带建设工作座谈会",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/494/2.html",
+      "title": "大运河风情聊城故事之运河娃娃鱼",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/496/2.html",
+      "title": "大运河风情聊城故事之邓钟岳猜灯谜",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/501/2.html",
+      "title": "大运河风情聊城故事之临清戏迷挑“刺”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/503/2.html",
+      "title": "大运河风情聊城故事之临清人与狮猫",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/506/2.html",
+      "title": "大运河风情聊城故事之巧对兴义学",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/507/2.html",
+      "title": "大运河风情聊城故事之解酒醉 一针见效",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/509/2.html",
+      "title": "大运河风情聊城故事之风雨夜 灶房坐禅",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20251011/131642.html",
+      "title": "自然风光与人文景观相融 临清运河秋色的诗意画卷 这里曾是京杭大运河的重要枢纽",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20251003/131007.html",
+      "title": "早上好，今天是10月3日，“逐梦两河·滑动水城”2025全国轮滑公开赛（聊城站）今日开赛，让我们相约九州洼月季旅游景区！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/511/2.html",
+      "title": "大运河风情聊城故事之露绝技 鬼子胆寒",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/514/2.html",
+      "title": "大运河风情聊城故事之医道佛心",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/519/2.html",
+      "title": "大运河风情聊城故事之运河葫芦娃",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/521/2.html",
+      "title": "大运河风情聊城故事之美猴王拜师记",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250207/105837.html",
+      "title": "运河风情纳八方游客 佳节年味襄文旅盛宴",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/524/2.html",
+      "title": "大运河风情聊城故事之运河漂来三尊佛",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/526/2.html",
+      "title": "大运河风情聊城故事——序",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/527/2.html",
+      "title": "大运河新乡段重要遗产点合河石桥动土维修",
+      "reason": "未识别到独立文章正文"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/529/2.html",
+      "title": "全国人大代表孙菁： 七次为大运河复航代言",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://yunhebowuguan.cn/article/531/2.html",
+      "title": "朱民阳阐述运河在城市发展过程中的重要作用",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_557864ab40d3016c",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0107/20250107100102484.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/hengpinshipin/20250107/103153.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_4e12995586b00897",
+      "url": "https://lcadmin.lcxw.cn/uploadfile/2025/0912/20250912180409312.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20250912/128533.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250630/120496.html",
+      "title": "《山东新闻联播》聚焦聊城：2025大运河非遗旅游大会拉开帷幕",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_cf6bdff5b5b4d49f",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0603/20250603094049117.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20250603/117709.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250625/120114.html",
+      "title": "【2025大运河非遗旅游大会】山东大鼓非遗传承人闫雯诚邀您，6月27—29日三天，来聊城一起感受非遗的魅力！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_a181098ac8cbf33d",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2024/1003/20241003102749493.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/hengpinshipin/20241003/85553.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20241015/87357.html",
+      "title": "葫芦美食新体验 运河葫芦宴席菜品设计独具匠心",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20250728/123230.html",
+      "title": "“铭记历史—甲午海战暨甲午沉舰水下考古展”在聊城中国运河文化博物馆展出",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20240812/77340.html",
+      "title": "8月10日，“原风耳动”我家门前有条河原创音乐巡游计划在九州洼·月季旅游景区甜蜜开唱！#寻美聊城#聊聊我的城#这就是聊城#打卡聊城",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_5e4ff9d907a79a12",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0603/20250603094249106.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20250603/117713.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_8cc4f93e3cfae1ca",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0603/20250603094218860.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20250603/117712.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_f5afc2f0b399ce29",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0603/20250603094139738.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20250603/117711.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_0e8078247f948485",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2024/0715/20240715091815925.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/hengpinshipin/20240715/72909.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_1eadbe913b657796",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2025/0307/20250307174125631.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20250307/108474.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20241217/100966.html",
+      "title": "起猛了 竟然看到聊城运河文化博物馆文物“动”起来了？",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250106/103050.html",
+      "title": "山东省“运河大集”启动暨冬游临清贺年会还有3天！#当运河大集遇上临清美食#逛运河大集选聊城优品",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20240219/55148.html",
+      "title": "“望岳湖”旅游风景道入选“山东省旅游风景道”",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20241104/92296.html",
+      "title": "【央视新闻频道】点赞山东冠县：林湖鸟相映成趣，马颊河湿地美如画。",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_75d2e00a6a497208",
+      "url": "https://lcadmin.lcxw.cn/uploadfile/2024/1217/20241217101016845.mp4",
+      "article_url": "https://www.lcxw.cn/shiting/zhibo/20240502/100979.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241203/98593.html",
+      "title": "听董宇辉讲述 聊城与京杭大运河的故事 历史悠久 美食丰富",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241113/94347.html",
+      "title": "董宇辉谈博物馆——蕴含无穷的财富#董宇辉#好客好品好山东 #E起兴聊·网眼看民生 #这就是聊城 #寻美聊城 #中国运河文化博物馆",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241121/96136.html",
+      "title": "黄河畔听鱼山梵呗，孟冬时节来东阿打卡曹植墓风景区",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240929/84790.html",
+      "title": "2024年大运河 (临清) 戏剧美食文化季十一启幕！多位明星达人给临清发来贺电！让我们一起猫在聊城临清，品美食，看大戏！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20240907/80639.html",
+      "title": "两河之约·快乐聊城：欢迎大家来九州洼月季旅游景区打卡喷泉灯光秀！",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20241009/86108.html",
+      "title": "“告诉你一个不同凡响的葫芦”——第十六届中国江北水城·两河明珠（聊城）葫芦文化艺术节将于10月12日至10月14日在山东聊城——中华水上古城举办。",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "url": "https://www.lcxw.cn/shiting/zhibo/20240925/83930.html",
+      "title": "两河之约·快乐聊城｜传承大运河文化 展现大运河魅力：2024年“京杭大运河”皮划艇马拉松系列赛（聊城站）9月28日-29日在聊城举办",
+      "reason": "正文与图注不匹配指定对象或主题，跳过下载和模型审核"
+    },
+    {
+      "id": "asset_14ccf3fd76f0fdc9",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2024/0812/20240812083233235.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20240812/77343.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "id": "asset_e36547f37f0e573d",
+      "url": "http://lcadmin.lcxw.cn/uploadfile/2024/0626/20240626095105823.mp4",
+      "article_url": "https://www.lcxw.cn/shipin/shupingshipin/20240626/70066.html",
+      "reason": "媒体文件返回 HTTP 403：lcadmin.lcxw.cn"
+    },
+    {
+      "reason": "达到网页总额度 280"
+    }
+  ],
+  "selected_asset_ids": [
+    "asset_53b21b75b5ac00fa",
+    "asset_163a055ea198dd19",
+    "asset_c7e00e0bb49c9d93",
+    "asset_b4b4ac55cc7f0892",
+    "asset_3afda06cf08747c3",
+    "asset_0142b5129b2c4f64",
+    "asset_b3aefb57129b4e59",
+    "asset_6c9ce76ebf3406cd",
+    "asset_a19b20e564be4c95",
+    "asset_c3a024cfe0d924f6",
+    "asset_af6c3bbe6bdd92e6",
+    "asset_6aa95eacd31e7603"
+  ],
+  "minimum_counts_enabled": false,
+  "approved_counts": {
+    "total": 12,
+    "image": 0,
+    "video": 12
+  },
+  "download_bytes": 271193014,
+  "limits": {
+    "pages": 280,
+    "candidates": 500,
+    "model_calls": 501,
+    "requests": 1800,
+    "seconds": 5400,
+    "download_bytes": 16106127360
+  }
+}

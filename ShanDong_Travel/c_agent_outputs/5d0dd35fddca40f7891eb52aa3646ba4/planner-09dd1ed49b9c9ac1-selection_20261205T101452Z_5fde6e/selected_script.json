@@ -1,0 +1,187 @@
+{
+  "schema_version": "selection-1.1",
+  "task_id": "planner-09dd1ed49b9c9ac1",
+  "topic": "聊城·东昌湖",
+  "selected_script_id": "cand_2",
+  "candidate": {
+    "candidate_id": "cand_2",
+    "angle": "水城心跳",
+    "script": {
+      "title": "水城心跳：东昌湖龙舟鼓点",
+      "hook": "咚——水花炸开，龙舟破浪！",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 12,
+          "vo": "咚！龙舟鼓声撞响东昌湖水面，2023中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。",
+          "subtitle": "咚！龙舟鼓声撞响东昌湖水面",
+          "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+          "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+          "asset_type": "video",
+          "fact_ids": [
+            "F01",
+            "F02"
+          ],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 12,
+          "vo": "倒影晃动——岸上是江北水城，水中是跃动的龙舟，文旅活动与体育赛事在东昌湖同频共振。",
+          "subtitle": "倒影晃动｜江北水城×龙舟赛",
+          "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+          "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+          "asset_type": "video",
+          "fact_ids": [
+            "F01",
+            "F02"
+          ],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 12,
+          "vo": "飞溅水花升格定格，每一滴都映着聊城天光；金凤广场岸边，观众跃动剪影如心跳节拍。",
+          "subtitle": "水花升格｜观众剪影如心跳",
+          "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+          "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+          "asset_type": "video",
+          "fact_ids": [
+            "F01",
+            "F02"
+          ],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 12,
+          "vo": "鼓声不息，水波不止——东昌湖不是静止的湖，是聊城奔涌的脉搏，是江北水城跳动的心脏。",
+          "subtitle": "鼓声不息｜东昌湖是聊城心跳",
+          "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+          "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+          "asset_type": "video",
+          "fact_ids": [
+            "F01",
+            "F02"
+          ],
+          "removable": false
+        },
+        {
+          "no": 5,
+          "duration": 12,
+          "vo": "从龙舟赛到城市气质，体育赛事正成为聊城新名片；东昌湖畔，文旅活动持续升温。",
+          "subtitle": "龙舟赛→聊城新名片",
+          "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+          "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+          "asset_type": "video",
+          "fact_ids": [
+            "F01",
+            "F02"
+          ],
+          "removable": false
+        }
+      ],
+      "needs_review": true
+    }
+  },
+  "script": {
+    "title": "水城心跳：东昌湖龙舟鼓点",
+    "hook": "咚——水花炸开，龙舟破浪！",
+    "total_duration": 60,
+    "segments": [
+      {
+        "no": 1,
+        "duration": 12,
+        "vo": "咚！龙舟鼓声撞响东昌湖水面，2023中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。",
+        "subtitle": "咚！龙舟鼓声撞响东昌湖水面",
+        "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+        "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+        "asset_type": "video",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "removable": false
+      },
+      {
+        "no": 2,
+        "duration": 12,
+        "vo": "倒影晃动——岸上是江北水城，水中是跃动的龙舟，文旅活动与体育赛事在东昌湖同频共振。",
+        "subtitle": "倒影晃动｜江北水城×龙舟赛",
+        "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+        "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+        "asset_type": "video",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "removable": false
+      },
+      {
+        "no": 3,
+        "duration": 12,
+        "vo": "飞溅水花升格定格，每一滴都映着聊城天光；金凤广场岸边，观众跃动剪影如心跳节拍。",
+        "subtitle": "水花升格｜观众剪影如心跳",
+        "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+        "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+        "asset_type": "video",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "removable": false
+      },
+      {
+        "no": 4,
+        "duration": 12,
+        "vo": "鼓声不息，水波不止——东昌湖不是静止的湖，是聊城奔涌的脉搏，是江北水城跳动的心脏。",
+        "subtitle": "鼓声不息｜东昌湖是聊城心跳",
+        "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+        "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+        "asset_type": "video",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "removable": false
+      },
+      {
+        "no": 5,
+        "duration": 12,
+        "vo": "从龙舟赛到城市气质，体育赛事正成为聊城新名片；东昌湖畔，文旅活动持续升温。",
+        "subtitle": "龙舟赛→聊城新名片",
+        "visual": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+        "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+        "asset_type": "video",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "removable": false
+      }
+    ],
+    "needs_review": true
+  },
+  "brief": {
+    "spot_name": "聊城·东昌湖",
+    "city": "聊城",
+    "province": "山东",
+    "target_audience": null,
+    "communication_goal": "本次用户要求（与原有目标冲突时以本次要求为准）：生成一条关于聊城东昌湖的视频，30s",
+    "target_platforms": [
+      "douyin",
+      "kuaishou",
+      "xiaohongshu",
+      "shipinhao",
+      "bilibili"
+    ],
+    "target_duration_sec": 60
+  },
+  "unresolved_references": {
+    "fact_ids": [],
+    "source_ids": [],
+    "status": "编号可解析，不代表事实已核实"
+  },
+  "resource_base_directory": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery"
+}

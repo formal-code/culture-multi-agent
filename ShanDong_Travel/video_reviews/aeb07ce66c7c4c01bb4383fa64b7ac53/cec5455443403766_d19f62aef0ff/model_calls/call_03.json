@@ -1,0 +1,27 @@
+{
+  "stage": "画面理解_002",
+  "call": 3,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"accessed\": true,\n  \"scenes\": [\n    {\n      \"start\": 0.0,\n      \"end\": 2.0,\n      \"description\": \"高角度俯拍镜头展示了一个水上码头。画面中有绿色的水面、带有红色栏杆的木质栈道以及几艘停泊的传统风格游船（黑瓦红船）。栈道上有一些游客在走动或停留。此段为开场前5秒的详细观察部分。\",\n      \"on_screen_text\": [\n        \"冬日东昌湖素雅静谧\",\n        \"水上游船项目人气旺\",\n        \"聊城市新闻传媒中心\",\n        \"冬日湖面素雅且静谧，水上游船项目十分受欢迎！\"\n      ]\n    },\n    {\n      \"start\": 2.0,\n      \"end\": 8.0,\n      \"description\": \"画面切换至一张具有报纸剪报风格的静态图文海报。左上角黄色标签写着“聊城大学龙舟队”。中间区域包含多张关于龙舟比赛的照片（如运动员划桨、观众席等）以及庆祝胜利的合影。左右两侧列出了该队伍的时间线成就和荣誉列表。底部有一条黑色横幅字幕贯穿整个片段。\",\n      \"on_screen_text\": [\n        \"聊城大学龙舟队\",\n        \"5月29日\",\n        \"汨罗江龙舟超级联赛\",\n        \"用实力征服全国观众\",\n        \"5月31日\",\n        \"2025中华龙舟大赛\",\n        \"四川巴中站夺冠\",\n        \"在多个项目中拿下第一、第三名的成绩\",\n        \"从东昌湖出发 聊大龙舟健儿书写北方龙舟传奇\",\n        \"多次代表中国出征\",\n        \"荣获世界龙舟锦标赛\",\n        \"世界大学生龙舟锦标赛\",\n        \"亚洲龙舟锦标赛\",\n        \"中华龙舟大赛\",\n        \"中国龙舟公开赛\",\n        \"等奖牌金牌300多枚\",\n        \"古城墙倒映水面，慢生活就在聊城东昌湖～\"\n      ]\n    },\n    {\n      \"start\": 8.0,\n      \"end\": 10.4,\n      \"description\": \"画面变为一段模糊的风景视频素材作为背景，隐约可见一座石拱桥横跨在水面上。前景叠加了白色的宣传标语文字。底部的黑色横幅字幕保持不变。\",\n      \"on_screen_text\": [\n        \"聊城东昌湖 不止是冠军基地\",\n        \"更是你下一站\",\n        \"“慢生活”目的地\",\n        \"古城墙倒映水面，慢生活就在聊城东昌湖～\"\n      ]\n    }\n  ],\n  \"uncertainty\": []\n}",
+  "usage": {
+    "completion_tokens": 587,
+    "prompt_tokens": 5601,
+    "total_tokens": 6188,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 587
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 499,
+      "video_tokens": 5102
+    }
+  },
+  "elapsed_seconds": 9.82
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "第一视角切入，龙舟鼓点打破宁静，揭开比赛的激烈序幕。",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "e1894845e0039766d01b9fd83d63acd79e027846561870a9886c59658f75f34d",
+  "samples": 132285,
+  "sha256": "b65e9ca3ee373e0942b1eedbfbabf361fc1822c4848951b9f101e6f0588dd0f5"
+}

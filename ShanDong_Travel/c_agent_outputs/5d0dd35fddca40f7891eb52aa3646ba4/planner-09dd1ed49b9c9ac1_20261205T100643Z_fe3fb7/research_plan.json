@@ -1,0 +1,134 @@
+[
+  {
+    "query": "聊城·东昌湖 官方 介绍 历史 来源",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 抖音 kuaishou 小红书 shipinhao 哔哩哔哩 文化 旅游 体验 观众需求",
+    "purpose": "target_audience",
+    "scope": "subject",
+    "research_group": "target_audience",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 地方特色 文化内涵 传承",
+    "purpose": "local_distinctiveness",
+    "scope": "subject",
+    "research_group": "local_distinctiveness",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 抖音 kuaishou 小红书 shipinhao 哔哩哔哩 短视频 开头 讲解 观众反馈",
+    "purpose": "opening_hook",
+    "scope": "subject",
+    "research_group": "opening_hook",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 展示 体验 场所 拍摄 规定 公告",
+    "purpose": "material_feasibility",
+    "scope": "subject",
+    "research_group": "material_feasibility",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 近期 新闻 活动 讨论",
+    "purpose": "topic_relevance",
+    "scope": "subject",
+    "research_group": "topic_relevance",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城·东昌湖 2023中国聊城·江北水城龙舟公开赛 时间 地点 金凤广场水域",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "2023中国聊城·江北水城龙舟公开赛是否确于5月27日至28日在东昌湖金凤广场水域举办？",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "1.voiceover",
+        "quote": "2023中国聊城·江北水城龙舟公开赛，5月27日至28日，在聊城东昌湖金凤广场水域火热举行。"
+      }
+    ]
+  },
+  {
+    "query": "聊城·东昌湖 鼓点炸裂！船头劈开东昌湖碧波 2023中国聊城·江北水城龙舟公开赛，5月27日至28日，在聊城东昌湖金凤广场水域火热举行。",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "1.voiceover",
+        "quote": "2023中国聊城·江北水城龙舟公开赛，5月27日至28日，在聊城东昌湖金凤广场水域火热举行。"
+      }
+    ]
+  },
+  {
+    "query": "聊城·东昌湖 聊城 江北水城 龙舟赛 文旅活动 体育赛事 定位",
+    "purpose": "local_distinctiveness",
+    "scope": "subject",
+    "research_group": "local_distinctiveness",
+    "question": "“龙舟竞渡是聊城打造江北水城文旅活动的重要体育赛事”这一表述是否有官方或权威来源支持？",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "2.voiceover",
+        "quote": "龙舟竞渡，是聊城打造江北水城文旅活动的重要体育赛事，展现城市活力与水韵魅力。"
+      }
+    ]
+  },
+  {
+    "query": "聊城·东昌湖 咚——水花炸开，龙舟破浪！ 咚！龙舟鼓声撞响东昌湖水面，2023中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_2",
+        "location": "1.voiceover",
+        "quote": "咚！龙舟鼓声撞响东昌湖水面，2023中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。"
+      }
+    ]
+  },
+  {
+    "query": "聊城·东昌湖 聊城龙舟赛 开场 鼓声 船头破浪",
+    "purpose": "opening_hook",
+    "scope": "subject",
+    "research_group": "opening_hook",
+    "question": "开篇“鼓点炸裂！船头劈开东昌湖碧波”的听觉与视觉描述是否与赛事实际开场氛围一致？",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "hook",
+        "quote": "鼓点炸裂！船头劈开东昌湖碧波"
+      }
+    ]
+  },
+  {
+    "query": "聊城·东昌湖 龙舟劈开东昌湖，金凤广场人潮涌动！ 5月27日至28日，2023中国聊城·江北水城龙舟公开赛，在东昌湖金凤广场水域火热举行。",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_3",
+        "location": "1.voiceover",
+        "quote": "5月27日至28日，2023中国聊城·江北水城龙舟公开赛，在东昌湖金凤广场水域火热举行。"
+      }
+    ]
+  }
+]

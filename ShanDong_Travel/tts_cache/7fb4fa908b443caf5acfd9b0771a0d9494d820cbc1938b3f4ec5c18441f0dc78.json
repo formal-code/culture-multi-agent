@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "古城墙倒映水面，慢生活就在聊城东昌湖～",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "7fb4fa908b443caf5acfd9b0771a0d9494d820cbc1938b3f4ec5c18441f0dc78",
+  "samples": 109088,
+  "sha256": "3f6969cff4c695a9dde3a131a5fc5c25bfc8567b71a754bcc6cfda6a30039e80"
+}

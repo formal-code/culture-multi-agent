@@ -1,0 +1,134 @@
+[
+  {
+    "query": "聊城市 聊城·东昌湖 官方 介绍 历史 来源",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 抖音 kuaishou 小红书 shipinhao 哔哩哔哩 文化 旅游 体验 观众需求",
+    "purpose": "target_audience",
+    "scope": "subject",
+    "research_group": "target_audience",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 地方特色 文化内涵 传承",
+    "purpose": "local_distinctiveness",
+    "scope": "subject",
+    "research_group": "local_distinctiveness",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 抖音 kuaishou 小红书 shipinhao 哔哩哔哩 短视频 开头 讲解 观众反馈",
+    "purpose": "opening_hook",
+    "scope": "subject",
+    "research_group": "opening_hook",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 展示 体验 场所 拍摄 规定 公告",
+    "purpose": "material_feasibility",
+    "scope": "subject",
+    "research_group": "material_feasibility",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 近期 新闻 活动 讨论",
+    "purpose": "topic_relevance",
+    "scope": "subject",
+    "research_group": "topic_relevance",
+    "question": "基本研究任务",
+    "script_references": []
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 聊城东昌湖 樱花山 景点位置",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "东昌湖风景区内是否有名为“樱花山”的具体景点？樱花盛开是否为该地春季常态景观？",
+    "script_references": [
+      {
+        "script_id": "cand_2",
+        "location": "1.voiceover",
+        "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+      }
+    ]
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 看！龙舟冲线啦—— 东昌湖金凤广场水域，2023江北水城龙舟赛正酣！",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "1.voiceover",
+        "quote": "东昌湖金凤广场水域，2023江北水城龙舟赛正酣！"
+      }
+    ]
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 聊城东昌湖 水上运动冠军基地",
+    "purpose": "local_distinctiveness",
+    "scope": "subject",
+    "research_group": "local_distinctiveness",
+    "question": "东昌湖是否被官方或媒体广泛称为“水上运动冠军基地”？这一身份的独特性依据是什么？",
+    "script_references": [
+      {
+        "script_id": "cand_1",
+        "location": "3.visual",
+        "quote": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。"
+      }
+    ]
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 快看！樱花山的春天来了～ 春樱开啦！东昌湖樱花山，踏青赏花新去处～",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_2",
+        "location": "1.voiceover",
+        "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+      }
+    ]
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 聊城东昌湖 冬季 游船 运营情况",
+    "purpose": "material_feasibility",
+    "scope": "subject",
+    "research_group": "material_feasibility",
+    "question": "素材中是否包含真实的“冬日湖面素雅静谧”且“游船人气旺”的画面，两者在视觉上是否矛盾？",
+    "script_references": [
+      {
+        "script_id": "cand_3",
+        "location": "2.voiceover",
+        "quote": "冬日湖面素雅静谧，水上游船人气旺！"
+      }
+    ]
+  },
+  {
+    "query": "聊城市 聊城·东昌湖 船一晃，心就静了～ 看！东昌湖游船如织，水上观光正升温～",
+    "purpose": "factual_reliability",
+    "scope": "subject",
+    "research_group": "factual_reliability",
+    "question": "核查候选开场与首段具体主张，不视为事实",
+    "script_references": [
+      {
+        "script_id": "cand_3",
+        "location": "1.voiceover",
+        "quote": "看！东昌湖游船如织，水上观光正升温～"
+      }
+    ]
+  }
+]

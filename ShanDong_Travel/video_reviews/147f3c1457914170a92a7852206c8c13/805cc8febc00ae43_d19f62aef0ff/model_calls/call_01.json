@@ -1,0 +1,27 @@
+{
+  "stage": "画面理解_001",
+  "call": 1,
+  "model": "qwen3.8-omni-flash",
+  "answer": "```json\n{\n  \"accessed\": true,\n  \"scenes\": [\n    {\n      \"start\": 0.0,\n      \"end\": 4.5,\n      \"description\": \"画面以第一视角切入，展示划桨激起的水花。随后出现密集的文字排版，包括时间、赛事名称和举办地点等信息。\",\n      \"on_screen_text\": [\n        \"【聊城观察】龙舟赛如何定义这座水城的气质？\",\n        \"5月27日-28日\",\n        \"中国聊城·江北水城龙舟公开赛\",\n        \"在东昌湖金凤广场水域举办\",\n        \"即将起航！\",\n        \"第一视角切入，龙舟鼓点打破宁静，揭开比赛的激烈序幕。\"\n      ]\n    },\n    {\n      \"start\": 4.5,\n      \"end\": 11.5,\n      \"description\": \"镜头切换至东昌湖的远景，展示了城市天际线和水面的多艘龙舟。接着切回船上第一视角以及两艘龙舟竞速的画面。底部字幕持续显示“第一视角切入...”。\",\n      \"on_screen_text\": [\n        \"中国·聊城江北水城龙舟公开赛\",\n        \"第一视角切入，龙舟鼓点打破宁静，揭开比赛的激烈序幕。\"\n      ]\n    },\n    {\n      \"start\": 11.5,\n      \"end\": 14.5,\n      \"description\": \"画面转至岸上场景，可见大型金色雕塑及岸边设施。随后特写一名戴口罩的女子正拿着扩音喇叭讲话。此时底部字幕内容发生变化。\",\n      \"on_screen_text\": [\n        \"届时将有来自全国各地的26支龙舟队参赛\",\n        \"景观与竞技并重，\",\n        \"此次龙舟公开赛设置12人龙舟200米、500米直道赛两个比赛项目 分设男女组\"\n      ]\n    },\n    {\n      \"start\": 14.5,\n      \"end\": 19.5,\n      \"description\": \"展示平静的湖面、远处的拱桥和城市建筑，水面上有龙舟在行驶。最后画面切换到舞台上的一名表演者正在舞动一条长龙道具。底部字幕统一为介绍文化与体育结合的内容。\",\n      \"on_screen_text\": [\n        \"这里展示了传统水城文化与现代体育的结合。\"\n      ]\n    }\n  ],\n  \"uncertainty\": []\n}\n```",
+  "usage": {
+    "completion_tokens": 540,
+    "prompt_tokens": 10699,
+    "total_tokens": 11239,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 540
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 497,
+      "video_tokens": 10202
+    }
+  },
+  "elapsed_seconds": 10.28
+}

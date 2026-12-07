@@ -1,0 +1,26 @@
+{
+  "stage": "音频理解_003",
+  "call": 7,
+  "model": "qwen3.8-omni-flash",
+  "answer": "```json\n{\n  \"accessed\": true,\n  \"transcript\": \"承载的是城市的生命体征。总结陈词，赛事升级为城市资产，为区域文旅发展提供新范式。\",\n  \"sound_description\": \"单人女声旁白，发音清晰标准。背景中持续播放着节奏舒缓、略带宏大感的纯音乐（以弦乐和钢琴为主）。在“生命体征”与“总结陈词”之间有明显的停顿（约5秒），此时仅有背景音乐延续。整体录音质量良好，无杂音或失真。\",\n  \"uncertainty\": []\n}\n```",
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 551,
+    "total_tokens": 680,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 129
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 142,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 409
+    }
+  },
+  "elapsed_seconds": 3.29
+}

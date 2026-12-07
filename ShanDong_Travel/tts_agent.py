@@ -438,6 +438,12 @@ def prepare_narration(segments,size,fps,work_dir,cache_dir,config,caption_pages,
                     unit['samples']=_wav_samples(paced)
             voiced_samples=sum(u['samples'] for u in units)+pause*max(0,len(units)-1)
             seconds=max(original_seconds,math.ceil((voiced_samples+round(TAIL_SECONDS*SAMPLE_RATE))/SAMPLE_RATE)) if units else original_seconds
+            if seconds > original_seconds:
+                raise TTSError(
+                    f"分镜{no}配音需要{seconds}秒，"
+                    f"超过原定{original_seconds}秒。"
+                    "请精简该分镜配音文案后重新生成。"
+                )
             segment['duration']=seconds
             count=seconds*fps
             target_samples=seconds*SAMPLE_RATE

@@ -1,0 +1,40 @@
+{
+  "topic": "聊城",
+  "city": "聊城",
+  "source": "auto_from_a",
+  "facts": [
+    {
+      "id": "F01",
+      "text": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "source": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "basis": "article_title"
+    },
+    {
+      "id": "F02",
+      "text": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "source": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "basis": "video_unverified"
+    }
+  ],
+  "assets": [
+    {
+      "file": "asset_53b21b75b5ac00fa.mp4",
+      "type": "video",
+      "basis": "video_unverified",
+      "facts": [
+        "F01",
+        "F02"
+      ],
+      "hint": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。"
+    }
+  ],
+  "cultural_elements": [
+    "聊城",
+    "东昌湖",
+    "龙舟赛",
+    "江北水城",
+    "金凤广场",
+    "文旅活动",
+    "体育赛事"
+  ]
+}

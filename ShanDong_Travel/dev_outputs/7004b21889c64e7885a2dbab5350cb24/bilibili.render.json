@@ -1,0 +1,1279 @@
+{
+  "renderer_version": "2.5",
+  "platform": "bilibili",
+  "style": "bilibili",
+  "aspect_ratio": "16:9",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 20,
+  "total_frames": 1200,
+  "duration_seconds": 60.0,
+  "title_seconds": 3.0,
+  "validation": {
+    "full_decode_verified": true,
+    "decoded_frames": 1200,
+    "timeline_checked": true,
+    "caption_text_preserved": true,
+    "visual_audit": {
+      "events": [],
+      "suppressed_events": 0,
+      "samples_checked": 120,
+      "sample_interval_seconds": 0.5,
+      "method": "encoded_grayscale_foreground_samples_with_added_text_masked",
+      "limits": "抽样会漏过短暂异常；夜景和固定机位可能正常。相似画面不等于解码故障；不做OCR或事实判断。"
+    },
+    "checked_caption_layouts": 11,
+    "subtitle_geometry_verified": true,
+    "method": "shared_render_geometry_not_OCR"
+  },
+  "source_decode_events": [],
+  "reuse_check": {
+    "assets": [
+      {
+        "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\park_autumn_01.jpg",
+        "segment_numbers": [
+          1
+        ],
+        "duration_seconds": 15.0,
+        "fraction": 0.25,
+        "media_type": "image",
+        "frequent_reuse": false
+      },
+      {
+        "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\1006160000010ne7f0236.jpg",
+        "segment_numbers": [
+          2
+        ],
+        "duration_seconds": 15.0,
+        "fraction": 0.25,
+        "media_type": "image",
+        "frequent_reuse": false
+      },
+      {
+        "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lakeside_architecture_02.png",
+        "segment_numbers": [
+          3
+        ],
+        "duration_seconds": 15.0,
+        "fraction": 0.25,
+        "media_type": "image",
+        "frequent_reuse": false
+      },
+      {
+        "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lake_island_04.jpg",
+        "segment_numbers": [
+          4
+        ],
+        "duration_seconds": 15.0,
+        "fraction": 0.25,
+        "media_type": "image",
+        "frequent_reuse": false
+      }
+    ],
+    "longest_same_source_seconds": 15.0,
+    "policy": "reuse_permitted_report_only_not_rejected"
+  },
+  "performance": {
+    "preflight_seconds": 2.3985,
+    "planning_seconds": 0.2707,
+    "encoding_seconds": 153.7484,
+    "validation_seconds": 1.3713,
+    "total_seconds": 157.789,
+    "cache_activity": {
+      "preflight_hits": 0,
+      "preflight_misses": 12,
+      "image_hits": 0,
+      "image_misses": 4,
+      "video_read_retries": 0
+    },
+    "cache_state": {
+      "preflight": {
+        "entries": 12,
+        "bytes": 8061,
+        "max_entries": 128,
+        "max_bytes": 8388608
+      },
+      "images": {
+        "entries": 4,
+        "bytes": 51346743,
+        "max_entries": 12,
+        "max_bytes": 100663296
+      }
+    },
+    "cache_lifetime": "process_only_stat_identity_invalidation",
+    "memory_limits": "cache_limits_not_total_process_memory_limit_no_full_video_frame_cache"
+  },
+  "segments": [
+    {
+      "no": 1,
+      "start_frame": 0,
+      "end_frame": 300,
+      "shots": [
+        {
+          "asset_id": "fixture_asset_10",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\park_autumn_01.jpg",
+          "media_type": "image",
+          "reason": "script_asset",
+          "layout": "preserve_full",
+          "preserve_full": false,
+          "start_frame": 0,
+          "end_frame": 300,
+          "video_start_seconds": 0.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            3405,
+            1737
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "高处视角的水域、岛状绿地、树木和园林建筑;树叶呈现黄绿色;地点及季节拍摄时间未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 102,
+          "text": "片段一展示的是高处俯视视角。",
+          "reading_units_per_second": 2.55
+        },
+        {
+          "start_frame": 102,
+          "end_frame": 203,
+          "text": "画面包含水域、岛状绿地及树木，",
+          "reading_units_per_second": 2.57
+        },
+        {
+          "start_frame": 203,
+          "end_frame": 300,
+          "text": "园林建筑作为前景元素存在。",
+          "reading_units_per_second": 2.47
+        }
+      ],
+      "selection": {
+        "no": 1,
+        "selected_asset_id": "fixture_asset_10",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 8.0,
+          "qualified": true,
+          "specific_keywords": [],
+          "generic_keywords": [],
+          "exact_phrases": [
+            {
+              "field": "description",
+              "text": "高处视角的水域、岛状绿地、树木和园林建筑;树叶呈现黄绿色;地点及季节拍摄时间未核实。"
+            }
+          ],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "fixture_asset_10",
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "高处视角的水域、岛状绿地、树木和园林建筑;树叶呈现黄绿色;地点及季节拍摄时间未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_05",
+            "score": 3.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_03",
+            "score": 2.4,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": -1,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_02",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_04",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/park_autumn_01.jpg"
+      }
+    },
+    {
+      "no": 2,
+      "start_frame": 300,
+      "end_frame": 600,
+      "shots": [
+        {
+          "asset_id": "fixture_asset_02",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\1006160000010ne7f0236.jpg",
+          "media_type": "image",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 300,
+          "end_frame": 600,
+          "video_start_seconds": 0.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            1920,
+            1080
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "湖面前景与岸边树木、传统样式楼阁同框;楼阁具体名称及拍摄地点未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 300,
+          "end_frame": 382,
+          "text": "片段二切换至近景。",
+          "reading_units_per_second": 1.95
+        },
+        {
+          "start_frame": 382,
+          "end_frame": 467,
+          "text": "视觉上水面占据前景，",
+          "reading_units_per_second": 2.12
+        },
+        {
+          "start_frame": 467,
+          "end_frame": 600,
+          "text": "岸边树木与传统楼阁位于中远景位置。",
+          "reading_units_per_second": 2.41
+        }
+      ],
+      "selection": {
+        "no": 2,
+        "selected_asset_id": "fixture_asset_02",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 8.0,
+          "qualified": true,
+          "specific_keywords": [],
+          "generic_keywords": [],
+          "exact_phrases": [
+            {
+              "field": "description",
+              "text": "湖面前景与岸边树木、传统样式楼阁同框;楼阁具体名称及拍摄地点未核实。"
+            }
+          ],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "fixture_asset_02",
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "湖面前景与岸边树木、传统样式楼阁同框;楼阁具体名称及拍摄地点未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_03",
+            "score": 3.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": -1,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_04",
+            "score": 2.4,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_06",
+            "score": 2.4,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_09",
+            "score": 2.4,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "people",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/1006160000010ne7f0236.jpg"
+      }
+    },
+    {
+      "no": 3,
+      "start_frame": 600,
+      "end_frame": 900,
+      "shots": [
+        {
+          "asset_id": "fixture_asset_05",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lakeside_architecture_02.png",
+          "media_type": "image",
+          "reason": "script_asset",
+          "layout": "preserve_full",
+          "preserve_full": false,
+          "start_frame": 600,
+          "end_frame": 900,
+          "video_start_seconds": 0.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            1402,
+            398
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "水岸一侧可见中式样式建筑、树木和多艘彩色船只;地点及船只用途未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 600,
+          "end_frame": 726,
+          "text": "片段三聚焦于建筑与船只的组合。",
+          "reading_units_per_second": 2.22
+        },
+        {
+          "start_frame": 726,
+          "end_frame": 900,
+          "text": "红色屋顶与彩色船只在水中形成显著的视觉差异。",
+          "reading_units_per_second": 2.41
+        }
+      ],
+      "selection": {
+        "no": 3,
+        "selected_asset_id": "fixture_asset_05",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 8.0,
+          "qualified": true,
+          "specific_keywords": [],
+          "generic_keywords": [],
+          "exact_phrases": [
+            {
+              "field": "description",
+              "text": "水岸一侧可见中式样式建筑、树木和多艘彩色船只;地点及船只用途未核实。"
+            }
+          ],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "fixture_asset_05",
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "水岸一侧可见中式样式建筑、树木和多艘彩色船只;地点及船只用途未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_10",
+            "score": 3.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_03",
+            "score": 3.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": -1,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_11",
+            "score": 2.8,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_04",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/lakeside_architecture_02.png"
+      }
+    },
+    {
+      "no": 4,
+      "start_frame": 900,
+      "end_frame": 1200,
+      "shots": [
+        {
+          "asset_id": "fixture_asset_06",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lake_island_04.jpg",
+          "media_type": "image",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 900,
+          "end_frame": 1200,
+          "video_start_seconds": 0.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            700,
+            393
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框;具体地点未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 900,
+          "end_frame": 978,
+          "text": "片段四为广角镜头。",
+          "reading_units_per_second": 2.05
+        },
+        {
+          "start_frame": 978,
+          "end_frame": 1133,
+          "text": "包含水面、岛状绿地、主体建筑以及远处的桥梁结构，",
+          "reading_units_per_second": 2.71
+        },
+        {
+          "start_frame": 1133,
+          "end_frame": 1200,
+          "text": "构图层次分明。",
+          "reading_units_per_second": 1.79
+        }
+      ],
+      "selection": {
+        "no": 4,
+        "selected_asset_id": "fixture_asset_06",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 8.0,
+          "qualified": true,
+          "specific_keywords": [],
+          "generic_keywords": [],
+          "exact_phrases": [
+            {
+              "field": "description",
+              "text": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框;具体地点未核实。"
+            }
+          ],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "fixture_asset_06",
+            "score": 8.0,
+            "qualified": true,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [
+              {
+                "field": "description",
+                "text": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框;具体地点未核实。"
+              }
+            ],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_02",
+            "score": 2.4,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_04",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_10",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          {
+            "asset_id": "fixture_asset_03",
+            "score": 2.0,
+            "qualified": false,
+            "specific_keywords": [],
+            "generic_keywords": [],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": -1,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/lake_island_04.jpg"
+      }
+    }
+  ],
+  "substitutions": [],
+  "warnings": [
+    "素材 fixture_asset_01：上游标注为新闻或已有字幕成片；原有文字/画面会保留",
+    "素材 fixture_asset_03：源素材短边不足240像素，放大可能不清晰",
+    "素材 fixture_asset_05：超宽或超长比例，完整保留时留白会较多"
+  ],
+  "material_checks": [
+    {
+      "asset_id": "fixture_asset_01",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\03202202V1Y3.mp4",
+      "media_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "content_kind": "edited_video",
+      "preserve_full": true,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 75.91,
+            "luminance_std": 34.83,
+            "edge_energy": 208.21,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 382,
+            "readable": true,
+            "brightness": 77.31,
+            "luminance_std": 37.25,
+            "edge_energy": 238.11,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 764,
+            "readable": true,
+            "brightness": 90.17,
+            "luminance_std": 46.22,
+            "edge_energy": 264.55,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 1146,
+            "readable": true,
+            "brightness": 86.57,
+            "luminance_std": 39.17,
+            "edge_energy": 269.66,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 1528,
+            "readable": true,
+            "brightness": 91.8,
+            "luminance_std": 43.38,
+            "edge_energy": 197.42,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": false,
+        "sampled_motion": {
+          "max_difference": 21.035,
+          "status": "sampled_changes",
+          "basis": "five_sparse_positions_not_full_source_motion_analysis"
+        },
+        "source_size": [
+          1080,
+          1920
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [
+        "上游标注为新闻或已有字幕成片；原有文字/画面会保留"
+      ],
+      "focus_box": null,
+      "target_upscale_factor": 0.39,
+      "severe_upscale_suspected": false,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_02",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\1006160000010ne7f0236.jpg",
+      "media_type": "image",
+      "width": 1920,
+      "height": 1080,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 147.74,
+            "luminance_std": 47.65,
+            "edge_energy": 156.63,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1920,
+          1080
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 1.0,
+      "severe_upscale_suspected": false,
+      "used": true
+    },
+    {
+      "asset_id": "fixture_asset_03",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\31528473_133032576107_2.jpg",
+      "media_type": "image",
+      "width": 289,
+      "height": 202,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 106.52,
+            "luminance_std": 64.47,
+            "edge_energy": 473.35,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          289,
+          202
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [
+        "源素材短边不足240像素，放大可能不清晰"
+      ],
+      "focus_box": null,
+      "target_upscale_factor": 3.74,
+      "severe_upscale_suspected": true,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_04",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\4b84-htwhfzr8793445.jpg",
+      "media_type": "image",
+      "width": 1024,
+      "height": 663,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 113.14,
+            "luminance_std": 61.49,
+            "edge_energy": 247.87,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1024,
+          663
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 1.14,
+      "severe_upscale_suspected": false,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_05",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lakeside_architecture_02.png",
+      "media_type": "image",
+      "width": 1402,
+      "height": 398,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 119.9,
+            "luminance_std": 48.75,
+            "edge_energy": 505.53,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1402,
+          398
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [
+        "超宽或超长比例，完整保留时留白会较多"
+      ],
+      "focus_box": null,
+      "target_upscale_factor": 1.34,
+      "severe_upscale_suspected": false,
+      "used": true
+    },
+    {
+      "asset_id": "fixture_asset_06",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\lake_island_04.jpg",
+      "media_type": "image",
+      "width": 700,
+      "height": 393,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 141.38,
+            "luminance_std": 39.74,
+            "edge_energy": 160.96,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          700,
+          393
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 2.75,
+      "severe_upscale_suspected": true,
+      "used": true
+    },
+    {
+      "asset_id": "fixture_asset_07",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\linqing_cat_poster_03.png",
+      "media_type": "image",
+      "width": 1175,
+      "height": 586,
+      "content_kind": "poster",
+      "preserve_full": true,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 125.48,
+            "luminance_std": 67.14,
+            "edge_energy": 248.18,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1175,
+          586
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 1.29,
+      "severe_upscale_suspected": false,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_08",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\OIP-C.jpg",
+      "media_type": "image",
+      "width": 1024,
+      "height": 702,
+      "content_kind": "people",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 107.93,
+            "luminance_std": 63.8,
+            "edge_energy": 468.38,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1024,
+          702
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 1.08,
+      "severe_upscale_suspected": false,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_09",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\OIP-C.webp",
+      "media_type": "image",
+      "width": 474,
+      "height": 297,
+      "content_kind": "people",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 103.78,
+            "luminance_std": 63.01,
+            "edge_energy": 728.83,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          474,
+          297
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 2.55,
+      "severe_upscale_suspected": true,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_10",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\park_autumn_01.jpg",
+      "media_type": "image",
+      "width": 3405,
+      "height": 1737,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 130.25,
+            "luminance_std": 47.0,
+            "edge_energy": 454.4,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          3405,
+          1737
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 0.44,
+      "severe_upscale_suspected": false,
+      "used": true
+    },
+    {
+      "asset_id": "fixture_asset_11",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\R-C.jpg",
+      "media_type": "image",
+      "width": 1280,
+      "height": 857,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 93.75,
+            "luminance_std": 55.95,
+            "edge_energy": 302.35,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          1280,
+          857
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 0.88,
+      "severe_upscale_suspected": false,
+      "used": false
+    },
+    {
+      "asset_id": "fixture_asset_12",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_fixtures\\shandong_001\\assets\\屏幕截图 2026-11-11 170627.png",
+      "media_type": "image",
+      "width": 738,
+      "height": 384,
+      "content_kind": "text_graphic",
+      "preserve_full": true,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 172.71,
+            "luminance_std": 47.56,
+            "edge_energy": 110.76,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": true,
+        "orientation_corrected": false,
+        "source_size": [
+          738,
+          384
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 1.97,
+      "severe_upscale_suspected": false,
+      "used": false
+    }
+  ],
+  "preflight_method": "images_fully_decoded_videos_sampled_up_to_5_positions",
+  "quality_limits": "像素指标只作疑似问题提示；素材类别来自上游文字，不识别主体、文字或真实地点。",
+  "text_cleaning_notice": "仅画面显示清理不支持的装饰符号；输入JSON不改写。",
+  "caption_preferred_seconds": 2.2,
+  "transition_method": "current_scene_dip_no_previous_picture_under_new_caption",
+  "detail_policy": "optional_upstream_focus_box_only_overview_kept",
+  "style_basis": "project_presets_not_platform_official_rules",
+  "semantic_recognition": false,
+  "audio": "silent"
+}

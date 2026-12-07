@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_opening",
+  "call": 3,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"conclusion\": \"开场画面展示宽阔湖面与密集游船，字幕及旁白以“观览！”祈使句引入，直接陈述水上观光氛围浓烈。\",\n  \"evidence_ids\": [\"V001\", \"A001\", \"RENDER\"],\n  \"nature\": \"成片观察\",\n  \"uncertainty\": \"\"\n}",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 18922,
+    "total_tokens": 19004,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 82
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 17920,
+      "image_tokens": null,
+      "text_tokens": 18922
+    }
+  },
+  "elapsed_seconds": 2.22
+}

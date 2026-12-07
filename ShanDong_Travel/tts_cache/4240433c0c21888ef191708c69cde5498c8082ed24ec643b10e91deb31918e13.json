@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "总结陈词：赛事升级为城市资产，",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "4240433c0c21888ef191708c69cde5498c8082ed24ec643b10e91deb31918e13",
+  "samples": 91534,
+  "sha256": "c80fd7fc2c4451e216ef40639e31ea05382604fa2eb3284b9c566240d8e2b35c"
+}

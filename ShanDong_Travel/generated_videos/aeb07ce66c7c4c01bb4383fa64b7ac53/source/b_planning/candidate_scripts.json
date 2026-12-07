@@ -1,0 +1,528 @@
+{
+  "topic": "聊城·东昌湖",
+  "brief": {
+    "spot_name": "聊城东昌湖",
+    "city": "聊城市",
+    "province": "山东省",
+    "target_audience": "大众游客",
+    "communication_goal": "景区介绍；表达风格：轻松活泼",
+    "target_platforms": [
+      "douyin",
+      "kuaishou",
+      "xiaohongshu",
+      "shipinhao",
+      "bilibili"
+    ],
+    "target_duration_sec": 30
+  },
+  "candidates": [
+    {
+      "candidate_id": "cand_1",
+      "angle": "龙舟起点",
+      "script": {
+        "title": "东昌湖：北方水师的起点",
+        "hook": "看！龙舟冲线啦——",
+        "total_duration": 30,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 11,
+            "vo": "东昌湖金凤广场水域，2023江北水城龙舟赛正酣！",
+            "subtitle": "东昌湖·金凤广场水域",
+            "visual": "该文章视频报道2023中国聊城·江北水城龙舟公开赛于5月27日至28日在东昌湖金凤广场水域举办的赛事盛况。",
+            "asset": "assets/asset_53b21b75b5ac00fa.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F01",
+              "F13"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 10,
+            "vo": "央视说：从这里划向世界！聊城大学龙舟队336金，封神‘北方水师’！",
+            "subtitle": "央视报道·北方水师",
+            "visual": "文章所述视频为央视新闻对聊城从东昌湖划向世界的“北方水师”水上运动队伍的报道。",
+            "asset": "assets/asset_c3a024cfe0d924f6.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F10"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 9,
+            "vo": "游船如织，落日收船，东昌湖不只出冠军，更是你的慢生活目的地～",
+            "subtitle": "游船如织·慢生活",
+            "visual": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。",
+            "asset": "assets/asset_b3aefb57129b4e59.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F07",
+              "F19"
+            ],
+            "removable": false
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": "cand_2",
+      "angle": "四时湖光",
+      "script": {
+        "title": "东昌湖·四时湖光",
+        "hook": "快看！樱花山的春天来了～",
+        "total_duration": 30,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 10,
+            "vo": "春樱开啦！东昌湖樱花山，踏青赏花新去处～",
+            "subtitle": "春樱·樱花山",
+            "visual": "文章介绍聊城东昌湖风景区樱花山樱花盛开，是春日踏青赏花的新去处。",
+            "asset": "assets/asset_b4b4ac55cc7f0892.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F04",
+              "F16"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 10,
+            "vo": "秋雾漫湖，水云相映，江北水城水墨初秋～",
+            "subtitle": "秋雾·雾染东昌湖",
+            "visual": "该视频以聊城东昌湖的秋日雾景为主题，呈现雾气笼罩下湖光水色相映的季节风光。",
+            "asset": "assets/asset_6c9ce76ebf3406cd.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F08",
+              "F20"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 10,
+            "vo": "冬湖冰封，候鸟翩跹；黄昏收船，落日温柔～",
+            "subtitle": "冬鸟·暮归",
+            "visual": "文章所述视频呈现聊城东昌湖黄昏落日时分渔船收船归来的湖上风光。",
+            "asset": "assets/asset_163a055ea198dd19.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F02",
+              "F14"
+            ],
+            "removable": false
+          }
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "candidate_id": "cand_3",
+      "angle": "游船日常",
+      "script": {
+        "title": "东昌湖游船慢生活",
+        "hook": "船一晃，心就静了～",
+        "total_duration": 30,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 10,
+            "vo": "看！东昌湖游船如织，水上观光正升温～",
+            "subtitle": "游船如织 水上观光升温",
+            "visual": "该文章所述视频聚焦聊城东昌湖水上观光升温、游船往来如织的湖区景致。",
+            "asset": "assets/asset_c7e00e0bb49c9d93.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F03",
+              "F15"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 12,
+            "vo": "冬日湖面素雅静谧，水上游船人气旺！",
+            "subtitle": "冬日素雅静谧 游船人气旺",
+            "visual": "文章所述视频介绍冬日聊城东昌湖素雅静谧的湖景以及人气旺盛的水上游船项目。",
+            "asset": "assets/asset_0142b5129b2c4f64.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F06",
+              "F18"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 8,
+            "vo": "古城墙倒映水面，慢生活就在聊城东昌湖～",
+            "subtitle": "水上慢生活",
+            "visual": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。",
+            "asset": "assets/asset_b3aefb57129b4e59.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F07",
+              "F19"
+            ],
+            "removable": false
+          }
+        ],
+        "needs_review": true
+      }
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "F01",
+      "content": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "source_ids": [
+        "source_4fb99a035291"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F02",
+      "content": "黄昏时分 收船归来 落日下的东昌湖",
+      "source_ids": [
+        "source_5e357c0d05db"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F03",
+      "content": "游船如织 景美如画 东昌湖水上观光升温",
+      "source_ids": [
+        "source_ffb36cc679e6"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F04",
+      "content": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+      "source_ids": [
+        "source_7955eaeb5db4"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F05",
+      "content": "冰封东昌湖 候鸟舞翩跹",
+      "source_ids": [
+        "source_210dd258b568"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F06",
+      "content": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+      "source_ids": [
+        "source_07024590d5ee"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F07",
+      "content": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+      "source_ids": [
+        "source_d66fd1119502"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F08",
+      "content": "雾染东昌湖 秋在水云间",
+      "source_ids": [
+        "source_13c5756a7d40"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F09",
+      "content": "和风送爽 景美如画 秋日东昌湖邀你来打卡",
+      "source_ids": [
+        "source_08f9aa80c57a"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F10",
+      "content": "【央视新闻】报道聊城 从东昌湖划向世界的“北方水师”",
+      "source_ids": [
+        "source_8f96bd69c03e"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F11",
+      "content": "《山东新闻联播》聚焦聊城：东昌湖水墨初秋",
+      "source_ids": [
+        "source_4ea4d61dbdd4"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F12",
+      "content": "从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！",
+      "source_ids": [
+        "source_dd6eca3f014e"
+      ],
+      "verification_status": "source_text_unverified"
+    },
+    {
+      "fact_id": "F13",
+      "content": "该文章视频报道2023中国聊城·江北水城龙舟公开赛于5月27日至28日在东昌湖金凤广场水域举办的赛事盛况。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F14",
+      "content": "文章所述视频呈现聊城东昌湖黄昏落日时分渔船收船归来的湖上风光。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F15",
+      "content": "该文章所述视频聚焦聊城东昌湖水上观光升温、游船往来如织的湖区景致。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F16",
+      "content": "文章介绍聊城东昌湖风景区樱花山樱花盛开，是春日踏青赏花的新去处。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F17",
+      "content": "该文章所述视频以冬季冰封的聊城东昌湖及湖上候鸟翩跹飞舞的景象为主题，呈现东昌湖的自然风光。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F18",
+      "content": "文章所述视频介绍冬日聊城东昌湖素雅静谧的湖景以及人气旺盛的水上游船项目。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F19",
+      "content": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    },
+    {
+      "fact_id": "F20",
+      "content": "该视频以聊城东昌湖的秋日雾景为主题，呈现雾气笼罩下湖光水色相映的季节风光。",
+      "source_ids": [],
+      "verification_status": "video_unverified_not_independently_verified"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "source_4fb99a035291",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办\n制作：顾杨洋 编辑：顾杨洋 审核：刘 飞\n制作：顾杨洋 编辑：顾杨洋 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_5e357c0d05db",
+      "title": "黄昏时分 收船归来 落日下的东昌湖",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260514/177000.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：黄昏时分 收船归来 落日下的东昌湖\n编辑：李明 审核：刘 飞\n编辑：李明 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_ffb36cc679e6",
+      "title": "游船如织 景美如画 东昌湖水上观光升温",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260507/172880.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：游船如织 景美如画 东昌湖水上观光升温\n编辑：郭艳娜 审核：刘 飞\n编辑：郭艳娜 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_7955eaeb5db4",
+      "title": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260330/158633.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：春日打卡新去处！东昌湖风景区樱花山樱花盛开\n编辑：李明 审核：刘 飞\n编辑：李明 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_210dd258b568",
+      "title": "冰封东昌湖 候鸟舞翩跹",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20260127/152200.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：冰封东昌湖 候鸟舞翩跹\n编辑：郭艳娜 审核：刘 飞\n编辑：郭艳娜 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_07024590d5ee",
+      "title": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260112/150686.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：冬日东昌湖素雅静谧 水上游船项目人气旺\n编辑：郭艳娜 审核：刘 飞\n编辑：郭艳娜 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_d66fd1119502",
+      "title": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250605/117952.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~\n编辑：梁营营 审核：刘 飞\n编辑：梁营营 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_13c5756a7d40",
+      "title": "雾染东昌湖 秋在水云间",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250929/130683.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：雾染东昌湖 秋在水云间\n编辑：郭艳娜 审核：刘 飞\n编辑：郭艳娜 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_08f9aa80c57a",
+      "title": "和风送爽 景美如画 秋日东昌湖邀你来打卡",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250903/127303.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：和风送爽 景美如画 秋日东昌湖邀你来打卡\n编辑：梁营营 审核：刘 飞\n编辑：梁营营 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_8f96bd69c03e",
+      "title": "【央视新闻】报道聊城 从东昌湖划向世界的“北方水师”",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250821/125859.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：【央视新闻】报道聊城 从东昌湖划向世界的“北方水师”\n编辑：王克 审核：刘 飞\n编辑：王克 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_4ea4d61dbdd4",
+      "title": "《山东新闻联播》聚焦聊城：东昌湖水墨初秋",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250813/124904.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：《山东新闻联播》聚焦聊城：东昌湖水墨初秋\n编辑：王克 审核：刘 飞\n编辑：王克 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    },
+    {
+      "source_id": "source_dd6eca3f014e",
+      "title": "从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250725/123087.html",
+      "publisher": "聊城新闻网",
+      "excerpt": "文章标题：从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！\n编辑：梁营营 审核：刘 飞\n编辑：梁营营 审核：刘 飞",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T12:14:59+00:00",
+      "origin": "upstream",
+      "retrieval_status": "provided",
+      "publisher_verified": false,
+      "is_upstream_excerpt": true
+    }
+  ],
+  "planner_brief": {
+    "audience": {
+      "value": "大众游客",
+      "source": "user"
+    },
+    "goal": {
+      "value": "创作地点：山东省，聊城市。\n目标景区或文化对象：聊城东昌湖。\n视频总时长：严格30秒，分镜合计必须一致。\n创作目的：景区介绍。\n主要受众：大众游客。\n表达风格：轻松活泼。表达轻快、有趣，使用简洁口语，不夸大事实。\n内容重点：自然风光、建筑特色。\n仅使用实际素材与有来源的信息，不编造地点、历史或服务信息。",
+      "source": "user"
+    },
+    "platforms": {
+      "value": [
+        "douyin",
+        "kuaishou",
+        "xiaohongshu",
+        "shipinhao",
+        "bilibili"
+      ],
+      "source": "项目默认"
+    },
+    "target_duration": {
+      "value": 30,
+      "source": "user"
+    },
+    "style": {
+      "value": "轻松活泼",
+      "source": "user"
+    },
+    "purpose": {
+      "value": "景区介绍",
+      "source": "user"
+    }
+  },
+  "self_check": {
+    "cand_1": "通过",
+    "cand_2": [
+      "第2段配音 19 字，不足 10 秒下限 20 字，念起来会拖"
+    ],
+    "cand_3": [
+      "第1段配音 18 字，不足 10 秒下限 20 字，念起来会拖",
+      "第2段配音 17 字，不足 12 秒下限 24 字，念起来会拖"
+    ]
+  },
+  "integration_rejected_candidates": [],
+  "research_requirements": "依据本次用户要求比较候选；上游source_text仍待核实。visual是图片观察，video_unverified仅依据来源文字，不证明视频画面。B的self_check及needs_review记录仅供检查，不是C的评分或最终结论。"
+}

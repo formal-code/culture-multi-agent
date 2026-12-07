@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "景观与竞技并重，",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "4d51418f285353d99db4c000ce2984b57ce5896ba2ca3aaa78310c61a075aeb2",
+  "samples": 45767,
+  "sha256": "7bf85311b95b5448486a70fdb786aa91be336522ff1570911e0c5b387b19f913"
+}

@@ -1,0 +1,420 @@
+{
+  "rejected_items": [
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_4fb99a035291"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "1.voiceover",
+              "quote": "2023 中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "1.visual",
+              "quote": "文章所述视频呈现 2023 中国聊城·江北水城龙舟公开赛..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_4fb99a035291"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "1.voiceover",
+              "quote": "5 月 27 日至 28 日，2023 中国聊城·江北水城龙舟公开赛，在东昌湖金凤广场水域火热举行。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "1.visual",
+              "quote": "文章所述视频呈现 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在聊城东昌湖金凤广场水域举办的精彩赛事。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "reported_event_is_not_proof_of_popularity",
+          "hint": "只能表述为近期动态或选题线索；本流程未核实总体热度数据。"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "1.voiceover",
+              "quote": "咚！龙舟鼓声撞响东昌湖水面，2023 中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "1.voiceover",
+              "quote": "5 月 27 日至 28 日，2023 中国聊城·江北水城龙舟公开赛，在东昌湖金凤广场水域火热举行。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "1.visual",
+              "quote": "文章所述视频呈现 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在聊城东昌湖金凤广场水域举办的精彩赛事。"
+            },
+            {
+              "script_id": "cand_2",
+              "location": "1.visual",
+              "quote": "ASSET_0f44cbc8975a0871"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "1.visual",
+              "quote": "文章所述视频呈现 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在聊城东昌湖金凤广场水域举办的精彩赛事。"
+            },
+            {
+              "script_id": "cand_3",
+              "location": "1.visual",
+              "quote": "ASSET_012372c0edf0f233"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.voiceover",
+              "quote": "2023 中国聊城·江北水城龙舟公开赛，5 月 27 日至 28 日，在聊城东昌湖金凤广场水域火热举行。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "1.voiceover",
+              "quote": "咚！龙舟鼓声撞响东昌湖水面，2023 中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    }
+  ],
+  "validated_finding_count": 26,
+  "programmatic_material_check_quote_valid": true,
+  "model_dimension_overrides": [],
+  "programmatic_dimension_supplements": [
+    "material_feasibility"
+  ],
+  "rule": "网页结论引用必须逐字存在于对应正文或明确标记的上游摘录；素材可执行性由程序检查素材清单和路径，不用无关网页替代。"
+}

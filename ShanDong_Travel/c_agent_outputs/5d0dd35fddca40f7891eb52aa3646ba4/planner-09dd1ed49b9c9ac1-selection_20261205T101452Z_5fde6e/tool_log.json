@@ -1,0 +1,25 @@
+[
+  {
+    "time": "2026-12-05T10:14:52.367466+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "select_script",
+    "call": 1
+  },
+  {
+    "time": "2026-12-05T10:14:54.232714+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "select_script",
+    "call": 1
+  },
+  {
+    "time": "2026-12-05T10:14:54.236690+00:00",
+    "tool": "selection",
+    "status": "success",
+    "selected_script_id": "cand_2",
+    "research_directory": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\c_agent_outputs\\5d0dd35fddca40f7891eb52aa3646ba4\\planner-09dd1ed49b9c9ac1_20261205T100643Z_fe3fb7",
+    "script_unchanged": true,
+    "input_sha256": "5cb3ec0fbfb5e708e1d03be7ae5ef05c2672b32825239df4a6213c79e83adc73"
+  }
+]

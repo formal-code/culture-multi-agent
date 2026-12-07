@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_opening",
+  "call": 3,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"conclusion\": \"开场以第一视角水花与密集文字信息切入，伴随平稳女声旁白及背景鼓乐；旁白内容描述画面元素而非制造悬念。\",\n  \"evidence_ids\": [\"V001\", \"A001\"],\n  \"nature\": \"成片观察\",\n  \"uncertainty\": \"\"\n}",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 19760,
+    "total_tokens": 19840,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 80
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 19712,
+      "image_tokens": null,
+      "text_tokens": 19760
+    }
+  },
+  "elapsed_seconds": 2.88
+}

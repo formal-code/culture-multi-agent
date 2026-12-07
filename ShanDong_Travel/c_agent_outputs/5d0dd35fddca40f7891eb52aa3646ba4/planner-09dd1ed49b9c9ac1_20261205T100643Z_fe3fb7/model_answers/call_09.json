@@ -1,0 +1,7 @@
+{
+  "stage": "script_dimension_local_distinctiveness",
+  "answer": "{\n  \"analyses\": [\n    {\n      \"script_id\": \"cand_2\",\n      \"summary\": {\n        \"findings\": [\n          {\n            \"statement\": \"脚本将东昌湖龙舟赛描述为“聊城奔涌的脉搏”和“江北水城跳动的心脏”，赋予其独特的城市精神象征意义。\",\n            \"basis_type\": \"inference\",\n            \"claim_status\": null,\n            \"topic_basis\": \"evergreen_inference\",\n            \"reasoning_summary\": \"脚本通过比喻手法（'脉搏'、'心脏'）将体育赛事与城市气质绑定，属于创作层面的地方特色提炼，而非单纯的事实陈述。这种表述旨在强化东昌湖作为聊城核心地标的独特性，符合文旅短视频的情感化叙事需求。\",\n            \"applicability\": \"适用于需要提升视频情感深度和文化厚度的场景，有助于区分普通赛事报道与城市形象宣传。\",\n            \"limitations\": \"该判断基于脚本修辞分析，未找到官方文件直接将龙舟赛定义为“城市心脏”，属于合理推断而非既定事实。\",\n            \"script_references\": [\n              {\n                \"script_id\": \"cand_2\",\n                \"location\": \"4.voiceover\",\n                \"quote\": \"鼓声不息，水波不止——东昌湖不是静止的湖，是聊城奔涌的脉搏，是江北水城跳动的心脏。\"\n              }\n            ],\n            \"citations\": []\n          },\n          {\n            \"statement\": \"脚本提及的\"  \t}\n\t\t\t\t]\n\t\t\t}\n\t\t}\n\t]\n}",
+  "finish_reason": "stop",
+  "answer_chars": 935,
+  "reasoning_chars": 0
+}

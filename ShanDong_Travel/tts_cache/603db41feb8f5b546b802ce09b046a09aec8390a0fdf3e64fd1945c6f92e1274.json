@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "冬日湖面素雅且静谧，水上游船项目十分受欢迎！",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "603db41feb8f5b546b802ce09b046a09aec8390a0fdf3e64fd1945c6f92e1274",
+  "samples": 112849,
+  "sha256": "99326c285a205c8fa21fffeb8d0d4c3488096dc40dbe3d8254ea8f94c8435497"
+}

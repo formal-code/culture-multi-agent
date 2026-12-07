@@ -1,0 +1,267 @@
+{
+  "topic": "聊城",
+  "brief": {
+    "audience": {
+      "value": "",
+      "source": "未提供，按本次需求判断"
+    },
+    "goal": {
+      "value": "使用这套混合主题素材测试候选筛选、多平台适配和视频拼接。不要把图片或视频推定为同一地点，不要补充来源未提供的历史、地点、人物或服务事实；新闻视频中的标题只按画面可见文字记录，不视为独立核实的事实。",
+      "source": "user"
+    },
+    "platforms": {
+      "value": [
+        "douyin",
+        "kuaishou",
+        "xiaohongshu"
+      ],
+      "source": "项目默认"
+    },
+    "target_duration": {
+      "value": 60,
+      "source": "系统默认"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "cand_1",
+      "angle": "镜头切片",
+      "script": {
+        "title": "一套素材的多平台适配测试",
+        "hook": "红底黄字标题突然弹出——竖屏新闻在眼前展开",
+        "total_duration": 60,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 12,
+            "vo": "竖屏新闻片段：红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后是主持人画面。",
+            "subtitle": "竖屏新闻：红底黄字标题+主持人",
+            "visual": "竖屏新闻节目片段；画面可见红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后出现主持人画面，约20秒处可见农田场景。节目来源、拍摄地点及标题所述内容未由本档案独立核实。",
+            "asset": "assets/03202202V1Y3.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F01"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 12,
+            "vo": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+            "subtitle": "湖岸+树木+楼阁同框",
+            "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+            "asset": "assets/1006160000010ne7f0236.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F02"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 12,
+            "vo": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+            "subtitle": "白猫+‘猫在临清’海报",
+            "visual": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+            "asset": "assets/linqing_cat_poster_03.png",
+            "asset_type": "image",
+            "fact_ids": [
+              "F07"
+            ],
+            "removable": false
+          },
+          {
+            "no": 4,
+            "duration": 12,
+            "vo": "室内画面中两人展示多张带彩色图样的纸本作品，背景也悬挂有类似图样；作品名称、人物身份及地点未核实。",
+            "subtitle": "室内：两人展示彩色纸本作品",
+            "visual": "室内画面中两人展示多张带彩色图样的纸本作品，背景也悬挂有类似图样；作品名称、人物身份及地点未核实。",
+            "asset": "assets/OIP-C.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F08"
+            ],
+            "removable": false
+          },
+          {
+            "no": 5,
+            "duration": 12,
+            "vo": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+            "subtitle": "高处视角：水域+岛状绿地+园林建筑",
+            "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+            "asset": "assets/park_autumn_01.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F10"
+            ],
+            "removable": false
+          }
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "candidate_id": "cand_2",
+      "angle": "物象拼图",
+      "script": {
+        "title": "白猫·匾额·纸样·彩船",
+        "hook": "白猫蹲在海报上，‘猫在临清’四个字刚显形",
+        "total_duration": 60,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 12,
+            "vo": "竖屏新闻画面中，红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’一闪而过。",
+            "subtitle": "【山东新闻联播】聚焦冠县 大河上下候鸟翔集",
+            "visual": "竖屏新闻节目片段；画面可见红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后出现主持人画面，约20秒处可见农田场景。节目来源、拍摄地点及标题所述内容未由本档案独立核实。",
+            "asset": "assets/03202202V1Y3.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F01"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 12,
+            "vo": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+            "subtitle": "湖面·树木·传统楼阁",
+            "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+            "asset": "assets/1006160000010ne7f0236.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F02"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 12,
+            "vo": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+            "subtitle": "白猫+‘猫在临清’",
+            "visual": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+            "asset": "assets/linqing_cat_poster_03.png",
+            "asset_type": "image",
+            "fact_ids": [
+              "F07"
+            ],
+            "removable": false
+          },
+          {
+            "no": 4,
+            "duration": 12,
+            "vo": "传统样式建筑的局部近景，匾额上可辨‘山陕会馆’字样；图片来源、匾额对应地点及建筑现状未核实。",
+            "subtitle": "匾额：山陕会馆",
+            "visual": "传统样式建筑的局部近景，匾额上可辨‘山陕会馆’字样；图片来源、匾额对应地点及建筑现状未核实。",
+            "asset": "assets/R-C.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F11"
+            ],
+            "removable": false
+          },
+          {
+            "no": 5,
+            "duration": 12,
+            "vo": "室内有两人和多张彩色纸本图样，画面呈现展示或整理作品的场景；人物身份、作品名称及地点未核实。",
+            "subtitle": "彩色纸本图样",
+            "visual": "室内有两人和多张彩色纸本图样，画面呈现展示或整理作品的场景；人物身份、作品名称及地点未核实。",
+            "asset": "assets/OIP-C.webp",
+            "asset_type": "image",
+            "fact_ids": [
+              "F09"
+            ],
+            "removable": false
+          }
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "candidate_id": "cand_3",
+      "angle": "界面测试",
+      "script": {
+        "title": "界面测试：三阶段技术流",
+        "hook": "竖屏20s处切出农田",
+        "total_duration": 60,
+        "segments": [
+          {
+            "no": 1,
+            "duration": 12,
+            "vo": "候选筛选启动：读取竖屏新闻片段，识别红底黄字标题及约20秒处农田关键帧。",
+            "subtitle": "候选筛选：竖屏20s处切出农田",
+            "visual": "竖屏新闻节目片段；画面可见红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后出现主持人画面，约20秒处可见农田场景。节目来源、拍摄地点及标题所述内容未由本档案独立核实。",
+            "asset": "assets/03202202V1Y3.mp4",
+            "asset_type": "video",
+            "fact_ids": [
+              "F01"
+            ],
+            "removable": false
+          },
+          {
+            "no": 2,
+            "duration": 12,
+            "vo": "多平台适配检测：jpg格式无透明通道，webp格式存在压缩伪影，png含透明通道。",
+            "subtitle": "多平台适配：png含透明通道",
+            "visual": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+            "asset": "assets/linqing_cat_poster_03.png",
+            "asset_type": "image",
+            "fact_ids": [
+              "F07"
+            ],
+            "removable": false
+          },
+          {
+            "no": 3,
+            "duration": 12,
+            "vo": "视频拼接准备：湖面与楼阁同框jpg，水面与岛状区域同框jpg，两图比例一致可对齐。",
+            "subtitle": "视频拼接：湖面与楼阁同框",
+            "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+            "asset": "assets/1006160000010ne7f0236.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F02"
+            ],
+            "removable": false
+          },
+          {
+            "no": 4,
+            "duration": 12,
+            "vo": "动态标注叠加：匾额特写jpg显示‘山陕会馆’字样，原始尺寸1920×1080，横屏转竖需裁切。",
+            "subtitle": "动态标注：匾额上可辨‘山陕会馆’",
+            "visual": "传统样式建筑的局部近景，匾额上可辨‘山陕会馆’字样；图片来源、匾额对应地点及建筑现状未核实。",
+            "asset": "assets/R-C.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F11"
+            ],
+            "removable": false
+          },
+          {
+            "no": 5,
+            "duration": 12,
+            "vo": "画中画同步验证：室内两人展示纸本作品jpg与整理图样webp并置，确认双格式时码对齐。",
+            "subtitle": "画中画：室内两人展示纸本作品",
+            "visual": "室内画面中两人展示多张带彩色图样的纸本作品，背景也悬挂有类似图样；作品名称、人物身份及地点未核实。",
+            "asset": "assets/OIP-C.jpg",
+            "asset_type": "image",
+            "fact_ids": [
+              "F08"
+            ],
+            "removable": false
+          }
+        ]
+      }
+    }
+  ],
+  "self_check": {
+    "cand_1": [
+      "第1段配音 56 字，超过 12 秒上限 48 字，需删 8 字",
+      "第4段配音 49 字，超过 12 秒上限 48 字，需删 1 字"
+    ],
+    "cand_2": [
+      "第1段配音 52 字，超过 12 秒上限 48 字，需删 4 字"
+    ],
+    "cand_3": "通过"
+  }
+}

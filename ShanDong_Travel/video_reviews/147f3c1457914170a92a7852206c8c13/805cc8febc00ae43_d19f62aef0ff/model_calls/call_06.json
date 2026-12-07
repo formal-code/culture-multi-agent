@@ -1,0 +1,27 @@
+{
+  "stage": "画面理解_003",
+  "call": 6,
+  "model": "qwen3.8-omni-flash",
+  "answer": "```json\n{\n  \"accessed\": true,\n  \"scenes\": [\n    {\n      \"start\": 0.0,\n      \"end\": 3.5,\n      \"description\": \"特写镜头展示划桨者在水面快速挥动船桨激起水花。画面中央有黄色和红色的醒目大字，底部有黑底白字的滚动字幕。\",\n      \"on_screen_text\": [\n        \"5月27日-28日\",\n        \"中国聊城·江北水城龙舟公开赛\",\n        \"在东昌湖金凤广场水域举办\",\n        \"即将起桨！\",\n        \"承载的是城市的生命体征。\"\n      ]\n    },\n    {\n      \"start\": 3.5,\n      \"end\": 6.5,\n      \"description\": \"远景航拍湖面与城市天际线，可见摩天轮和金字塔形建筑；随后切至多艘龙舟在宽阔水面列队行驶的俯视镜头。左下角出现支持单位字样（部分被遮挡）。\",\n      \"on_screen_text\": [\n        \"中国·聊城江北水城龙舟公开赛\",\n        \"由市政府主办\",\n        \"市教育...办\",\n        \"届时将有来自全国各地的...\",\n        \"总结陈词：赛事升级为城市资产，\"\n      ]\n    },\n    {\n      \"start\": 6.5,\n      \"end\": 9.5,\n      \"description\": \"夕阳逆光下，船上鼓手击打大鼓的特写，伴随飞溅的水珠。接着切换为中景，两艘装饰龙头的红色龙舟正在赛道上竞速。\",\n      \"on_screen_text\": [\n        \"中国·聊城江北水城龙舟公开赛\",\n        \"总结陈词：赛事升级为城市资产，\"\n      ]\n    },\n    {\n      \"start\": 9.5,\n      \"end\": 13.5,\n      \"description\": \"岸上活动现场，背景是巨大的金色雕塑和舞台。一名戴口罩的女子坐在石墩旁使用扩音器喊话。屏幕下方列出比赛项目设置。\",\n      \"on_screen_text\": [\n        \"此次龙舟公开赛设置12人龙舟200米\",\n        \"500米直道赛及...\"\n      ]\n    },\n    {\n      \"start\": 13.5,\n      \"end\": 17.5,\n      \"description\": \"平静湖面上，几艘细长的训练用舟艇经过浮标。前景有一艘带有鳞片图案的大龙舟局部入画。字幕介绍文旅发展模式。\",\n      \"on_screen_text\": [\n        \"为区域文旅发展提供新范式。\",\n        \"各单项奖金分配方式\",\n        \"第一名...\"\n      ]\n    },\n    {\n      \"start\": 17.5,\n      \"end\": 20.4,\n      \"description\": \"红地毯舞台上，一名身着黑衣的表演者挥舞着长长的彩带龙进行武术表演。最后瞬间切回水上龙舟竞渡的画面。\",\n      \"on_screen_text\": [\n        \"为区域文旅发展提供新范式。\",\n        \"各单项奖金分配方式\",\n        \"第一名...\"\n      ]\n    }\n  ],\n  \"uncertainty\": []\n}\n```",
+  "usage": {
+    "completion_tokens": 719,
+    "prompt_tokens": 10736,
+    "total_tokens": 11455,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 719
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 10624,
+      "image_tokens": null,
+      "text_tokens": 534,
+      "video_tokens": 10202
+    }
+  },
+  "elapsed_seconds": 12.11
+}

@@ -9,9 +9,10 @@ import os
 from pathlib import Path
 import re
 import sys
-
+from platform_config import PLATFORM_SPECS
 from team_ab_bridge import EVENT_PREFIX, ROOT, read_json, safe_message, write_json
-
+from decimal import Decimal
+from creation_request import CreationRequest
 
 def emit(kind, **kwargs):
     print(EVENT_PREFIX+json.dumps({"kind": kind, **kwargs}, ensure_ascii=False), flush=True)
@@ -52,7 +53,107 @@ def run_a(payload):
     return {"delivery": str(delivery), "status": report.get("status")}
 
 
+def chinese_integer(text):
+    digits = {
+        "零": 0, "〇": 0, "一": 1, "二": 2, "两": 2,
+        "三": 3, "四": 4, "五": 5, "六": 6,
+        "七": 7, "八": 8, "九": 9,
+    }
+
+    if all(char in digits for char in text):
+        return int("".join(str(digits[char]) for char in text))
+
+    total = section = number = 0
+
+    for char in text:
+        if char in digits:
+            number = digits[char]
+        elif char == "万":
+            total += (section + number) * 10000
+            section = number = 0
+        else:
+            unit = {"十": 10, "百": 100, "千": 1000}[char]
+            section += (number or 1) * unit
+            number = 0
+
+    return total + section + number
+
+
+def extract_target_duration(prompt):
+    text = prompt.strip().lower()
+
+    pattern = re.compile(
+        r"(?P<number>[-负]?(?:"
+        r"\d+(?:\.\d+)?|"
+        r"[零〇一二两三四五六七八九十百千万]+|半"
+        r"))"
+        r"\s*"
+        r"(?P<unit>"
+        r"小时|钟头|hours?|hrs?|h|"
+        r"分钟|分|minutes?|mins?|m|"
+        r"秒钟|秒|seconds?|secs?|s"
+        r")"
+        r"(?![a-z])"
+        r"(?P<half>半)?"
+    )
+
+    matches = list(pattern.finditer(text))
+
+    if not matches:
+        return 60, "系统默认"
+
+    # 连写的“1分30秒”是一项时长。
+    # “30秒或60秒”等多个目标不擅自选择。
+    for previous, current in zip(matches, matches[1:]):
+        gap = text[previous.end():current.start()].strip()
+        if gap not in ("", "又"):
+            raise ValueError(
+                "发现多处时长，请只写一个目标，例如1分30秒"
+            )
+
+    hour_units = {"小时", "钟头", "hour", "hours", "hr", "hrs", "h"}
+    minute_units = {"分钟", "分", "minute", "minutes", "min", "mins", "m"}
+
+    total = Decimal(0)
+
+    for match in matches:
+        number = match["number"]
+
+        if number.startswith(("-", "负")):
+            raise ValueError("视频时长必须大于0秒")
+
+        if number == "半":
+            value = Decimal("0.5")
+        elif re.fullmatch(r"\d+(?:\.\d+)?", number):
+            value = Decimal(number)
+        else:
+            value = Decimal(chinese_integer(number))
+
+        # 支持“一分半”“一个半”之外的“1小时半”等写法。
+        if match["half"]:
+            if number == "半":
+                raise ValueError("时长写法不明确，请改用整数秒")
+            value += Decimal("0.5")
+
+        unit = match["unit"]
+
+        if unit in hour_units:
+            factor = 3600
+        elif unit in minute_units:
+            factor = 60
+        else:
+            factor = 1
+
+        total += value * factor
+
+    if total <= 0 or total != total.to_integral_value():
+        raise ValueError("视频时长必须是正整数秒")
+
+    return int(total), "user"
+
 def run_b(payload):
+    request_data = payload.get('creation_request')
+    request = CreationRequest.from_dict(request_data) if request_data is not None else None
     if not os.getenv("LLM_API_KEY", "").strip():
         raise ValueError("缺少LLM_API_KEY，禁止使用mock代替本次策划")
     planner_root = ROOT / "liaoyun/planner"
@@ -85,13 +186,24 @@ def run_b(payload):
     planner.MANIFEST = str(data_dir / "asset_manifest.json")
     planner.ASSETS_DIR = str(delivery / "assets")
     # 原包brief含固定“年轻家庭/民俗”演示要求，这里必须改成本次输入。
-    # 沿用B现有60秒默认；B本身仍为4至6段、每段8至15秒的生成方案。
+    # Structured requests are authoritative; legacy fixture tests keep their parser.
+    if request:
+        target_duration, duration_source = request.duration_seconds, 'user'
+    else:
+        target_duration, duration_source = extract_target_duration(payload["prompt"])
     brief = {
-        "audience": {"value": "", "source": "未提供，按本次需求判断"},
+        "audience": {"value": request.audience if request else "",
+                     "source": "user" if request else "未提供，按本次需求判断"},
         "goal": {"value": payload["prompt"], "source": "user"},
-        "platforms": {"value": ["douyin", "kuaishou", "xiaohongshu"], "source": "项目默认"},
-        "target_duration": {"value": 60, "source": "系统默认"},
+        "platforms": {"value": list(PLATFORM_SPECS),"source": "项目默认",},
+        "target_duration": {
+            "value": target_duration,
+            "source": duration_source,
+        },
     }
+    if request:
+        brief['style'] = {'value': request.style, 'source': 'user'}
+        brief['purpose'] = {'value': request.purpose, 'source': 'user'}
     emit("progress", message="已接收A本次素材，正在生成候选创作角度")
     try:
         angles = planner.pick_angles(facts, payload["prompt"], planner.ACTIVE)
@@ -110,6 +222,14 @@ def run_b(payload):
     for index, (angle, (script, issues)) in enumerate(zip(angles, outputs)):
         if not isinstance(script, dict):
             raise ValueError("B未返回脚本对象")
+        segments = script.get("segments", [])
+        if (
+                script.get("total_duration") != target_duration
+                or sum(s.get("duration", 0) for s in segments) != target_duration
+        ):
+            raise ValueError(
+                f"B生成的脚本不满足{target_duration}秒要求，请重新生成"
+            )
         if issues:
             script["needs_review"] = True
         identifier = f"cand_{index+1}"

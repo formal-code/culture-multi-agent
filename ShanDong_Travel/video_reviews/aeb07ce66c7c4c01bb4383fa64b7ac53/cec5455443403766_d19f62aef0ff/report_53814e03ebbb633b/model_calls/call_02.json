@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_opening",
+  "call": 2,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"conclusion\": \"开场画面为航拍湖面与游船，屏幕文字显示“观览！东昌湖游船往来密集...”，属于祈使句引导而非悬念设问；音频观察确认旁白语速平稳且背景安静。\",\n  \"evidence_ids\": [\n    \"V001\",\n    \"A001\"\n  ],\n  \"nature\": \"成片观察\",\n  \"uncertainty\": \"\"\n}",
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 18883,
+    "total_tokens": 18983,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 100
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 17920,
+      "image_tokens": null,
+      "text_tokens": 18883
+    }
+  },
+  "elapsed_seconds": 2.58
+}

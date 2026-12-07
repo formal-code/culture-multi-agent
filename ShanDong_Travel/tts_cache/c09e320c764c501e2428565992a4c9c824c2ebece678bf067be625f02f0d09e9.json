@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "技术流拆解水花细节，",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "c09e320c764c501e2428565992a4c9c824c2ebece678bf067be625f02f0d09e9",
+  "samples": 57052,
+  "sha256": "9a97f8de26ddda089f4ad1976681a06218b65240b2655efe67caecaa26a0bd9e"
+}

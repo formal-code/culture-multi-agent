@@ -1,0 +1,1054 @@
+{
+  "schema_version": "1.0",
+  "status": "partial",
+  "created_at": "2026-12-05T12:26:17.543165+00:00",
+  "input_sha256": "9b73c08cc722fb0d03107ec91bc762a0462d9adc8b983bdf2b904a3664432dbe",
+  "brief": {
+    "spot_name": "聊城东昌湖",
+    "city": "聊城市",
+    "province": "山东省",
+    "target_audience": "大众游客",
+    "communication_goal": "本次用户要求（与原有目标冲突时以本次要求为准）：创作地点：山东省，聊城市。\n目标景区或文化对象：聊城东昌湖。\n视频总时长：严格30秒，分镜合计必须一致。\n创作目的：景区介绍。\n主要受众：大众游客。\n表达风格：轻松活泼。表达轻快、有趣，使用简洁口语，不夸大事实。\n内容重点：自然风光、建筑特色。\n仅使用实际素材与有来源的信息，不编造地点、历史或服务信息。\n原有策划目标（补充参考）：景区介绍；表达风格：轻松活泼",
+    "target_platforms": [
+      "douyin",
+      "kuaishou",
+      "xiaohongshu",
+      "shipinhao",
+      "bilibili"
+    ],
+    "target_duration_sec": 30.0,
+    "subject_aliases": []
+  },
+  "topic": "聊城·东昌湖",
+  "model": "qwen3.5-plus",
+  "script_analyses": {
+    "cand_1": {
+      "factual_reliability": {
+        "label": "事实可靠性",
+        "findings": [
+          {
+            "statement": "脚本主张东昌湖兼具‘水上运动冠军基地’身份与‘慢生活’休闲体验目的地属性。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "recent_source",
+            "reasoning_summary": "来源 source_d66fd1119502 标题明确表述‘聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~'，与脚本 third shot visual 描述一致。该来源为聊城新闻网 2025 年 6 月发布，属研究窗口内近期动态。",
+            "applicability": "适用于第三镜头定位东昌湖双重旅游形象，支持‘慢生活’宣传语。",
+            "limitations": "‘冠军基地’是否为官方授予称号未说明；‘慢生活’为主观营销表述，非客观地理或历史事实。",
+            "script_references": [
+              {
+                "script_id": "cand_1",
+                "location": "3.visual",
+                "quote": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。"
+              },
+              {
+                "script_id": "cand_1",
+                "location": "3.voiceover",
+                "quote": "游船如织，落日收船，东昌湖不只出冠军，更是你的慢生活目的地～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_d66fd1119502",
+                "quote": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [],
+        "open_questions": [
+          "聊城大学龙舟队 336 枚金牌的具体赛事分布及统计口径为何？",
+          "‘北方水师’称号是否为官方命名或民间俗称？有无正式文件或牌匾佐证？",
+          "金凤广场水域是否为东昌湖唯一或主要龙舟赛场？其他年份是否仍在该处举办？",
+          "素材 ASSET_79893dcabbb0b909 是否确为央视新闻原片？有无台标或播音员画面可辨？",
+          "‘慢生活目的地’是否有游客流量或停留时长数据支撑？抑或仅为宣传口号？"
+        ]
+      },
+      "target_audience": {
+        "label": "目标受众",
+        "findings": [],
+        "recommendations": [],
+        "open_questions": [
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      },
+      "local_distinctiveness": {
+        "label": "地方特色",
+        "findings": [],
+        "recommendations": [],
+        "open_questions": [
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      },
+      "opening_hook": {
+        "label": "开场吸引力",
+        "findings": [
+          {
+            "statement": "开场口号‘看！龙舟冲线啦——'配合赛事画面，可能吸引对体育竞技感兴趣的大众游客。",
+            "basis_type": "inference",
+            "claim_status": null,
+            "topic_basis": "evergreen_inference",
+            "reasoning_summary": "结合简报‘轻松活泼’风格与脚本核心 idea‘龙舟起点’，推断该开场能营造紧张热烈的氛围，适配大众游客中对动态景观有偏好的群体。",
+            "applicability": "适用于短视频平台快速抓取注意力的需求，特别是体育或旅游类受众。",
+            "limitations": "属于创作分析推断，未经验证实际留存率；若观众对过时赛事不感兴趣，吸引力可能下降。",
+            "script_references": [
+              {
+                "script_id": "cand_1",
+                "location": "hook",
+                "quote": "看！龙舟冲线啦——"
+              }
+            ],
+            "citations": []
+          }
+        ],
+        "recommendations": [],
+        "open_questions": [
+          "央视报道中是否确实使用了‘从这里划向世界’及‘北方水师’的原话表述？",
+          "聊城大学龙舟队 336 枚金牌的具体统计口径和时间范围是什么？"
+        ]
+      },
+      "material_feasibility": {
+        "label": "素材可执行性",
+        "findings": [
+          {
+            "statement": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "basis_type": "programmatic_check",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "applicability": "仅说明输入包中登记的素材文件状态、镜头关联和授权备注完整度。",
+            "limitations": "程序未打开图片或播放音视频；路径存在和授权备注不等于版权、肖像权或现场拍摄许可已获批准。",
+            "script_references": [],
+            "citations": [
+              {
+                "evidence_id": "MATCHECK",
+                "quote": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "逐项确认使用状态、来源和授权范围，再安排剪辑。",
+            "rationale": "该建议直接依据输入包的素材清单和路径检查结果。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "由素材提供方或制作负责人确认文件、来源、授权范围及拍摄许可。",
+            "limitations": "不能据此判断素材画面质量、内容适配度或法律授权有效性。"
+          }
+        ],
+        "open_questions": [
+          "ASSET_82edbfdbc7515bae：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_79893dcabbb0b909：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_657b2c3977bbf21d：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_0f44cbc8975a0871：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_7ba19794d1f8c649：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_f630e20f329a5e25：当前使用状态不是已批准；未提供授权说明",
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      },
+      "topic_relevance": {
+        "label": "热门话题与近期动态",
+        "findings": [],
+        "recommendations": [],
+        "open_questions": [
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      }
+    },
+    "cand_2": {
+      "factual_reliability": {
+        "label": "事实可靠性",
+        "findings": [
+          {
+            "statement": "脚本主张东昌湖风景区内有‘樱花山’且春季樱花盛开。来源标题明确提及该地点与景象，支持脚本描述。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_7955eaeb5db4 标题直接陈述‘东昌湖风景区樱花山樱花盛开’，与脚本 voiceover 完全对应。",
+            "applicability": "适用于春季赏花主题内容创作。",
+            "limitations": "仅依据新闻标题，未核实具体地理位置坐标或花期持续时间。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "1.voiceover",
+                "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_7955eaeb5db4",
+                "quote": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本主张秋日东昌湖有雾景，呈现水云相映风光。来源标题提及‘雾染东昌湖’，支持该季节特征描述。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_13c5756a7d40 标题为‘雾染东昌湖 秋在水云间’，证实秋季雾景存在。",
+            "applicability": "适用于秋季自然风光类视频素材。",
+            "limitations": "依赖媒体报道标题，未确认雾气出现的具体气象条件或频率。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "2.voiceover",
+                "quote": "秋雾漫湖，水云相映，江北水城水墨初秋～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_13c5756a7d40",
+                "quote": "雾染东昌湖 秋在水云间",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本将‘冬湖冰封’与‘黄昏收船’并置。来源分别支持冰封候鸟和黄昏收船，但同框真实性待核实。",
+            "basis_type": "inference",
+            "claim_status": "暂无法确认",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_210dd258b568 支持冬季冰封候鸟，source_5e357c0d05db 支持黄昏收船，但未证实两者同时发生。",
+            "applicability": "适用于冬季景观剪辑，需注意季节逻辑一致性。",
+            "limitations": "缺乏单一来源证实冰封期仍有渔船在黄昏作业，可能存在时间线冲突。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "3.voiceover",
+                "quote": "冬湖冰封，候鸟翩跹；黄昏收船，落日温柔～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_210dd258b568",
+                "quote": "冰封东昌湖 候鸟舞翩跹",
+                "relation": "supports"
+              },
+              {
+                "evidence_id": "source_5e357c0d05db",
+                "quote": "黄昏时分 收船归来 落日下的东昌湖",
+                "relation": "context"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "核实冬季冰封期是否仍有渔船作业，或调整文案区分不同冬日场景。",
+            "rationale": "避免将不同时间段景象（冰封 vs 行船）混淆，确保事实逻辑严谨。",
+            "based_on_findings": [
+              3
+            ],
+            "prerequisites": "需查阅当地水利或渔业部门关于冬季湖面管理的公告。",
+            "limitations": "若无官方记录，建议改为蒙太奇手法表现冬日不同时刻。"
+          }
+        ],
+        "open_questions": [
+          "东昌湖完全冰封期间是否允许或存在渔船出航作业？"
+        ]
+      },
+      "target_audience": {
+        "label": "目标受众",
+        "findings": [
+          {
+            "statement": "脚本采用‘快看！’‘新去处’等口语化表达，适配大众游客寻求轻松休闲内容的偏好。",
+            "basis_type": "inference",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "结合简报‘轻松活泼’风格要求，脚本用词简洁明快，符合大众游客浏览习惯。",
+            "applicability": "适用于抖音、快手等短视频平台的大众传播。",
+            "limitations": "仅为基于文本风格的推断，未实际测试用户留存数据。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "hook",
+                "quote": "快看！樱花山的春天来了～"
+              }
+            ],
+            "citations": []
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "保持口语化旁白，增加互动性提问以增强大众游客代入感。",
+            "rationale": "延续轻松风格可能提升普通观众的观看兴趣。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "需确保配音语调与文案风格一致。",
+            "limitations": "效果取决于具体演绎方式，非文案本身能保证。"
+          }
+        ],
+        "open_questions": []
+      },
+      "local_distinctiveness": {
+        "label": "地方特色",
+        "findings": [
+          {
+            "statement": "脚本提到东昌湖风景区内有“樱花山”景点，春季樱花盛开。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "recent_source",
+            "reasoning_summary": "来源 source_7955eaeb5db4 标题明确指出“东昌湖风景区樱花山樱花盛开”，证实该地点名称及景观存在，且为近期（2026 年 3 月）报道。",
+            "applicability": "适用于春季赏花主题的旅游推广。",
+            "limitations": "仅限春季花期，其他季节不适用此特色描述。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "1.voiceover",
+                "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_7955eaeb5db4",
+                "quote": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本描述冬季东昌湖“冰封”且“候鸟翩跹”。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "recent_source",
+            "reasoning_summary": "来源 source_210dd258b568 标题为“冰封东昌湖 候鸟舞翩跹”，直接支持脚本中关于冬季冰封与候鸟共存的描述。",
+            "applicability": "适用于冬季生态旅游及观鸟主题内容。",
+            "limitations": "需依赖特定气象条件（结冰）和候鸟迁徙时间，具有季节性局限。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "3.voiceover",
+                "quote": "冬湖冰封，候鸟翩跹；黄昏收船，落日温柔～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_210dd258b568",
+                "quote": "冰封东昌湖 候鸟舞翩跹",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本提及秋日雾景“雾染东昌湖”。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "recent_source",
+            "reasoning_summary": "来源 source_13c5756a7d40 标题“雾染东昌湖 秋在水云间”支持脚本关于秋季雾景的描述。",
+            "applicability": "适用于秋季氛围感视频创作。",
+            "limitations": "雾景为特定气象条件，不可控因素较强。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "2.voiceover",
+                "quote": "秋雾漫湖，水云相映，江北水城水墨初秋～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_13c5756a7d40",
+                "quote": "雾染东昌湖 秋在水云间",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "按季节分段使用素材，确保“樱花山”、“雾景”、“冰封候鸟”画面与旁白季节对应。",
+            "rationale": "脚本涵盖四季特色，需严格匹配素材季节属性以避免逻辑矛盾。",
+            "based_on_findings": [
+              1,
+              2,
+              3
+            ],
+            "prerequisites": "需核实 ASSET_0f44cbc8975a0871、ASSET_7ba19794d1f8c649、ASSET_f630e20f329a5e25 分别对应春、秋、冬景象。",
+            "limitations": "若素材季节特征不明显，需通过调色或字幕辅助说明。"
+          }
+        ],
+        "open_questions": []
+      },
+      "opening_hook": {
+        "label": "开场吸引力",
+        "findings": [
+          {
+            "statement": "开场语‘快看！樱花山的春天来了～’语气轻快，可能适配喜欢轻松活泼风格的大众游客。",
+            "basis_type": "inference",
+            "claim_status": null,
+            "topic_basis": "evergreen_inference",
+            "reasoning_summary": "结合简报要求的‘轻松活泼’风格，该口语化表达具有亲和力，可能引发观众对春游的情感共鸣。",
+            "applicability": "适用于抖音、快手等偏好强互动和情绪价值的平台。",
+            "limitations": "属于创作分析推断，未承诺实际播放效果或用户留存数据。",
+            "script_references": [
+              {
+                "script_id": "cand_2",
+                "location": "hook",
+                "quote": "快看！樱花山的春天来了～"
+              }
+            ],
+            "citations": []
+          }
+        ],
+        "recommendations": [],
+        "open_questions": [
+          "东昌湖风景区内‘樱花山’的具体地理位置在哪里？是否为官方命名景点？",
+          "该区域樱花种植规模及最佳观赏期具体为何时？"
+        ]
+      },
+      "material_feasibility": {
+        "label": "素材可执行性",
+        "findings": [
+          {
+            "statement": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "basis_type": "programmatic_check",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "applicability": "仅说明输入包中登记的素材文件状态、镜头关联和授权备注完整度。",
+            "limitations": "程序未打开图片或播放音视频；路径存在和授权备注不等于版权、肖像权或现场拍摄许可已获批准。",
+            "script_references": [],
+            "citations": [
+              {
+                "evidence_id": "MATCHECK",
+                "quote": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "逐项确认使用状态、来源和授权范围，再安排剪辑。",
+            "rationale": "该建议直接依据输入包的素材清单和路径检查结果。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "由素材提供方或制作负责人确认文件、来源、授权范围及拍摄许可。",
+            "limitations": "不能据此判断素材画面质量、内容适配度或法律授权有效性。"
+          }
+        ],
+        "open_questions": [
+          "ASSET_82edbfdbc7515bae：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_79893dcabbb0b909：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_657b2c3977bbf21d：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_0f44cbc8975a0871：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_7ba19794d1f8c649：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_f630e20f329a5e25：当前使用状态不是已批准；未提供授权说明",
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      },
+      "topic_relevance": {
+        "label": "热门话题与近期动态",
+        "findings": [],
+        "recommendations": [],
+        "open_questions": [
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      }
+    },
+    "cand_3": {
+      "factual_reliability": {
+        "label": "事实可靠性",
+        "findings": [
+          {
+            "statement": "脚本主张“东昌湖游船如织，水上观光正升温”，来源标题明确提及该景象。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_ffb36cc679e6 标题直接包含“游船如织...水上观光升温”，与脚本 voiceover 一致。",
+            "applicability": "适用于描述当前湖区游船运营状态。",
+            "limitations": "来源日期为 2026-05-07，属近期动态，非全年常态。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "1.voiceover",
+                "quote": "看！东昌湖游船如织，水上观光正升温～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_ffb36cc679e6",
+                "quote": "游船如织 景美如画 东昌湖水上观光升温",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本主张“冬日湖面素雅静谧，水上游船人气旺”，来源标题支持冬季游船人气旺的说法。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_07024590d5ee 标题提及“冬日东昌湖素雅静谧 水上游船项目人气旺”，印证脚本描述。",
+            "applicability": "适用于冬季旅游宣传场景。",
+            "limitations": "仅基于 2026-01-12 的报道，未核实具体客流数据。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "2.voiceover",
+                "quote": "冬日湖面素雅静谧，水上游船人气旺！"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_07024590d5ee",
+                "quote": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本称东昌湖为“冠军基地”及“慢生活”目的地，来源标题有此表述。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": null,
+            "reasoning_summary": "来源 source_d66fd1119502 标题明确将东昌湖呈现为“冠军基地”和“慢生活”目的地。",
+            "applicability": "适用于定位景区双重属性的宣传。",
+            "limitations": "仅为媒体标题表述，未提供官方认证文件。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "3.voiceover",
+                "quote": "古城墙倒映水面，慢生活就在聊城东昌湖～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_d66fd1119502",
+                "quote": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "在视频字幕或口播中注明“据媒体报道”或具体时间，避免被误认为全年常态。",
+            "rationale": "事实依据多来自特定日期的新闻报道，需区分时效性。",
+            "based_on_findings": [
+              1,
+              2
+            ],
+            "prerequisites": "需确认最新运营状态是否与报道一致。",
+            "limitations": "无法保证未来持续保持相同热度。"
+          }
+        ],
+        "open_questions": []
+      },
+      "target_audience": {
+        "label": "目标受众",
+        "findings": [
+          {
+            "statement": "脚本风格轻松活泼，可能适配大众游客对休闲度假的需求。",
+            "basis_type": "inference",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "简报要求“轻松活泼”、“简洁口语”，脚本使用“心就静了”等感性表达，符合大众游客偏好。",
+            "applicability": "适配寻求放松体验的普通游客群体。",
+            "limitations": "未进行实际受众测试，效果仅为推断。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "hook",
+                "quote": "船一晃，心就静了～"
+              }
+            ],
+            "citations": []
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "保持口语化表达，增加互动性提问以增强大众游客代入感。",
+            "rationale": "轻松风格有助于降低认知门槛，吸引广泛受众。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "需确保内容不偏离景区核心信息。",
+            "limitations": "不同年龄段游客偏好可能存在差异。"
+          }
+        ],
+        "open_questions": []
+      },
+      "opening_hook": {
+        "label": "开场吸引力",
+        "findings": [
+          {
+            "statement": "开场“船一晃，心就静了”通过感官描写可能引发观众共鸣。",
+            "basis_type": "inference",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "利用身体感受（晃动）与心理状态（静）的反差，符合短视频前 5 秒留人逻辑。",
+            "applicability": "可能有效吸引寻求解压内容的用户。",
+            "limitations": "缺乏数据验证，实际留存率未知。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "hook",
+                "quote": "船一晃，心就静了～"
+              }
+            ],
+            "citations": []
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "配合画面节奏，确保前 5 秒内完成核心意象展示。",
+            "rationale": "视听同步能最大化开场钩子的吸引力。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "需素材中有匹配的船只晃动特写镜头。",
+            "limitations": "若画面平淡，文案效果将大打折扣。"
+          }
+        ],
+        "open_questions": []
+      },
+      "local_distinctiveness": {
+        "label": "地方特色",
+        "findings": [
+          {
+            "statement": "脚本称冬日湖面“素雅静谧”同时“游船人气旺”。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "recent_source",
+            "reasoning_summary": "来源 source_07024590d5ee 标题为“冬日东昌湖素雅静谧 水上游船项目人气旺”，直接支持脚本中看似矛盾实则并存的描述（静谧环境与热门项目）。",
+            "applicability": "适用于冬季旅游淡季不淡的宣传点。",
+            "limitations": "需画面能同时体现环境静谧与游客数量，拍摄难度较大。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "2.voiceover",
+                "quote": "冬日湖面素雅静谧，水上游船人气旺！"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_07024590d5ee",
+                "quote": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+                "relation": "supports"
+              }
+            ]
+          },
+          {
+            "statement": "脚本提及“古城墙倒映水面”及“慢生活”定位。",
+            "basis_type": "source_statement",
+            "claim_status": "有支持",
+            "topic_basis": "evergreen_inference",
+            "reasoning_summary": "来源 source_d66fd1119502 提及“慢生活”目的地，WEB-3640ea153307f9d1 描述古城墙与湖水相依，支持古城墙倒影及慢生活概念。",
+            "applicability": "适用于强调文化与休闲融合的通用宣传。",
+            "limitations": "古城墙倒影需特定角度拍摄，受天气和光线影响大。",
+            "script_references": [
+              {
+                "script_id": "cand_3",
+                "location": "3.voiceover",
+                "quote": "古城墙倒映水面，慢生活就在聊城东昌湖～"
+              }
+            ],
+            "citations": [
+              {
+                "evidence_id": "source_d66fd1119502",
+                "quote": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+                "relation": "supports"
+              },
+              {
+                "evidence_id": "WEB-3640ea153307f9d1",
+                "quote": "湖水相连，城湖相依，城在水里，水在城中。",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "在表现“人气旺”时使用广角或延时摄影展示船只数量，表现“静谧”时侧重湖面特写。",
+            "rationale": "依据来源证实两者可共存，需通过镜头语言平衡两种视觉感受。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "素材 ASSET_9a00d12cf8700843 需包含足够的人群或船只画面。",
+            "limitations": "若素材仅有空镜，则无法直观体现“人气旺”。"
+          }
+        ],
+        "open_questions": []
+      },
+      "material_feasibility": {
+        "label": "素材可执行性",
+        "findings": [
+          {
+            "statement": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "basis_type": "programmatic_check",
+            "claim_status": null,
+            "topic_basis": null,
+            "reasoning_summary": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+            "applicability": "仅说明输入包中登记的素材文件状态、镜头关联和授权备注完整度。",
+            "limitations": "程序未打开图片或播放音视频；路径存在和授权备注不等于版权、肖像权或现场拍摄许可已获批准。",
+            "script_references": [],
+            "citations": [
+              {
+                "evidence_id": "MATCHECK",
+                "quote": "已声明素材9项；本地文件可用9项；未提供或缺失0项；远程未下载0项；存在待处理警示9项。",
+                "relation": "supports"
+              }
+            ]
+          }
+        ],
+        "recommendations": [
+          {
+            "action": "逐项确认使用状态、来源和授权范围，再安排剪辑。",
+            "rationale": "该建议直接依据输入包的素材清单和路径检查结果。",
+            "based_on_findings": [
+              1
+            ],
+            "prerequisites": "由素材提供方或制作负责人确认文件、来源、授权范围及拍摄许可。",
+            "limitations": "不能据此判断素材画面质量、内容适配度或法律授权有效性。"
+          }
+        ],
+        "open_questions": [
+          "ASSET_82edbfdbc7515bae：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_79893dcabbb0b909：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_657b2c3977bbf21d：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_0f44cbc8975a0871：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_7ba19794d1f8c649：当前使用状态不是已批准；未提供授权说明",
+          "ASSET_f630e20f329a5e25：当前使用状态不是已批准；未提供授权说明",
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      },
+      "topic_relevance": {
+        "label": "热门话题与近期动态",
+        "findings": [],
+        "recommendations": [],
+        "open_questions": [
+          "模型无法生成或校验此维度结论；保留其他维度结果。"
+        ]
+      }
+    }
+  },
+  "source_index": {
+    "source_4fb99a035291": {
+      "source_id": "source_4fb99a035291",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "original_url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:09.278535+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_4fb99a035291_8714cbe8ac19.txt"
+    },
+    "source_5e357c0d05db": {
+      "source_id": "source_5e357c0d05db",
+      "title": "黄昏时分 收船归来 落日下的东昌湖 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260514/177000.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20260514/177000.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:10.914401+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_5e357c0d05db_6f0fce184e08.txt"
+    },
+    "source_ffb36cc679e6": {
+      "source_id": "source_ffb36cc679e6",
+      "title": "游船如织 景美如画 东昌湖水上观光升温 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260507/172880.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20260507/172880.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:11.311704+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_ffb36cc679e6_7e82b2ca64dc.txt"
+    },
+    "source_7955eaeb5db4": {
+      "source_id": "source_7955eaeb5db4",
+      "title": "春日打卡新去处！东昌湖风景区樱花山樱花盛开 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260330/158633.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20260330/158633.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:12.340116+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_7955eaeb5db4_28eb2ef9b0d1.txt"
+    },
+    "source_210dd258b568": {
+      "source_id": "source_210dd258b568",
+      "title": "冰封东昌湖 候鸟舞翩跹 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20260127/152200.html",
+      "original_url": "https://www.lcxw.cn/shipin/hengpinshipin/20260127/152200.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:13.314950+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_210dd258b568_faba51471e6c.txt"
+    },
+    "source_07024590d5ee": {
+      "source_id": "source_07024590d5ee",
+      "title": "冬日东昌湖素雅静谧 水上游船项目人气旺 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260112/150686.html",
+      "original_url": "https://www.lcxw.cn/shiting/zhibo/20260112/150686.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:14.325624+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_07024590d5ee_f584e555fcf6.txt"
+    },
+    "source_d66fd1119502": {
+      "source_id": "source_d66fd1119502",
+      "title": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~ - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250605/117952.html",
+      "original_url": "https://www.lcxw.cn/shipin/hengpinshipin/20250605/117952.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:15.353843+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_d66fd1119502_fcc76c663781.txt"
+    },
+    "source_13c5756a7d40": {
+      "source_id": "source_13c5756a7d40",
+      "title": "雾染东昌湖 秋在水云间 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250929/130683.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20250929/130683.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:16.370813+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_13c5756a7d40_306d428c7eea.txt"
+    },
+    "source_08f9aa80c57a": {
+      "source_id": "source_08f9aa80c57a",
+      "title": "和风送爽 景美如画 秋日东昌湖邀你来打卡 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250903/127303.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20250903/127303.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:17.319751+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_08f9aa80c57a_e88ae619875d.txt"
+    },
+    "source_8f96bd69c03e": {
+      "source_id": "source_8f96bd69c03e",
+      "title": "【央视新闻】报道聊城 从东昌湖划向世界的“北方水师” - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250821/125859.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20250821/125859.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:18.314148+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_8f96bd69c03e_3d24e5dd5350.txt"
+    },
+    "source_4ea4d61dbdd4": {
+      "source_id": "source_4ea4d61dbdd4",
+      "title": "《山东新闻联播》聚焦聊城：东昌湖水墨初秋 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250813/124904.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20250813/124904.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:19.271864+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_4ea4d61dbdd4_925c62aec367.txt"
+    },
+    "source_dd6eca3f014e": {
+      "source_id": "source_dd6eca3f014e",
+      "title": "从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！ - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250725/123087.html",
+      "original_url": "https://www.lcxw.cn/shipin/shupingshipin/20250725/123087.html",
+      "publisher": "聊城新闻网",
+      "origin": "upstream",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "upstream",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": "2026-12-05T12:16:20.283810+00:00",
+      "search_snippet": "",
+      "research_purposes": [],
+      "raw_text_file": "raw_sources/source_dd6eca3f014e_9ca7aa1e9bad.txt"
+    },
+    "WEB-2ac588315659516f": {
+      "source_id": "WEB-2ac588315659516f",
+      "title": "东昌湖_百度百科",
+      "url": "http://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "original_url": "http://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "publisher": "baike.baidu.com",
+      "origin": "web_search",
+      "evidence_kind": "search_snippet_not_original_text",
+      "retrieved_via": "tavily",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": null,
+      "search_snippet": "播报\n\n编辑\n\n东昌湖，原因湖面环绕\n\n聊城旧城而得名环城湖。其雏型成于1070年（宋熙宁三年），时为护城河。后经1076年（宋熙宁九年）、1372年（明洪武五年）、1525年（嘉靖四年）、1579年（万历七年）4次拓展，至明代末期已初具规模。1731年（雍正九年），又因重修护城堤用土，护城河与大堤之间的洼地再次得以拓宽、加深。1855年（咸丰五年），黄河的改道对东昌湖的水源产生了一定影响。1935年（民国二十四年），运河经过疏浚后，东昌湖的水面得到了保持\\。至解放前夕，老城周围已构成一条宽大的护城河。1953年被洪水浸漫，形成沼泽水域。\n\n## 位置境域\n\n播报\n\n编辑\n\n### 湖区\n\n东昌湖，其东、南、西、北分别以聊城市区主干道柳园路、湖南路、湖西路、东昌路为界，总面积约6.3平方公里（1980年代《\n\n聊城地区志》、1990年代《聊城市志》记载总面积为4.2平方公里），略小于杭州西湖，是济南大明湖的5倍，为中国北方城市中少见的人工湖泊。\\\n\n东昌湖原分为东南湖、西南湖、东北湖、西北湖4部分。 [...] ## 名称演变\n\n播报\n\n编辑\n\n位于山东省聊城市境内的东昌湖，又名环城湖、凤城湖。原为1070年（宋熙宁三年）掘土筑城时形成的护城河。经历代城内市民脱坯、打墙、建房取土，湖面不断扩大。1973年因湖面环绕旧城而改称“环城湖”，1982年，又进行了开发性建设，先后建成湖心阁、钓鱼基地、竹寨等景点，并添置了游艇、游船等设施。1995年底更名“东昌湖”。“凤城湖”之名应当与东昌府区（即聊城古城区）有“凤城（凤凰城）”之别称有关。\n\n\\\\\n\n## 形成演变\n\n播报\n\n编辑\n\n东昌湖，原因湖面环绕 [...] \\后由于城市建设，被城市道路分割成8个大小不一的湖面。2014年，聊城市规划部门结合聊城历史文化、文人典故、湖区自然风貌对八个分湖面分别进行命名，统称为东昌湖。其中八处湖面为：丁家坑，位于古城东侧，东关街以南。据记载，聊城历史名人丁志方故居位于该区北侧，明朝时期，建文帝被朱棣推翻后，丁志方坚持“一臣不保二主”之遗训被杀，朱棣感其忠良封赐一个大坑，取名丁家坑；演武湖，位于古城东南，因户区内的演武厅遗址而得名；明珠湖，位于古城西南，是湖区内最大的一块水面，阳光照射下，开阔的湖面似明珠一般闪闪发光，取名明珠湖，寓意光明、纯净之意；望岳湖，位于古城西侧，取名望岳湖，寓意仰望光岳、泰岱之意；荷香湖，位于东昌路南、湖滨路东侧。因湖区内遍植荷花取名为荷香湖；琴湖，位于凤凰台东南、镜明路北侧。该湖区小巧玲珑，形似古琴，命名为琴湖，寓意用琴瑟和弦奏响水城华美乐章；镜明湖，位于古城东北，该湖面被城市建筑包围，少有风浪，湖面宛如一面明镜，故命名为镜明湖；铃铛湖，位于古城东、东关街以北。该湖区被岛屿分割成形态各异、大小不一的多个湖面，从高处俯瞰，恰如镶嵌在古运河畔的一串铃铛，故取名为“铃铛湖”。\\",
+      "research_purposes": [
+        "factual_reliability",
+        "topic_relevance",
+        "local_distinctiveness"
+      ],
+      "raw_text_file": null
+    },
+    "WEB-208b3fff68790bb9": {
+      "source_id": "WEB-208b3fff68790bb9",
+      "title": "东昌湖_百度百科",
+      "url": "https://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "original_url": "https://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "publisher": "baike.baidu.com",
+      "origin": "web_search",
+      "evidence_kind": "search_snippet_not_original_text",
+      "retrieved_via": "tavily",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": null,
+      "search_snippet": "## 基本信息\n\n播报\n\n编辑\n\n合并图册(2张)\n\n\\又名胭脂湖，与杭州西湖、南京玄武湖并称“全国三支市内名湖”，素有“南有西湖，北有东昌”之称，是江北水城的一颗璀璨明珠。\n\n风光秀丽的东昌湖环绕聊城古城一周，始建于宋熙宁三年(公元1070年)。当时因修筑城墙以及护城堤挖土而成，后经历代开阔，如今面积已达6.3平方公里，与杭州西湖相当，是济南大明湖的4—5倍。东昌湖由8个湖区和20余块水面组成，湖岸线长达16千米，是中国江北地区罕见的大型城内湖泊，她为聊城这座城市增加了灵气，是聊城的最靓点。她以黄河水为源，积水约1680万立方米，水深3—5米，常年不竭。东昌湖水清澈，景色宜人，令游客流连忘返，是国家钓鱼基地，适宜水上游乐项目的开发与建设。 [...] 中国钓鱼协会聊城垂钓基地、东昌湖游乐园、江北水上竹寨、沙滩浴场、游船码头、湖心岛、荷香岛、名人岛、百花岛、月亮岛、南关岛、状元岛、葫芦岛、云泽湿地、浮春亭、水上古城、水城明珠大剧场、水城之眼等一大批游览景点和娱乐设施，沿湖30余华里的绿化带已基本完善，\n\n湖西公园、西关二十一孔游览石桥、\n\n北关游览石桥等一批\n\n重点建设项目也已建成。\n\n流连忘返。东昌湖中心是已有千年历史的1平方公里的正方形\n\n聊城古城。\n\n古城风貌保存完好，以古城正中的光岳楼为中心，向四面辐射，形成东西南北四条古城区干道，其它大街小巷，也都是\n\n经纬分明，垂直交叉，形成棋盘方格网状骨架。\n\n古城区民居，至今保留着白墙、灰瓦、城屋顶的传统建筑风格。古老的京杭运河两岸，街巷布列，各种店铺民居，随坡就势，依河而建。条石铺砌的大小码头，株株苍劲的\n\n古槐，以及宋代隆兴寺铁塔，国家重点文物——清代建筑山陕会馆，仍会使人们体味到昔日运河漕运鼎盛时期古聊城的繁荣和辉煌。通过有效地开发和利用这些得天独厚的旅游资源，形成了东昌湖风景名胜区的重要内容——湖滨风景区、古城文化区和运河风情区。\n\n## 主要景点\n\n播报\n\n编辑 [...] 东昌湖清新宜人的自然环境和古城区朴厚古老的建筑风格交相辉映，城中有湖、湖中有城，城、湖、河一体，形成了江北水城独有的湖城风貌。千倾湖水，清如许、明如镜；万束荷花，白如雪、粉似玉。东昌湖的中心是占地一平方公里的古城，呈正方形，古城风貌保存完好，以明代光岳楼为中心，周围大街小巷经纬分明，垂直交叉，形成棋盘方格网状骨架。古老的大运河自南向北绕湖而过，犹如玉带缠身。湖滨公园就象一条贯穿南北的绿色大飘带，镶嵌在东昌湖西部沿岸。光岳楼、铁塔、山陕会馆、傅斯年陈列馆、孔繁森纪念馆等闻名海内外的文物单位，似颗颗明珠闪烁于城中湖畔。\n\n《水浒传》、《聊斋志异》、《金瓶梅》、《老残游记》等历史文学名著，也都与东昌湖有着不可分割的历史渊源。这些方面共同体现出东昌湖丰富的文化底蕴，展现了湖城发展旅游事业的广阔前景。\n\n东昌湖旅游区\n\n东昌湖(5张)",
+      "research_purposes": [
+        "factual_reliability",
+        "local_distinctiveness"
+      ],
+      "raw_text_file": null
+    },
+    "WEB-88facc86a02746a3": {
+      "source_id": "WEB-88facc86a02746a3",
+      "title": "东昌湖风景区_聊城",
+      "url": "https://www.sohu.com/a/435963313_120006290",
+      "original_url": "https://www.sohu.com/a/435963313_120006290",
+      "publisher": "www.sohu.com",
+      "origin": "web_search",
+      "evidence_kind": "search_snippet_not_original_text",
+      "retrieved_via": "tavily",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "publication_date_basis": null,
+      "retrieved_at": null,
+      "search_snippet": "国内一流的滨水生态景区——东昌湖是国家4A级旅游区、山东省重点服务业园区、山东省生态渔业示范园、国家垂钓基地，也是“江北水城•运河古都——生态聊城”城市品牌的核心区域。位于聊城市中心城区，由10个湖区和20块水面组成，总面积6.3平方公里，湖岸线长达16公里，有“南有西子，北有东昌”之美誉，是中国江北地区罕见的大型城内湖泊。东昌湖湖始于北宋熙宁三年（公元1070年），千余年来，常年不竭，水深平均达3米，最深处5米。东昌湖水质清澈，景色宜人，适宜水上游乐项目的开发与建设。 国内独一无二的水上古城景区布局方正，边长均为一公里。以光岳楼为中心，利用十字步行商业街将城区用地分为四块。十字大街为商业步行街，两侧以传统风情的商业为主。 [...] 东昌湖景区以建于北宋时期的水上古城为中心，以水面辽阔、景色秀丽、环绕于古城区四周的东昌湖为依托，集中体现了聊城“水、古、文”的特色，营造出聊城“城中有水、水中有城、城水一体、交相辉映”的独特城市风貌。东昌湖中心的古城占地一平方公里，呈正方形，以明代光岳楼为中心，周围大街小巷经纬分明，垂直交叉，形成棋盘方格网状骨架；古老的大运河自南向北绕湖而过；湖滨公园沿东昌湖西岸贯穿南北；光岳楼、铁塔、山陕会馆、傅斯年陈列馆、孔繁森纪念馆等闻名海内外的文物单位，似颗颗明珠闪烁于城中湖畔；《水浒》、《聊斋》、《金瓶梅》、《老残游记》等历史文学名著，也都与东昌湖有着不可分割的历史渊源，共同体现出东昌湖丰富的文化底蕴，展现了湖城发展旅游事业的广阔前景。 聊城市旅游发展集团将加快推进“东昌湖、水上古城、大运河”一体融合，打造集生态风光、历史古迹、文化典故、旅游休闲、生态宜居于一体的综合性景区。",
+      "research_purposes": [
+        "factual_reliability",
+        "local_distinctiveness",
+        "material_feasibility"
+      ],
+      "raw_text_file": null
+    },
+    "WEB-3640ea153307f9d1": {
+      "source_id": "WEB-3640ea153307f9d1",
+      "title": "“江北水城”——聊城|聊城市|山东省|武松|古城|打虎_手机新浪网",
+      "url": "https://finance.sina.cn/2023-03-07/detail-imykaiyt0509461.d.html",
+      "original_url": "https://finance.sina.cn/2023-03-07/detail-imykaiyt0509461.d.html",
+      "publisher": "finance.sina.cn",
+      "origin": "web_search",
+      "evidence_kind": "independently_retrieved_page_body",
+      "retrieved_via": "tavily",
+      "retrieval_status": "success",
+      "retrieval_error": null,
+      "published_at": "2023-03-07 22:10:23",
+      "publication_date_basis": "publication_meta_tag",
+      "retrieved_at": "2026-12-05T12:16:56.744161+00:00",
+      "search_snippet": "意大利作家卡尔维诺这样描述城市：城市是由碎片组成的，历史的碎片、记忆的碎片、感觉的碎片。一张照片，记录一个场景；一张照片，蕴藏一个故事；一张照片，还原一段历史。今天，聊城集纳城市里光影的记忆，让这些碎片重新组合，定格过去，凝固今朝。\n\n水城东昌湖之美\n\n东昌湖位于聊城市西南，始建于北宋熙宁三年(1070)，在原护城河基础上经历代开挖而成。东昌湖东南西北分别以市区主干道柳园、湖南、湖西、东昌路为界，京杭大运河从城中穿过。东昌湖水澄清，湖面恢宏，烟波浩渺，碧空绿水相接一色，骄阳照在湖面上，放眼望去，一片波光粼粼，微黄泛金，好一派湖光城色；岸边柳翠，湖边芦苇一片一簇，芦花随风摇曳。\n\n东昌湖与杭州西湖、南京玄武湖并称“全国市内名湖”，素有“南有西湖，北有东昌”之称，\n\n聊城摩天轮夕照\n\n聊城夕照\n\n是江北水城的一颗璀璨明珠。东昌湖水面辽阔、风景秀丽，环绕于古城区四周，集中体现了聊城“水、古、文”的特色，营造出聊城“城中有湖，湖中有城，城湖河一体”的独特风貌。东昌湖景区主要有清代四大私人藏书楼之一的海源阁、宋代铁塔、江北水寨、湖心岛等景点。 [...] 东昌湖又名胭脂湖，《聊斋志异》里胭脂姑娘的故事就是取材于这里。风光秀丽的东昌湖环绕聊城古城一周，总面积20.6平方公里，其中湖面面积6.3平方公里，与杭州西湖相当，是济南大明湖的四倍以上。东昌湖由8个湖区和20余块水面组成，湖岸线长16千米，是中国江北地区罕见的大型城内湖泊，是聊城的最亮点。\n\n景区还有东昌湖游乐园、江北水上竹寨、沙滩浴场、游船码头、湖心岛、荷香岛、浮春亭等一大批游览景点。水城以引黄河水为源，常年不涸，恰似一条美丽的玉带环绕古城。看碧水清清，绿柳岸旁，品茗闻荷香。鲜花绿地，蜂蝶嬉戏；湖中泛舟，既可以看到巍峨壮观的古楼，又能踏上如梦如幻的湖心岛。置身于望岳亭里，似乎穿越到了清代，感觉在听蒲松龄讲一段《胭脂》的故事，观景台上，展一幅烟波浩渺。身旁鸟语花香，清风拂面，鱼戏轻舟，仿佛人在蓬莱仙境，尽享“神仙”之乐。",
+      "research_purposes": [
+        "factual_reliability",
+        "local_distinctiveness"
+      ],
+      "raw_text_file": "raw_sources/WEB-3640ea153307f9d1_97826828eda3.txt"
+    },
+    "MATCHECK": {
+      "source_id": "MATCHECK",
+      "title": "程序化素材检查",
+      "url": "material_checks.json",
+      "evidence_kind": "structured_material_check"
+    }
+  },
+  "limitations": [
+    "搜索结果标题和摘要只用于发现候选来源，不证明正文内容。",
+    "页面读取受站点抓取规则、动态渲染、网络可达性和来源发布时间标注影响。",
+    "素材检查只检查输入声明、路径存在性、扩展名、授权备注和镜头关联；没有查看图像或播放音视频。",
+    "未实现评分、权重、排名或脚本筛选。",
+    "以下维度没有被本报告中的独立网页正文引用支持：热门话题与近期动态。",
+    "素材可执行性结论依据结构化文件和状态检查，不引用网页正文。",
+    "有 68 条模型生成内容因引用或脚本原文校验未通过而被剔除。",
+    "8 个脚本维度在重试后仍无通过校验的模型结论；其他脚本维度已保留。",
+    "3 个脚本维度仅部分内容通过校验；已保留有效结论，剔除无效引文及其建议。",
+    "以下脚本维度目前只有待核实问题，没有可用结论，因此报告状态为部分完成：cand_1/target_audience、cand_1/local_distinctiveness、cand_1/topic_relevance、cand_2/topic_relevance、cand_3/topic_relevance。"
+  ],
+  "usage": "后续筛选可复用分析与出处；不是热度预测结果，动态信息需更新。"
+}

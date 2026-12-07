@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "city": "聊城",
+  "request": "生成一条关于聊城东昌湖的视频，30s",
+  "assets": [
+    {
+      "id": "asset_53b21b75b5ac00fa",
+      "media_type": "video",
+      "file_path": "assets/asset_53b21b75b5ac00fa.mp4",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "description_basis": "source_article_text_video_not_visually_verified",
+      "source_url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "source_ids": [
+        "source_4fb99a035291"
+      ],
+      "fact_refs": [
+        "fact_4db7ddf8880e"
+      ],
+      "media_caption": "",
+      "request_match": {
+        "status": "match",
+        "evidence": "2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办"
+      },
+      "license_status": "unknown",
+      "license": "待确认；未检查授权范围",
+      "keywords": [
+        "聊城",
+        "东昌湖",
+        "龙舟赛",
+        "江北水城",
+        "金凤广场",
+        "文旅活动",
+        "体育赛事"
+      ],
+      "uncertainties": [
+        "正文仅有制作、编辑、审核署名，未提供赛事与湖景的更多文字细节",
+        "视频画面与时长未核实，无法确认是否满足30秒成片需求",
+        "未核实实际视频画面、声音和剪辑内容"
+      ],
+      "fact_status": "source_statements_available"
+    }
+  ],
+  "reference_videos": [],
+  "media_assets": [
+    {
+      "id": "asset_53b21b75b5ac00fa",
+      "media_type": "video",
+      "file_path": "assets/asset_53b21b75b5ac00fa.mp4",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "description_basis": "source_article_text_video_not_visually_verified",
+      "source_url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "source_ids": [
+        "source_4fb99a035291"
+      ],
+      "fact_refs": [
+        "fact_4db7ddf8880e"
+      ],
+      "media_caption": "",
+      "request_match": {
+        "status": "match",
+        "evidence": "2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办"
+      },
+      "license_status": "unknown",
+      "license": "待确认；未检查授权范围",
+      "keywords": [
+        "聊城",
+        "东昌湖",
+        "龙舟赛",
+        "江北水城",
+        "金凤广场",
+        "文旅活动",
+        "体育赛事"
+      ],
+      "uncertainties": [
+        "正文仅有制作、编辑、审核署名，未提供赛事与湖景的更多文字细节",
+        "视频画面与时长未核实，无法确认是否满足30秒成片需求",
+        "未核实实际视频画面、声音和剪辑内容"
+      ],
+      "fact_status": "source_statements_available"
+    }
+  ],
+  "integration_excluded_assets": [],
+  "sources": [
+    {
+      "id": "source_4fb99a035291",
+      "type": "official_article",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T10:05:28+00:00",
+      "evidence": "制作：顾杨洋 编辑：顾杨洋 审核：刘 飞",
+      "article_text": "制作：顾杨洋 编辑：顾杨洋 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_4db7ddf8880e",
+      "text": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "evidence_type": "article_title",
+      "evidence_quote": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "status": "source_text_unverified",
+      "source_ids": [
+        "source_4fb99a035291"
+      ],
+      "asset_ids": [
+        "asset_53b21b75b5ac00fa"
+      ],
+      "verification_note": "原文摘录，位置见evidence_type；未做独立事实核验，不代表已核实视频画面。"
+    }
+  ],
+  "_team_handoff": {
+    "delivery_dir": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery",
+    "planning_dir": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\b_planning",
+    "prompt": "生成一条关于聊城东昌湖的视频，30s",
+    "plan": {
+      "raw_request": "生成一条关于聊城东昌湖的视频，30s",
+      "city": "聊城",
+      "districts": [],
+      "targets": [
+        "东昌湖"
+      ],
+      "themes": [],
+      "exclude_terms": [],
+      "media_type": "video",
+      "museum_display_requested": false,
+      "museum_display_request_evidence": "",
+      "theme_keywords": []
+    },
+    "collection_status": "采集完成"
+  }
+}

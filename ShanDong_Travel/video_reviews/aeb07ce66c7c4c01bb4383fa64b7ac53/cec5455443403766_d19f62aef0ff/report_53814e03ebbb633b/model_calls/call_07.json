@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_platform_topic",
+  "call": 7,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"conclusion\": \"视频画面叠加了“聊城东昌湖”、“山东文旅”等标签文字，但仅能证明这些文字出现在成片内；未核实其是否代表实际拍摄地或符合特定平台算法特征。\",\n  \"evidence_ids\": [\"V001\", \"V002\", \"TASK\"],\n  \"nature\": \"成片观察\",\n  \"uncertainty\": \"地方标签只证明画面出现了该文字，不证明实际地点、来源或文化事实；无正文来源时须说明未核实。\"\n}",
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 18954,
+    "total_tokens": 19076,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 122
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 17920,
+      "image_tokens": null,
+      "text_tokens": 18954
+    }
+  },
+  "elapsed_seconds": 2.51
+}

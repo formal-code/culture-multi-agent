@@ -1,0 +1,76 @@
+{
+  "status": "partial",
+  "summary": "三个脚本围绕东昌湖展开，分别侧重龙舟赛事、四季风光与游船慢生活。需核查央视报道原话、336 金牌数真实性、樱花山具体位置、冬季候鸟及冰封景象的季节准确性，以及金凤广场水域赛事举办时间。",
+  "questions": [
+    {
+      "dimension": "factual_reliability",
+      "question": "东昌湖风景区内是否有名为“樱花山”的具体景点？樱花盛开是否为该地春季常态景观？",
+      "query": "聊城东昌湖 樱花山 景点位置",
+      "script_references": [
+        {
+          "script_id": "cand_2",
+          "location": "1.voiceover",
+          "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+        }
+      ],
+      "material_ids": [
+        "ASSET_0f44cbc8975a0871"
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "question": "东昌湖冬季是否会出现“湖面冰封”且同时有“候鸟翩跹”的景象？这与“收船归来”的时间是否冲突？",
+      "query": "聊城东昌湖 冬季 冰封 候鸟",
+      "script_references": [
+        {
+          "script_id": "cand_2",
+          "location": "3.voiceover",
+          "quote": "冬湖冰封，候鸟翩跹；黄昏收船，落日温柔～"
+        }
+      ],
+      "material_ids": [
+        "ASSET_f630e20f329a5e25"
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "question": "东昌湖是否被官方或媒体广泛称为“水上运动冠军基地”？这一身份的独特性依据是什么？",
+      "query": "聊城东昌湖 水上运动冠军基地",
+      "script_references": [
+        {
+          "script_id": "cand_1",
+          "location": "3.visual",
+          "quote": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。"
+        }
+      ],
+      "material_ids": [
+        "ASSET_657b2c3977bbf21d"
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "question": "素材中是否包含真实的“冬日湖面素雅静谧”且“游船人气旺”的画面，两者在视觉上是否矛盾？",
+      "query": "聊城东昌湖 冬季 游船 运营情况",
+      "script_references": [
+        {
+          "script_id": "cand_3",
+          "location": "2.voiceover",
+          "quote": "冬日湖面素雅静谧，水上游船人气旺！"
+        }
+      ],
+      "material_ids": [
+        "ASSET_9a00d12cf8700843"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "question": "央视是否真的使用了“从这里划向世界”及“北方水师”的表述？聊城大学龙舟队是否确实获得 336 枚金牌？",
+      "reason": "nonliteral_or_unknown_input_reference"
+    },
+    {
+      "question": "2023 年江北水城龙舟公开赛的具体举办日期是否为 5 月 27 日至 28 日？地点是否确认为金凤广场水域？",
+      "reason": "nonliteral_or_unknown_input_reference"
+    }
+  ]
+}

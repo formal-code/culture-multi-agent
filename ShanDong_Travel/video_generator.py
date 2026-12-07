@@ -28,8 +28,13 @@ import imageio.v2 as imageio
 import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from platform_config import PLATFORM_SPECS
 
-PLATFORM_SIZE = {"9:16": (1080, 1920), "3:4": (1080, 1440)}
+PLATFORM_SIZE = {
+    "9:16": (1080, 1920),
+    "3:4": (1080, 1440),
+    "16:9": (1920, 1080),
+}
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".m4v", ".avi", ".mkv", ".webm"}
 LOGGER = logging.getLogger(__name__)
@@ -142,6 +147,13 @@ STYLES = {
     'xiaohongshu': RenderStyle('xiaohongshu', (225, 83, 103), (44, 35, 41),
                               (255, 249, 241, 246), (42, 34, 37), .044),
 }
+# 所有配置平台默认具备可用的中性视觉样式。
+# 原有抖音、快手、小红书样式继续优先使用。
+for platform in PLATFORM_SPECS:
+    STYLES.setdefault(
+        platform,
+        RenderStyle(name=platform),
+    )
 _CURRENT_STYLE = ContextVar('travel_video_style', default=STYLES['neutral'])
 
 
@@ -149,7 +161,7 @@ def _with_style(function):
     @wraps(function)
     def scoped(*args, **kwargs):
         platform = kwargs.get('platform')
-        if platform is not None and platform not in {'douyin', 'kuaishou', 'xiaohongshu'}:
+        if platform is not None and platform not in PLATFORM_SPECS:
             raise ValueError('不支持的视频平台')
         token = _CURRENT_STYLE.set(STYLES[platform or 'neutral'])
         metrics_token = _CURRENT_METRICS.set({'preflight_hits':0,'preflight_misses':0,
@@ -1663,9 +1675,10 @@ def render_video(*,title,segments,media_assets,aspect_ratio,output_path,assets_b
     return output_path,[a.asset_id for a in primary],notices
 
 
-def generate_platform_video(research,adaptations,platform,*,assets_base_dir,output_path,on_progress=None):
+def generate_platform_video(research,adaptations,platform,*,assets_base_dir,output_path,on_progress=None,
+                            target_duration_seconds=None):
     """保留原入口；后台启用TTS后自动配音，否则保持原静音流程。"""
-    if platform not in {'douyin','kuaishou','xiaohongshu'}:
+    if platform not in PLATFORM_SPECS:
         raise ValueError('不支持的视频平台')
     if not isinstance(research,dict) or not isinstance(adaptations,dict):
         raise ValueError('内部资料和平台结果必须是字典')
@@ -1676,6 +1689,9 @@ def generate_platform_video(research,adaptations,platform,*,assets_base_dir,outp
     _validate_segments(data.get('segments'))
     if type(data.get('total_duration')) is not int or sum(s['duration'] for s in data['segments'])!=data['total_duration']:
         raise ValueError('平台脚本总时长与分镜时长之和不一致')
+    if target_duration_seconds is not None:
+        from creation_request import validate_script_duration
+        validate_script_duration(data,target_duration_seconds,label='待生成视频脚本')
     from tts_agent import tts_enabled, generate_narrated_video
     if tts_enabled():
         return generate_narrated_video(research,data,platform,assets_base_dir=assets_base_dir,

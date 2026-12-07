@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_pacing",
+  "call": 5,
+  "model": "qwen3.8-omni-flash",
+  "answer": "```json\n{\n  \"conclusion\": \"成片时长30秒，分三段（10s/12s/8s）。音轨为TTS旁白，语速平稳；第一段与第二段之间存在约6秒静音停顿。画面包含航拍、码头近景及静态图文海报，剪辑节奏由动态转为静态再回到风景叠加文字。\",\n  \"evidence_ids\": [\n    \"MEDIA\",\n    \"V001\",\n    \"A001\",\n    \"V002\",\n    \"RENDER\"\n  ],\n  \"nature\": \"成片观察\",\n  \"uncertainty\": \"音频时间戳基于程序切片而非逐句对齐，静音区间长度为模型估算值；未提供观众停留或互动实测数据。\"\n}\n```",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 18923,
+    "total_tokens": 19096,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 173
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 17920,
+      "image_tokens": null,
+      "text_tokens": 18923
+    }
+  },
+  "elapsed_seconds": 3.54
+}

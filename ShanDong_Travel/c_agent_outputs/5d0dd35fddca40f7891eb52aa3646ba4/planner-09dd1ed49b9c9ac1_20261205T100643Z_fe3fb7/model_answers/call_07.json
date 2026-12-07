@@ -1,0 +1,7 @@
+{
+  "stage": "script_dimension_factual_reliability",
+  "answer": "{\n  \"analyses\": [\n    {\n      \"script_id\": \"cand_2\",\n      \"summary\": {\n        \"findings\": [\n          {\n            \"statement\": \"脚本主张\"  \t\t}\n          ],\n          \"recommendations\": [],\n          \"open_questions\": []\n        }\n      }\n    ]\n  }",
+  "finish_reason": "stop",
+  "answer_chars": 247,
+  "reasoning_chars": 0
+}

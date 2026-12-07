@@ -1,0 +1,26 @@
+{
+  "stage": "单维修正_audience",
+  "call": 4,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"conclusion\": \"用户未指定明确受众；从视频内容推断可能面向关注聊城本地文化、体育赛事或文旅发展的群体\",\n  \"evidence_ids\": [\n    \"TASK\"\n  ],\n  \"nature\": \"合理推断\",\n  \"uncertainty\": \"brief中target_audience为null，无直接观众画像数据支持具体人群划分\"\n}",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 18930,
+    "total_tokens": 19015,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 85
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 17920,
+      "image_tokens": null,
+      "text_tokens": 18930
+    }
+  },
+  "elapsed_seconds": 2.41
+}

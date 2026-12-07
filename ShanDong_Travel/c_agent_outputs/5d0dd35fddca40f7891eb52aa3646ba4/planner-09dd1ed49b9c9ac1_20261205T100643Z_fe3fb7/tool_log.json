@@ -1,0 +1,475 @@
+[
+  {
+    "time": "2026-12-05T10:06:44.442278+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "understand_planner",
+    "call": 1
+  },
+  {
+    "time": "2026-12-05T10:07:02.669187+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "understand_planner",
+    "call": 1
+  },
+  {
+    "time": "2026-12-05T10:07:03.886517+00:00",
+    "tool": "page_reader",
+    "status": "success",
+    "source_id": "source_4fb99a035291",
+    "host": "www.lcxw.cn"
+  },
+  {
+    "time": "2026-12-05T10:07:40.197260+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-2ac588315659516f",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:07:41.370414+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-208b3fff68790bb9",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:07:42.246771+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-88facc86a02746a3",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:07:43.280062+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-e406faaa4319787a",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:07:59.064029+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-2c3d209a1f4f5da2",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:08:01.325029+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-04a03eb5b7c3b079",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:08:01.354737+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-1751a6d4ab598eb2",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:08:10.771495+00:00",
+    "tool": "page_reader",
+    "status": "success",
+    "source_id": "WEB-37773c76cfdbb88d",
+    "host": "www.tavily.com"
+  },
+  {
+    "time": "2026-12-05T10:08:12.240144+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-d6e52c50d306169d",
+    "reason": "robots_disallowed_or_unavailable"
+  },
+  {
+    "time": "2026-12-05T10:08:14.341764+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-781e4d3481348422",
+    "reason": "http_404"
+  },
+  {
+    "time": "2026-12-05T10:08:16.218528+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-eee81d84b2b73082",
+    "reason": "page_text_too_short_or_dynamic"
+  },
+  {
+    "time": "2026-12-05T10:08:18.361024+00:00",
+    "tool": "page_reader",
+    "status": "success",
+    "source_id": "WEB-ad6dcddcb5222ed3",
+    "host": "m.dzplus.dzng.com"
+  },
+  {
+    "time": "2026-12-05T10:08:20.664314+00:00",
+    "tool": "page_reader",
+    "status": "success",
+    "source_id": "WEB-1a6b5a9c8f62f06f",
+    "host": "www.douyin.com"
+  },
+  {
+    "time": "2026-12-05T10:08:23.184361+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-3490abb6627bea11",
+    "reason": "page_text_too_short_or_dynamic"
+  },
+  {
+    "time": "2026-12-05T10:08:26.176313+00:00",
+    "tool": "page_reader",
+    "status": "failed",
+    "source_id": "WEB-2cf8116b01f2cb61",
+    "reason": "http_404"
+  },
+  {
+    "time": "2026-12-05T10:08:31.216935+00:00",
+    "tool": "bing_rss_search",
+    "status": "failed",
+    "purpose": "material_feasibility",
+    "reason": "search_response_not_rss"
+  },
+  {
+    "time": "2026-12-05T10:08:39.194787+00:00",
+    "tool": "bing_rss_search",
+    "status": "failed",
+    "purpose": "local_distinctiveness",
+    "reason": "search_response_not_rss"
+  },
+  {
+    "time": "2026-12-05T10:08:41.130584+00:00",
+    "tool": "bing_rss_search",
+    "status": "failed",
+    "purpose": "factual_reliability",
+    "reason": "search_response_not_rss"
+  },
+  {
+    "time": "2026-12-05T10:08:43.196941+00:00",
+    "tool": "bing_rss_search",
+    "status": "failed",
+    "purpose": "factual_reliability",
+    "reason": "search_response_not_rss"
+  },
+  {
+    "time": "2026-12-05T10:08:43.225507+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "six_dimension_research_summary",
+    "call": 2
+  },
+  {
+    "time": "2026-12-05T10:09:26.122540+00:00",
+    "tool": "llm",
+    "status": "invalid_json_or_schema",
+    "stage": "six_dimension_research_summary",
+    "call": 2,
+    "detail": {
+      "reason": "schema_validation_failed",
+      "fields": [
+        {
+          "path": [
+            "analyses",
+            0,
+            "dimensions",
+            "topic_relevance",
+            "findings",
+            0,
+            "basis_type"
+          ],
+          "type": "literal_error"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "dimensions",
+            "topic_relevance",
+            "recommendations",
+            0,
+            "limitations"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "dimensions",
+            "open_questions"
+          ],
+          "type": "extra_forbidden"
+        }
+      ]
+    },
+    "finish_reason": "stop",
+    "answer_chars": 8293,
+    "reasoning_chars": 0
+  },
+  {
+    "time": "2026-12-05T10:09:26.124892+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "six_dimension_research_summary",
+    "call": 3
+  },
+  {
+    "time": "2026-12-05T10:10:01.384539+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "six_dimension_research_summary",
+    "call": 3
+  },
+  {
+    "time": "2026-12-05T10:10:01.390078+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "six_dimension_research_summary",
+    "call": 4
+  },
+  {
+    "time": "2026-12-05T10:10:44.850713+00:00",
+    "tool": "llm",
+    "status": "invalid_json_or_schema",
+    "stage": "six_dimension_research_summary",
+    "call": 4,
+    "detail": {
+      "reason": "schema_validation_failed",
+      "fields": [
+        {
+          "path": [
+            "analyses",
+            0,
+            "dimensions",
+            "topic_relevance",
+            "findings",
+            0,
+            "basis_type"
+          ],
+          "type": "literal_error"
+        }
+      ]
+    },
+    "finish_reason": "stop",
+    "answer_chars": 8270,
+    "reasoning_chars": 0
+  },
+  {
+    "time": "2026-12-05T10:10:44.852682+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "six_dimension_research_summary",
+    "call": 5
+  },
+  {
+    "time": "2026-12-05T10:11:20.690445+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "six_dimension_research_summary",
+    "call": 5
+  },
+  {
+    "time": "2026-12-05T10:11:20.697201+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "six_dimension_research_summary",
+    "call": 6
+  },
+  {
+    "time": "2026-12-05T10:12:05.085613+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "six_dimension_research_summary",
+    "call": 6
+  },
+  {
+    "time": "2026-12-05T10:12:05.093148+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_factual_reliability",
+    "call": 7
+  },
+  {
+    "time": "2026-12-05T10:12:07.567822+00:00",
+    "tool": "llm",
+    "status": "invalid_json_or_schema",
+    "stage": "script_dimension_factual_reliability",
+    "call": 7,
+    "detail": {
+      "reason": "schema_validation_failed",
+      "fields": [
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            0,
+            "basis_type"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            0,
+            "reasoning_summary"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            0,
+            "applicability"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            0,
+            "limitations"
+          ],
+          "type": "missing"
+        }
+      ]
+    },
+    "finish_reason": "stop",
+    "answer_chars": 247,
+    "reasoning_chars": 0
+  },
+  {
+    "time": "2026-12-05T10:12:07.568351+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_factual_reliability",
+    "call": 8
+  },
+  {
+    "time": "2026-12-05T10:12:39.725821+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "script_dimension_factual_reliability",
+    "call": 8
+  },
+  {
+    "time": "2026-12-05T10:12:39.731681+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_local_distinctiveness",
+    "call": 9
+  },
+  {
+    "time": "2026-12-05T10:12:46.883666+00:00",
+    "tool": "llm",
+    "status": "invalid_json_or_schema",
+    "stage": "script_dimension_local_distinctiveness",
+    "call": 9,
+    "detail": {
+      "reason": "schema_validation_failed",
+      "fields": [
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            1,
+            "basis_type"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            1,
+            "reasoning_summary"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            1,
+            "applicability"
+          ],
+          "type": "missing"
+        },
+        {
+          "path": [
+            "analyses",
+            0,
+            "summary",
+            "findings",
+            1,
+            "limitations"
+          ],
+          "type": "missing"
+        }
+      ]
+    },
+    "finish_reason": "stop",
+    "answer_chars": 935,
+    "reasoning_chars": 0
+  },
+  {
+    "time": "2026-12-05T10:12:46.886067+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_local_distinctiveness",
+    "call": 10
+  },
+  {
+    "time": "2026-12-05T10:13:26.243001+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "script_dimension_local_distinctiveness",
+    "call": 10
+  },
+  {
+    "time": "2026-12-05T10:13:26.248179+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_material_feasibility",
+    "call": 11
+  },
+  {
+    "time": "2026-12-05T10:14:08.289262+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "script_dimension_material_feasibility",
+    "call": 11
+  },
+  {
+    "time": "2026-12-05T10:14:08.294999+00:00",
+    "tool": "llm",
+    "status": "started",
+    "stage": "script_dimension_topic_relevance",
+    "call": 12
+  },
+  {
+    "time": "2026-12-05T10:14:52.339263+00:00",
+    "tool": "llm",
+    "status": "success",
+    "stage": "script_dimension_topic_relevance",
+    "call": 12
+  }
+]

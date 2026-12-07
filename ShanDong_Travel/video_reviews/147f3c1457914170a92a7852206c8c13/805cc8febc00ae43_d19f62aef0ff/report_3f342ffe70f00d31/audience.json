@@ -1,0 +1,8 @@
+{
+  "conclusion": "从视频措辞/内容推断可能面向对聊城本地文旅、体育赛事感兴趣的社会观察类受众或潜在游客。Brief中target_audience为空，故无法确定具体人群画像。",
+  "evidence_ids": [
+    "TASK"
+  ],
+  "nature": "合理推断",
+  "uncertainty": "高"
+}

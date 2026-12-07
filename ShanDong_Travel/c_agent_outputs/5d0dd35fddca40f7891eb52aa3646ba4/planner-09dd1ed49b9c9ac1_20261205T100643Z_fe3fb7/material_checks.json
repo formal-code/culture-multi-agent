@@ -1,0 +1,342 @@
+{
+  "items": [
+    {
+      "material_id": "ASSET_82edbfdbc7515bae",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_79893dcabbb0b909",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_657b2c3977bbf21d",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_34e0dcc224ee7244",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "4"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_5ecb97871eb35e87",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "5"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_0f44cbc8975a0871",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_7ba19794d1f8c649",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_f630e20f329a5e25",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_74eb00e26b4ce5cd",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "4"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_b195792bed165d68",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "5"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_012372c0edf0f233",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_9a00d12cf8700843",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_94c1e7a78480df2c",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_369f1a171ee17cd5",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "4"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_8f716925b2570ec3",
+      "type": "video",
+      "description": "文章所述视频呈现2023中国聊城·江北水城龙舟公开赛于5月27日至28日在聊城东昌湖金凤广场水域举办的精彩赛事。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "5"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    }
+  ],
+  "reference_issues": [],
+  "summary": {
+    "declared": 15,
+    "available_local_files": 15,
+    "remote_not_downloaded": 0,
+    "unavailable_or_missing": 0,
+    "with_warnings": 15
+  }
+}

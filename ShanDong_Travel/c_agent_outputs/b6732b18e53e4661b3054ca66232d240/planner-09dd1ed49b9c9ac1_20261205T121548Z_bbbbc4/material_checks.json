@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "material_id": "ASSET_82edbfdbc7515bae",
+      "type": "video",
+      "description": "该文章视频报道2023中国聊城·江北水城龙舟公开赛于5月27日至28日在东昌湖金凤广场水域举办的赛事盛况。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_79893dcabbb0b909",
+      "type": "video",
+      "description": "文章所述视频为央视新闻对聊城从东昌湖划向世界的“北方水师”水上运动队伍的报道。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_c3a024cfe0d924f6.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_657b2c3977bbf21d",
+      "type": "video",
+      "description": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_b3aefb57129b4e59.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_1",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_0f44cbc8975a0871",
+      "type": "video",
+      "description": "文章介绍聊城东昌湖风景区樱花山樱花盛开，是春日踏青赏花的新去处。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_b4b4ac55cc7f0892.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_7ba19794d1f8c649",
+      "type": "video",
+      "description": "该视频以聊城东昌湖的秋日雾景为主题，呈现雾气笼罩下湖光水色相映的季节风光。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_6c9ce76ebf3406cd.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_f630e20f329a5e25",
+      "type": "video",
+      "description": "文章所述视频呈现聊城东昌湖黄昏落日时分渔船收船归来的湖上风光。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_163a055ea198dd19.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_2",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_012372c0edf0f233",
+      "type": "video",
+      "description": "该文章所述视频聚焦聊城东昌湖水上观光升温、游船往来如织的湖区景致。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_c7e00e0bb49c9d93.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "1"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_9a00d12cf8700843",
+      "type": "video",
+      "description": "文章所述视频介绍冬日聊城东昌湖素雅静谧的湖景以及人气旺盛的水上游船项目。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_0142b5129b2c4f64.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "2"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    },
+    {
+      "material_id": "ASSET_94c1e7a78480df2c",
+      "type": "video",
+      "description": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。",
+      "declared_usage_status": "unknown",
+      "file_status": "available",
+      "extension_status": "matches_declared_type",
+      "resolved_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\aeb07ce66c7c4c01bb4383fa64b7ac53\\source\\a_delivery\\assets\\asset_b3aefb57129b4e59.mp4",
+      "url": null,
+      "license_note": "",
+      "used_by": [
+        {
+          "script_id": "cand_3",
+          "shot_id": "3"
+        }
+      ],
+      "warnings": [
+        "当前使用状态不是已批准",
+        "未提供授权说明"
+      ],
+      "inspection_limit": "仅检查路径、文件类型声明、使用状态和授权备注；未打开媒体，也未核验版权或拍摄许可。"
+    }
+  ],
+  "reference_issues": [],
+  "summary": {
+    "declared": 9,
+    "available_local_files": 9,
+    "remote_not_downloaded": 0,
+    "unavailable_or_missing": 0,
+    "with_warnings": 9
+  }
+}

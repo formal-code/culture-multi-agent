@@ -7,7 +7,7 @@ import sys
 from ..config import load_env
 from .config import ReviewSettings
 from .pipeline import review_video, understand_video
-
+from platform_config import PLATFORM_SPECS
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="第一步理解成片；第二步输出分析报告；不做热度预测")
@@ -16,7 +16,11 @@ def main(argv=None):
     parser.add_argument("--env-file", type=Path, default=Path("c_agent.env"))
     parser.add_argument("--output", type=Path, default=Path("video_reviews"))
     parser.add_argument("--context", type=Path, help="可选已有任务信息；缺少时允许有标记的受众推断，不强制另建文件")
-    parser.add_argument("--platform", choices=["douyin", "kuaishou", "xiaohongshu", "unspecified"], default="unspecified")
+    parser.add_argument(
+        "--platform",
+        choices=[*PLATFORM_SPECS, "unspecified"],
+        default="unspecified",
+    )
     parser.add_argument("--search", action="store_true", help="报告阶段补充最多两项定向搜索")
     args = parser.parse_args(argv)
     try:

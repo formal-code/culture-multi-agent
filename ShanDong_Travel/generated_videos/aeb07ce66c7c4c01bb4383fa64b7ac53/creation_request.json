@@ -1,0 +1,17 @@
+{
+  "province": "山东省",
+  "city": "聊城市",
+  "spot": "聊城东昌湖",
+  "duration_seconds": 30,
+  "purpose": "景区介绍",
+  "audience": "大众游客",
+  "style": "轻松活泼",
+  "content_focus": [
+    "自然风光",
+    "建筑特色"
+  ],
+  "emphasis": "",
+  "highlights": "",
+  "exclusions": "",
+  "notes": ""
+}

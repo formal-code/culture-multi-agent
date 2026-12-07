@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "这里展示了传统水城文化与现代体育的结合。",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "82c9548567e96c9f16477c06a9f2163ca1ab246aaeb32585f95dffb23216857a",
+  "samples": 95922,
+  "sha256": "502de5c7f5ef7128ec00c0d9c4741f6901d3f5aea9ccb16851ef2bbe88cbcaf0"
+}

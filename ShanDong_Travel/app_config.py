@@ -27,3 +27,27 @@ C_OUTPUT_DIR = PROJECT_DIR / "c_agent_outputs"
 VIDEO_REVIEW_DIR = PROJECT_DIR / "video_reviews"
 VIDEO_REVIEW_AUTO = os.getenv("VIDEO_REVIEW_AUTO", "true").lower() == "true"
 VIDEO_REVIEW_SEARCH = os.getenv("VIDEO_REVIEW_SEARCH", "true").lower() == "true"
+
+
+# 开发测试配置。默认关闭，正式使用仍走原流程。
+DEV_MODE = os.getenv("TRAVEL_DEV_MODE", "false").strip().lower() == "true"
+
+# evaluation=C，adaptation=D，video=视频制作
+DEV_STAGE = os.getenv("TRAVEL_DEV_STAGE", "").strip().lower()
+
+_fixture_value = os.getenv("TRAVEL_FIXTURE_DIR", "").strip()
+DEV_FIXTURE_DIR = (
+    Path(_fixture_value).expanduser().resolve()
+    if _fixture_value
+    else None
+)
+
+DEV_PLATFORM = os.getenv("TRAVEL_DEV_PLATFORM", "douyin").strip().lower()
+
+# 测试结果另存，不覆盖固定输入。
+DEV_OUTPUT_DIR = PROJECT_DIR / "dev_outputs"
+
+# 开发测试期间不自动触发额外的成片模型分析。
+# 显式测试成片分析可在后续作为独立阶段添加。
+if DEV_MODE:
+    VIDEO_REVIEW_AUTO = False

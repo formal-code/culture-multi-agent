@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "核心观点抛出：东昌湖作为载体，",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "ed204248389d71fbbde481105f905ed243ee5d151e8884e446812c79c8b69451",
+  "samples": 80249,
+  "sha256": "07ffea1bace93f00fec458e7807b6e9fb9bb703b8c978f813a1862e1d57c7f79"
+}

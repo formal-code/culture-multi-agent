@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0",
+  "topic": "山东文旅混合素材拼接测试",
+  "source_candidate_id": "cand_1",
+  "platforms": {
+    "douyin": {
+      "title": "山东文旅测试！镜头下的湖光楼阁瞬间切换",
+      "body": "不用去特定景点，这套素材把水面、绿地、楼阁全拍齐了。快速预览一下不同视角的风景组合吧！",
+      "hashtags": [
+        "#山东文旅",
+        "#视频素材",
+        "#风景鉴赏",
+        "#旅游测试"
+      ],
+      "aspect_ratio": "9:16",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 15,
+          "vo": "看这儿！高角度视角，水域、绿地跟园林建筑全在一张图里，超清晰！",
+          "subtitle": "水域、绿地与园林建筑",
+          "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+          "asset": "assets/park_autumn_01.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 15,
+          "vo": "镜头拉近湖面，前景是水和树，后面藏着传统楼阁，层次感满满！",
+          "subtitle": "湖面前景与岸边楼阁",
+          "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+          "asset": "assets/1006160000010ne7f0236.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 15,
+          "vo": "再转回来，红屋顶的房子配上彩色船，颜色对比太强烈了！",
+          "subtitle": "水岸建筑与彩色船只",
+          "visual": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+          "asset": "assets/lakeside_architecture_02.png",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 15,
+          "vo": "最后看全景！水面、岛屿、桥都在，各占各的位置，构图很稳！",
+          "subtitle": "水面、岛状绿地与桥梁",
+          "visual": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+          "asset": "assets/lake_island_04.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        }
+      ]
+    },
+    "kuaishou": {
+      "title": "山东这几处水边风景，看着真亲切",
+      "body": "就是些普通的水岸景色，大伙儿给评评理，这安排得合理不？",
+      "hashtags": [
+        "#山东风光",
+        "#生活记录",
+        "#百姓生活",
+        "#乡村掠影"
+      ],
+      "aspect_ratio": "9:16",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 15,
+          "vo": "瞅一瞅这个高处，水里头有绿草，树上长叶子，还有那房子在一块儿呢。",
+          "subtitle": "水域、绿地与园林建筑",
+          "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+          "asset": "assets/park_autumn_01.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 15,
+          "vo": "这边走到湖边了，前面是水面，后头那楼也挺大，看着挺气派。",
+          "subtitle": "湖面前景与岸边楼阁",
+          "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+          "asset": "assets/1006160000010ne7f0236.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 15,
+          "vo": "这边还有船呢，红色的房顶配着水，颜色挺鲜亮，不知道哪用的。",
+          "subtitle": "水岸建筑与彩色船只",
+          "visual": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+          "asset": "assets/lakeside_architecture_02.png",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 15,
+          "vo": "最后往远了看，啥都有，水啊岛啊桥啊，各有各的地方，挺规矩。",
+          "subtitle": "水面、岛状绿地与桥梁",
+          "visual": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+          "asset": "assets/lake_island_04.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        }
+      ]
+    },
+    "xiaohongshu": {
+      "title": "🏞️山东文旅｜收集一组湖边与楼阁的治愈瞬间",
+      "body": "构图很美，适合做壁纸或者旅行灵感。每一帧都是不同的视角体验~",
+      "hashtags": [
+        "#治愈系风景",
+        "#摄影日常",
+        "#山东旅行",
+        "#视觉记录"
+      ],
+      "aspect_ratio": "3:4",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 15,
+          "vo": "首先定格在这个高空视野，绿意盎然的水域与建筑共存，秋意隐约可见。",
+          "subtitle": "水域、绿地与园林建筑",
+          "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+          "asset": "assets/park_autumn_01.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 15,
+          "vo": "接着是湖岸的特写，水波在前，楼阁在后，空间距离感很好。",
+          "subtitle": "湖面前景与岸边楼阁",
+          "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+          "asset": "assets/1006160000010ne7f0236.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 15,
+          "vo": "再来看水岸细节，中式建筑的红顶和彩色船只形成了柔和的色彩对话。",
+          "subtitle": "水岸建筑与彩色船只",
+          "visual": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+          "asset": "assets/lakeside_architecture_02.png",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 15,
+          "vo": "最后是远景的全貌，桥梁与岛屿相映成趣，构成了完整的水景画卷。",
+          "subtitle": "水面、岛状绿地与桥梁",
+          "visual": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+          "asset": "assets/lake_island_04.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        }
+      ]
+    },
+    "shipinhao": {
+      "title": "山东文旅影像记录：水域与建筑的搭配艺术",
+      "body": "通过镜头语言展现自然与人文的结合，记录当下的景观状态。",
+      "hashtags": [
+        "#文化分享",
+        "#山东印象",
+        "#景观美学",
+        "#文旅记录"
+      ],
+      "aspect_ratio": "9:16",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 15,
+          "vo": "首先观察高处视角的水域和绿地景观，树木与园林建筑构成了整体画面。",
+          "subtitle": "水域、绿地与园林建筑",
+          "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+          "asset": "assets/park_autumn_01.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 15,
+          "vo": "视线移至湖面旁，前景是开阔的水面，远处的岸边分布着传统样式的建筑。",
+          "subtitle": "湖面前景与岸边楼阁",
+          "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+          "asset": "assets/1006160000010ne7f0236.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 15,
+          "vo": "在水岸一侧，可以看到建筑、树木以及多艘彩色船只，色彩对比鲜明。",
+          "subtitle": "水岸建筑与彩色船只",
+          "visual": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+          "asset": "assets/lakeside_architecture_02.png",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 15,
+          "vo": "最后视线放远，将水面、岛屿、建筑及桥梁纳入同一幅画面进行统筹展示。",
+          "subtitle": "水面、岛状绿地与桥梁",
+          "visual": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+          "asset": "assets/lake_island_04.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        }
+      ]
+    },
+    "bilibili": {
+      "title": "【文旅】混合素材拼接中的视觉元素拆解与重组",
+      "body": "本视频专注于展示画面构成元素，不包含具体地理定位信息，仅作视觉参考。",
+      "hashtags": [
+        "#视频制作",
+        "#视觉设计",
+        "#素材分析",
+        "#非虚构影像"
+      ],
+      "aspect_ratio": "9:16",
+      "total_duration": 60,
+      "segments": [
+        {
+          "no": 1,
+          "duration": 15,
+          "vo": "片段一展示的是高处俯视视角。画面包含水域、岛状绿地及树木，园林建筑作为前景元素存在。",
+          "subtitle": "水域、绿地与园林建筑",
+          "visual": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+          "asset": "assets/park_autumn_01.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 2,
+          "duration": 15,
+          "vo": "片段二切换至近景。视觉上水面占据前景，岸边树木与传统楼阁位于中远景位置。",
+          "subtitle": "湖面前景与岸边楼阁",
+          "visual": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+          "asset": "assets/1006160000010ne7f0236.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 3,
+          "duration": 15,
+          "vo": "片段三聚焦于建筑与船只的组合。红色屋顶与彩色船只在水中形成显著的视觉差异。",
+          "subtitle": "水岸建筑与彩色船只",
+          "visual": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+          "asset": "assets/lakeside_architecture_02.png",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        },
+        {
+          "no": 4,
+          "duration": 15,
+          "vo": "片段四为广角镜头。包含水面、岛状绿地、主体建筑以及远处的桥梁结构，构图层次分明。",
+          "subtitle": "水面、岛状绿地与桥梁",
+          "visual": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+          "asset": "assets/lake_island_04.jpg",
+          "asset_type": "image",
+          "fact_ids": [],
+          "removable": false
+        }
+      ]
+    }
+  }
+}

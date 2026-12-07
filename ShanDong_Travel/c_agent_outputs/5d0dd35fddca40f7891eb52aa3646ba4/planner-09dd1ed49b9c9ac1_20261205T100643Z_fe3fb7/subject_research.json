@@ -1,0 +1,547 @@
+{
+  "subject": {
+    "name": "聊城·东昌湖",
+    "city": "聊城",
+    "aliases": []
+  },
+  "research_window": {
+    "as_of": "2026-12-05",
+    "start_date": "2026-09-06",
+    "end_date": "2026-12-05",
+    "window_days": 90
+  },
+  "source_evidence": [
+    {
+      "source_id": "source_4fb99a035291",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办 - 聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "publisher": "聊城新闻网",
+      "retrieval_status": "success",
+      "original_url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "retrieval_error": null,
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": true,
+      "candidate_title_or_snippet_match": true,
+      "readable": true,
+      "research_purposes": [],
+      "publication_date_basis": null,
+      "quality_signals": [
+        "page_body_read",
+        "upstream_material_not_independently_verified"
+      ],
+      "excerpt_file": "raw_sources/source_4fb99a035291_8714cbe8ac19.txt",
+      "excerpt": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办 - 聊城新闻网 要闻 视听 热线 快讯 县域 数字报 聊诚评 看电视 听广播 首页 要闻 视听 热线 快讯 县域 数字报 聊诚评 看电视 听广播 网群 东昌府区 开发区 高新区 度假区 临清 阳谷 东阿 莘县 您的位置： 首页 > 视听 > 视频 > 精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办 来源：聊城新闻网 2023-05-25 09:55:13 A+ A- 分享 制作：顾杨洋 编辑：顾杨洋 审核：刘 飞 相关推荐 年轻人出手了 用丰收的葫芦在地上摆出“巨型凤凰” 雄商高铁倒计时 阳谷东站已就位 聊城传奇队出征仪式暨球迷见面会圆满举行 “乘着雄商游聊城” 聊城文旅（北京）推介会在北京望京小街正式启幕 视频 年轻人出手了 用丰收的葫芦在地上摆出“巨型凤凰” 2026-09-16 16:45:46 雄商高铁倒计时 阳谷东站已就位 2026-09-16 16:44:05 聊城传奇队出征仪式暨球迷见面会圆满举行 2026-09-14 17:13:41 快讯 聊城市市场监督管理局关于规范教育培训广告发布行为的提醒告诫函 2026-09-16 16:39:48 田埂上翻出“强镇牌” 2026-09-16 14:54:25 小瓜纽搭上直播快车 2026-09-16 14:35:01 网友评论 全部评论 查看更多评论>> 暂无评论 聊城新闻网 2006-2027 版权所有 新闻热线：18663509279 关于我们 | 广告服务 | 版权声明 | 联系我们 | 跟帖评论自律管理承诺书 聊城新闻网 2006-2027 版权所有 聊城市新闻传媒中心/聊城市政府新闻办公室 联合主办 互联网新闻信息服务许可证编号：37120240004 鲁ICP备09083931号 鲁公网安备 37150202000134号 信息网络传播视听节目许可证编号：115330086 广播电视节目制作经营许可证（鲁）字第720号 本网违法和不良信息举报电话：18663509279 举报邮箱：liufei@lcxw.cn",
+      "selection_reasons": [
+        "exact_spot_name_or_alias_in_body"
+      ]
+    },
+    {
+      "source_id": "WEB-2ac588315659516f",
+      "title": "东昌湖_百度百科",
+      "url": "http://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "publisher": "baike.baidu.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "http://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "factual_reliability"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-208b3fff68790bb9",
+      "title": "东昌湖_百度百科",
+      "url": "https://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "publisher": "baike.baidu.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://baike.baidu.com/item/%E4%B8%9C%E6%98%8C%E6%B9%96/153274",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "factual_reliability"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-88facc86a02746a3",
+      "title": "东昌湖风景区_聊城",
+      "url": "https://www.sohu.com/a/435963313_120006290",
+      "publisher": "www.sohu.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://www.sohu.com/a/435963313_120006290",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "factual_reliability",
+        "local_distinctiveness"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-e406faaa4319787a",
+      "title": "东昌湖风景区_腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20201203A04ASE00",
+      "publisher": "news.qq.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://news.qq.com/rain/a/20201203A04ASE00",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "factual_reliability",
+        "local_distinctiveness"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-2c3d209a1f4f5da2",
+      "title": "Benchmark上调哔哩哔哩目标价至29美元 提供者 Investing.com",
+      "url": "https://cn.investing.com/news/analyst-ratings/article-93CH-3083578",
+      "publisher": "cn.investing.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://cn.investing.com/news/analyst-ratings/article-93CH-3083578",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": false,
+      "research_purposes": [
+        "target_audience"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-04a03eb5b7c3b079",
+      "title": "旅行博主排行TOP10|湖远行|抖音|直播|厦门市|公益_新浪新闻",
+      "url": "https://k.sina.cn/article_7879922979_1d5ae152301901qjfk.html?from=travel",
+      "publisher": "k.sina.cn",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://k.sina.cn/article_7879922979_1d5ae152301901qjfk.html?from=travel",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": false,
+      "research_purposes": [
+        "target_audience"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-1751a6d4ab598eb2",
+      "title": "哔哩哔哩(BILI)最新消息_今日哔哩哔哩股票资讯资讯_英为财情Investing.com",
+      "url": "https://cn.investing.com/equities/bilibili-inc-news",
+      "publisher": "cn.investing.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://cn.investing.com/equities/bilibili-inc-news",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": false,
+      "research_purposes": [
+        "target_audience"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-37773c76cfdbb88d",
+      "title": "Beijing One Smile Technology Co., Ltd.",
+      "url": "https://www.tavily.com/knowledge/company/OysCeU5rDqNE",
+      "publisher": "www.tavily.com",
+      "retrieval_status": "success",
+      "original_url": "https://tavily.com/knowledge/company/OysCeU5rDqNE",
+      "retrieval_error": null,
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": true,
+      "research_purposes": [
+        "target_audience"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [
+        "page_body_read"
+      ],
+      "excerpt_file": "raw_sources/WEB-37773c76cfdbb88d_1746bbf1d4cf.txt",
+      "excerpt": "Beijing One Smile Technology Co., Ltd. 快手是一款国民级短视频App，在快手，了解真实的世界，认识有趣的人，也可以记录真实而有趣的自己。快手，拥抱每一种生活。 Beijing One Smile Technology Co., Ltd. Industry Software Development Website kuaishou.com/new-reco Socials Headcount Financials Funding Mergers & Acquisitions Products and services Similar companies Get it all with one API call Python TypeScript cURL from tavily import TavilyClient client = TavilyClient ( api_key = \"tvly-YOUR_API_KEY\" ) response = client . extract ( urls = [ \" https://tavily.com/knowledge/company/OysCeU5rDqNE \" ] ) print ( response ) Get an API key Read the docs Tavily’s entity index compiles information from sources on the web. Information may be inaccurate, incomplete, or outdated, and entity resolution may incorrectly associate information with a person or company. Users should independently verify information before relying on it. To report inaccurate information or exercise your privacy rights, please visit our Privacy Requests page.",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-d6e52c50d306169d",
+      "title": "东昌湖",
+      "url": "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=25138&cat=from_area%3Dspu_sightintroduce",
+      "publisher": "m.flight.qunar.com",
+      "retrieval_status": "robots_disallowed_or_unavailable",
+      "original_url": "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=25138&cat=from_area%3Dspu_sightintroduce",
+      "retrieval_error": "robots_disallowed_or_unavailable",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "local_distinctiveness"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-781e4d3481348422",
+      "title": "景区介绍 - 聊城东昌湖旅游区",
+      "url": "http://jingquhao.com/jingqu-dongchanghu/introduce",
+      "publisher": "jingquhao.com",
+      "retrieval_status": "http_404",
+      "original_url": "http://jingquhao.com/jingqu-dongchanghu/introduce",
+      "retrieval_error": "http_404",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "local_distinctiveness",
+        "material_feasibility"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-eee81d84b2b73082",
+      "title": "抖音、快手、小红书、B站、知乎等平台有何不同？ - 哔哩哔哩",
+      "url": "https://www.bilibili.com/opus/610742605744869268",
+      "publisher": "www.bilibili.com",
+      "retrieval_status": "page_text_too_short_or_dynamic",
+      "original_url": "https://www.bilibili.com/opus/610742605744869268",
+      "retrieval_error": "page_text_too_short_or_dynamic",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": false,
+      "research_purposes": [
+        "opening_hook"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-ad6dcddcb5222ed3",
+      "title": "一眼沦陷！聊城东昌湖绝美晚霞_大众新闻_大众新媒体大平台",
+      "url": "https://m.dzplus.dzng.com/share/videos/1/DZHN835783VXQTXOTNNU",
+      "publisher": "m.dzplus.dzng.com",
+      "retrieval_status": "success",
+      "original_url": "https://m.dzplus.dzng.com/share/videos/1/DZHN835783VXQTXOTNNU",
+      "retrieval_error": null,
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": true,
+      "candidate_title_or_snippet_match": true,
+      "readable": true,
+      "research_purposes": [
+        "opening_hook"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [
+        "page_body_read"
+      ],
+      "excerpt_file": "raw_sources/WEB-ad6dcddcb5222ed3_d4f66abbdd0f.txt",
+      "excerpt": "一眼沦陷！聊城东昌湖绝美晚霞_大众新闻_大众新媒体大平台 一眼沦陷！聊城东昌湖绝美晚霞 简介 /00:00 民间剪纸掠影 个人观点，仅供参考 简介 /00:00 名家名作|田九亭篆刻欣赏 个人观点，仅供参考 简介 /00:00 欢迎来到聊城，感受非遗魅力。 简介 /00:00 别被“机器兵”骗啦！中国航展真正狠招是“人机同步”，太酷了 个人观点，仅供参考 简介 /00:00 热爱不散，双赛齐发！ 龙堌镇青超联赛、校园班超开赛 简介 /00:00",
+      "selection_reasons": [
+        "exact_spot_name_or_alias_in_body"
+      ]
+    },
+    {
+      "source_id": "WEB-1a6b5a9c8f62f06f",
+      "title": "https://www.douyin.com/shipin/7567560468139919386",
+      "url": "https://www.douyin.com/shipin/7567560468139919386",
+      "publisher": "www.douyin.com",
+      "retrieval_status": "success",
+      "original_url": "https://www.douyin.com/shipin/7567560468139919386",
+      "retrieval_error": null,
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": true,
+      "research_purposes": [
+        "opening_hook"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [
+        "page_body_read"
+      ],
+      "excerpt_file": "raw_sources/WEB-1a6b5a9c8f62f06f_ee74826bdf0b.txt",
+      "excerpt": "加载中 精选 推荐 AI抖音 关注 朋友 我的 直播 放映厅 短剧 小游戏 2026 © 抖音 京ICP备16016397号-3 搜索 充钻石 客户端 通知 消息 投稿 登录 404 页面不见了",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-3490abb6627bea11",
+      "title": "你不知道的短视频制作技巧，教你秒变热门达人！-颐抖网",
+      "url": "https://www.chinaooi.com/dytg/show1630.html",
+      "publisher": "www.chinaooi.com",
+      "retrieval_status": "page_text_too_short_or_dynamic",
+      "original_url": "https://www.chinaooi.com/dytg/show1630.html",
+      "retrieval_error": "page_text_too_short_or_dynamic",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": false,
+      "readable": false,
+      "research_purposes": [
+        "opening_hook"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    },
+    {
+      "source_id": "WEB-2cf8116b01f2cb61",
+      "title": "聊城东昌湖今天发生了什么事 - 今日头条",
+      "url": "https://www.toutiao.com/zixun/7553104217894258723",
+      "publisher": "www.toutiao.com",
+      "retrieval_status": "http_404",
+      "original_url": "https://www.toutiao.com/zixun/7553104217894258723",
+      "retrieval_error": "http_404",
+      "published_at": null,
+      "date_status": "unknown_date",
+      "subject_match": false,
+      "candidate_title_or_snippet_match": true,
+      "readable": false,
+      "research_purposes": [
+        "material_feasibility",
+        "topic_relevance"
+      ],
+      "publication_date_basis": null,
+      "quality_signals": [],
+      "excerpt_file": null,
+      "excerpt": "",
+      "selection_reasons": []
+    }
+  ],
+  "recent_subject_source_ids": [],
+  "undated_subject_source_ids": [
+    "source_4fb99a035291",
+    "WEB-ad6dcddcb5222ed3"
+  ],
+  "older_subject_source_ids": [],
+  "attention_evidence": {
+    "status": "no_verifiable_subject_specific_metrics",
+    "mentions": [],
+    "candidate_page_count": 2,
+    "candidate_page_count_meaning": "检索到的相关页面数量，不是热度指标。"
+  },
+  "search_statuses": [
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "target_audience",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "local_distinctiveness",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "opening_hook",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "material_feasibility",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "topic_relevance",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "local_distinctiveness",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "opening_hook",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "local_distinctiveness",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "material_feasibility",
+      "status": "failed",
+      "hit_count": 0
+    },
+    {
+      "purpose": "topic_relevance",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "success",
+      "hit_count": 4
+    },
+    {
+      "purpose": "local_distinctiveness",
+      "status": "failed",
+      "hit_count": 0
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "failed",
+      "hit_count": 0
+    },
+    {
+      "purpose": "factual_reliability",
+      "status": "failed",
+      "hit_count": 0
+    }
+  ],
+  "dimensions_to_research": [
+    {
+      "dimension": "factual_reliability",
+      "evidence_inputs": [
+        "script_claims",
+        "source_bodies",
+        "citations"
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "evidence_inputs": [
+        "user_brief",
+        "subject_specific_audience_sources"
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "evidence_inputs": [
+        "local_culture_sources",
+        "script_claims"
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "evidence_inputs": [
+        "first_shot_text",
+        "platform_opening_examples"
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "evidence_inputs": [
+        "shot_material_references",
+        "file_checks"
+      ]
+    },
+    {
+      "dimension": "subject_attention_and_topics",
+      "evidence_inputs": [
+        "recent_subject_sources",
+        "literal_page_metrics"
+      ]
+    }
+  ],
+  "disclaimer": "仅整理可追溯材料，不评分、不排名、不预测热度。搜索结果不足或无日期时明确保留未知。"
+}

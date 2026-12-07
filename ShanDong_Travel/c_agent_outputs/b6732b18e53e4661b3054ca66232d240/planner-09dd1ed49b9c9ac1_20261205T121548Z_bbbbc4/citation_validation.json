@@ -1,0 +1,1001 @@
+{
+  "rejected_items": [
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "WEB-3640ea153307f9d1"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "opening_shots_overlapping_5_seconds.0.full_shot_text.voiceover",
+              "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "shots.1.visual",
+              "quote": "文章介绍聊城东昌湖风景区樱花山樱花盛开..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_7955eaeb5db4"
+        },
+        {
+          "reason": "recent_topic_requires_dated_source"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "WEB-3640ea153307f9d1"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_ffb36cc679e6"
+        },
+        {
+          "reason": "recent_topic_requires_dated_source"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.voiceover",
+              "quote": "东昌湖金凤广场水域，2023 江北水城龙舟赛正酣！"
+            },
+            {
+              "script_id": "cand_1",
+              "location": "1.visual",
+              "quote": "该文章视频报道 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在东昌湖金凤广场水域举办的赛事盛况。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_dd6eca3f014e"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "2.voiceover",
+              "quote": "央视说：从这里划向世界！聊城大学龙舟队 336 金，封神‘北方水师’！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "finding_index": 4,
+      "issues": [
+        {
+          "reason": "fact_claim_status_required"
+        },
+        {
+          "reason": "source_citation_required"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "finding_index": 5,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "finding_index": 6,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.visual",
+              "quote": "material_ids: [\"ASSET_82edbfdbc7515bae\"]"
+            },
+            {
+              "script_id": "cand_1",
+              "location": "2.visual",
+              "quote": "material_ids: [\"ASSET_79893dcabbb0b909\"]"
+            },
+            {
+              "script_id": "cand_1",
+              "location": "3.visual",
+              "quote": "material_ids: [\"ASSET_657b2c3977bbf21d\"]"
+            }
+          ]
+        },
+        {
+          "reason": "fact_claim_status_required"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "script_id": "cand_1",
+      "recommendation_index": 3,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_dd6eca3f014e"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "2.voiceover",
+              "quote": "央视说：从这里划向世界！聊城大学龙舟队 336 金，封神‘北方水师’！"
+            }
+          ]
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "finding_index": 4,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.visual",
+              "quote": "该文章视频报道 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在东昌湖金凤广场水域举办的赛事盛况。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "finding_index": 5,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.visual",
+              "quote": "material_ids: ['ASSET_82edbfdbc7515bae']"
+            },
+            {
+              "script_id": "cand_1",
+              "location": "2.visual",
+              "quote": "material_ids: ['ASSET_79893dcabbb0b909']"
+            },
+            {
+              "script_id": "cand_1",
+              "location": "3.visual",
+              "quote": "material_ids: ['ASSET_657b2c3977bbf21d']"
+            }
+          ]
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "target_audience",
+      "script_id": "cand_1",
+      "recommendation_index": 3,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "2.voiceover",
+              "quote": "央视说：从这里划向世界！聊城大学龙舟队 336 金，封神‘北方水师’！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_1",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.voiceover",
+              "quote": "东昌湖金凤广场水域，2023 江北水城龙舟赛正酣！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "opening_shots_overlapping_5_seconds.0.full_shot_text.voiceover",
+              "quote": "东昌湖金凤广场水域，2023 江北水城龙舟赛正酣！"
+            }
+          ]
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_1",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.visual",
+              "quote": "该文章视频报道 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在东昌湖金凤广场水域举办的赛事盛况。"
+            }
+          ]
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_1",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "opening_shots_overlapping_5_seconds.0.full_shot_text.voiceover",
+              "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+            }
+          ]
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_based_inference_reference_required"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "script_id": "cand_2",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "shots.1.visual",
+              "quote": "该文章视频报道 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在东昌湖金凤广场水域举办的赛事盛况。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_1",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "shots.2.visual",
+              "quote": "文章所述视频为央视新闻对聊城从东昌湖划向世界的“北方水师”水上运动队伍的报道。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_1",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "shots.3.visual",
+              "quote": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "shots.1.visual",
+              "quote": "文章介绍聊城东昌湖风景区樱花山樱花盛开，是春日踏青赏花的新去处。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "shots.2.visual",
+              "quote": "该视频以聊城东昌湖的秋日雾景为主题，呈现雾气笼罩下湖光水色相映的季节风光。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_2",
+              "location": "shots.3.visual",
+              "quote": "文章所述视频呈现聊城东昌湖黄昏落日时分渔船收船归来的湖上风光。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "shots.1.visual",
+              "quote": "该文章所述视频聚焦聊城东昌湖水上观光升温、游船往来如织的湖区景致。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "shots.2.visual",
+              "quote": "文章所述视频介绍冬日聊城东昌湖素雅静谧的湖景以及人气旺盛的水上游船项目。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "MATCHECK"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_3",
+              "location": "shots.3.visual",
+              "quote": "文章以标题推介聊城东昌湖，将其呈现为兼具水上运动冠军基地身份与“慢生活”休闲体验的旅游目的地。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "material_feasibility",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_4fb99a035291"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "1.voiceover",
+              "quote": "东昌湖金凤广场水域，2023 江北水城龙舟赛正酣！"
+            }
+          ]
+        },
+        {
+          "reason": "reported_event_is_not_proof_of_popularity",
+          "hint": "只能表述为近期动态或选题线索；本流程未核实总体热度数据。"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "quote_not_found_in_evidence",
+          "evidence_id": "source_dd6eca3f014e"
+        },
+        {
+          "reason": "script_reference_not_literal",
+          "references": [
+            {
+              "script_id": "cand_1",
+              "location": "2.voiceover",
+              "quote": "央视说：从这里划向世界！聊城大学龙舟队 336 金，封神‘北方水师’！"
+            }
+          ]
+        },
+        {
+          "reason": "evergreen_topic_must_be_labeled_inference_without_recent_citation"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "evergreen_topic_must_be_labeled_inference_without_recent_citation"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_1",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_7955eaeb5db4"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_210dd258b568"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_13c5756a7d40"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_2",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "finding_index": 1,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_ffb36cc679e6"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "finding_index": 2,
+      "issues": [
+        {
+          "reason": "recent_source_date_unconfirmed",
+          "evidence_id": "source_07024590d5ee"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "finding_index": 3,
+      "issues": [
+        {
+          "reason": "evergreen_topic_must_be_labeled_inference_without_recent_citation"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "recommendation_index": 1,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "script_id": "cand_3",
+      "recommendation_index": 2,
+      "issues": [
+        {
+          "reason": "no_validated_finding_reference"
+        }
+      ]
+    }
+  ],
+  "validated_finding_count": 20,
+  "programmatic_material_check_quote_valid": true,
+  "model_dimension_overrides": [],
+  "programmatic_dimension_supplements": [
+    "material_feasibility"
+  ],
+  "rule": "网页结论引用必须逐字存在于对应正文或明确标记的上游摘录；素材可执行性由程序检查素材清单和路径，不用无关网页替代。"
+}

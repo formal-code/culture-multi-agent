@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "捕捉赛场内外观众的情感共鸣瞬间。",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "27cb07392fe7a4a8bc489397a27835391f6c17f1c74eddd7323086eeebb97461",
+  "samples": 74606,
+  "sha256": "ae14c705f062412789d2264e9ed8760f0db62b514c78a72f3173c2a30d2ae007"
+}

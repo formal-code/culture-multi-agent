@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "summary": "脚本围绕2023年5月27-28日在东昌湖金凤广场水域举办的龙舟公开赛展开，强调赛事对城市活力的展现。需核查赛事具体时间地点准确性、金凤广场作为举办地的实际功能、龙舟赛与文旅融合的具体表述来源，以及画面中人群与动作描述的真实性。",
+  "questions": [
+    {
+      "dimension": "factual_reliability",
+      "question": "2023中国聊城·江北水城龙舟公开赛是否确于5月27日至28日在东昌湖金凤广场水域举办？",
+      "query": "2023中国聊城·江北水城龙舟公开赛 时间 地点 金凤广场水域",
+      "script_references": [
+        {
+          "script_id": "cand_1",
+          "location": "1.voiceover",
+          "quote": "2023中国聊城·江北水城龙舟公开赛，5月27日至28日，在聊城东昌湖金凤广场水域火热举行。"
+        }
+      ],
+      "material_ids": [
+        "ASSET_82edbfdbc7515bae"
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "question": "金凤广场水域是否具备举办龙舟公开赛的场地条件及实际承办记录？",
+      "query": "聊城东昌湖金凤广场水域 龙舟赛 举办地",
+      "script_references": [
+        {
+          "script_id": "cand_3",
+          "location": "1.subtitle",
+          "quote": "2023聊城·江北水城龙舟公开赛\n东昌湖金凤广场水域"
+        }
+      ],
+      "material_ids": [
+        "ASSET_012372c0edf0f233"
+      ]
+    },
+    {
+      "dimension": "local_distinctiveness",
+      "question": "“龙舟竞渡是聊城打造江北水城文旅活动的重要体育赛事”这一表述是否有官方或权威来源支持？",
+      "query": "聊城 江北水城 龙舟赛 文旅活动 体育赛事 定位",
+      "script_references": [
+        {
+          "script_id": "cand_1",
+          "location": "2.voiceover",
+          "quote": "龙舟竞渡，是聊城打造江北水城文旅活动的重要体育赛事，展现城市活力与水韵魅力。"
+        }
+      ],
+      "material_ids": [
+        "ASSET_79893dcabbb0b909"
+      ]
+    },
+    {
+      "dimension": "factual_reliability",
+      "question": "脚本中描述的“本地老人摇扇静观”、“孩童举旗奔跑”是否为该赛事现场的普遍真实场景？",
+      "query": "2023聊城龙舟赛 现场观众 老人 孩童",
+      "script_references": [
+        {
+          "script_id": "cand_3",
+          "location": "3.voiceover",
+          "quote": "地面镜头里，本地老人摇扇静观龙舟赛，孩童举旗奔跑穿行广场。"
+        }
+      ],
+      "material_ids": [
+        "ASSET_94c1e7a78480df2c"
+      ]
+    },
+    {
+      "dimension": "topic_relevance",
+      "question": "“东昌湖是聊城人心中的江北水城客厅”这一说法是否源于当地公认的城市形象表述？",
+      "query": "东昌湖 聊城人的客厅 江北水城 城市名片",
+      "script_references": [
+        {
+          "script_id": "cand_3",
+          "location": "5.voiceover",
+          "quote": "东昌湖不只是一片水，更是聊城人心中的江北水城客厅。"
+        }
+      ],
+      "material_ids": [
+        "ASSET_8f716925b2570ec3"
+      ]
+    },
+    {
+      "dimension": "opening_hook",
+      "question": "开篇“鼓点炸裂！船头劈开东昌湖碧波”的听觉与视觉描述是否与赛事实际开场氛围一致？",
+      "query": "聊城龙舟赛 开场 鼓声 船头破浪",
+      "script_references": [
+        {
+          "script_id": "cand_1",
+          "location": "hook",
+          "quote": "鼓点炸裂！船头劈开东昌湖碧波"
+        }
+      ],
+      "material_ids": []
+    }
+  ],
+  "rejected": []
+}

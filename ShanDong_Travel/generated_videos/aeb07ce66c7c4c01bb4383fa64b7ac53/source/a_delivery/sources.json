@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "city": "聊城",
+  "sources": [
+    {
+      "id": "source_4fb99a035291",
+      "type": "official_article",
+      "title": "精彩龙舟赛 出彩新聊城 | 5月27日-28日，2023中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20230525/36004.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "制作：顾杨洋 编辑：顾杨洋 审核：刘 飞",
+      "article_text": "制作：顾杨洋 编辑：顾杨洋 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_5e357c0d05db",
+      "type": "official_article",
+      "title": "黄昏时分 收船归来 落日下的东昌湖",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260514/177000.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：李明 审核：刘 飞",
+      "article_text": "编辑：李明 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_ffb36cc679e6",
+      "type": "official_article",
+      "title": "游船如织 景美如画 东昌湖水上观光升温",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260507/172880.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：郭艳娜 审核：刘 飞",
+      "article_text": "编辑：郭艳娜 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_7955eaeb5db4",
+      "type": "official_article",
+      "title": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20260330/158633.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：李明 审核：刘 飞",
+      "article_text": "编辑：李明 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_210dd258b568",
+      "type": "official_article",
+      "title": "冰封东昌湖 候鸟舞翩跹",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20260127/152200.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：郭艳娜 审核：刘 飞",
+      "article_text": "编辑：郭艳娜 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_07024590d5ee",
+      "type": "official_article",
+      "title": "冬日东昌湖素雅静谧 水上游船项目人气旺",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shiting/zhibo/20260112/150686.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：郭艳娜 审核：刘 飞",
+      "article_text": "编辑：郭艳娜 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_d66fd1119502",
+      "type": "official_article",
+      "title": "聊城东昌湖：不止是冠军基地，更是你下一站“慢生活”目的地~",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/hengpinshipin/20250605/117952.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：梁营营 审核：刘 飞",
+      "article_text": "编辑：梁营营 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_13c5756a7d40",
+      "type": "official_article",
+      "title": "雾染东昌湖 秋在水云间",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250929/130683.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：郭艳娜 审核：刘 飞",
+      "article_text": "编辑：郭艳娜 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_08f9aa80c57a",
+      "type": "official_article",
+      "title": "和风送爽 景美如画 秋日东昌湖邀你来打卡",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250903/127303.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：梁营营 审核：刘 飞",
+      "article_text": "编辑：梁营营 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_8f96bd69c03e",
+      "type": "official_article",
+      "title": "【央视新闻】报道聊城 从东昌湖划向世界的“北方水师”",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250821/125859.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：王克 审核：刘 飞",
+      "article_text": "编辑：王克 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_4ea4d61dbdd4",
+      "type": "official_article",
+      "title": "《山东新闻联播》聚焦聊城：东昌湖水墨初秋",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250813/124904.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：王克 审核：刘 飞",
+      "article_text": "编辑：王克 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    },
+    {
+      "id": "source_dd6eca3f014e",
+      "type": "official_article",
+      "title": "从东昌湖划向世界！聊城大学龙舟队：336金锻造“北方水师”！",
+      "publisher": "聊城新闻网",
+      "url": "https://www.lcxw.cn/shipin/shupingshipin/20250725/123087.html",
+      "published_at": "",
+      "accessed_at": "2026-12-05T12:14:59+00:00",
+      "evidence": "编辑：梁营营 审核：刘 飞",
+      "article_text": "编辑：梁营营 审核：刘 飞",
+      "media_locator": "正文播放器/附件"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.0",
+  "city": "",
+  "request": "使用这套混合主题素材测试候选筛选、多平台适配和视频拼接。不要把图片或视频推定为同一地点，不要补充来源未提供的历史、地点、人物或服务事实；新闻视频中的标题只按画面可见文字记录，不视为独立核实的事实。",
+  "reference_videos": [],
+  "media_assets": [
+    {
+      "id": "fixture_asset_01",
+      "media_type": "video",
+      "file_path": "assets/03202202V1Y3.mp4",
+      "title": "03202202V1Y3.mp4",
+      "description": "竖屏新闻节目片段；画面可见红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后出现主持人画面，约20秒处可见农田场景。节目来源、拍摄地点及标题所述内容未由本档案独立核实。",
+      "description_basis": "video_visible_text_and_sampled_frames_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_02",
+      "media_type": "image",
+      "file_path": "assets/1006160000010ne7f0236.jpg",
+      "title": "1006160000010ne7f0236.jpg",
+      "description": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_03",
+      "media_type": "image",
+      "file_path": "assets/31528473_133032576107_2.jpg",
+      "title": "31528473_133032576107_2.jpg",
+      "description": "树木掩映下的传统样式建筑，画面可见屋檐、木构立面和院落；建筑身份及拍摄地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_04",
+      "media_type": "image",
+      "file_path": "assets/4b84-htwhfzr8793445.jpg",
+      "title": "4b84-htwhfzr8793445.jpg",
+      "description": "宽阔水面、岸边绿地及中式楼阁构成的远景；地点和建筑身份未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_05",
+      "media_type": "image",
+      "file_path": "assets/lakeside_architecture_02.png",
+      "title": "lakeside_architecture_02.png",
+      "description": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_06",
+      "media_type": "image",
+      "file_path": "assets/lake_island_04.jpg",
+      "title": "lake_island_04.jpg",
+      "description": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_07",
+      "media_type": "image",
+      "file_path": "assets/linqing_cat_poster_03.png",
+      "title": "linqing_cat_poster_03.png",
+      "description": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_08",
+      "media_type": "image",
+      "file_path": "assets/OIP-C.jpg",
+      "title": "OIP-C.jpg",
+      "description": "室内画面中两人展示多张带彩色图样的纸本作品，背景也悬挂有类似图样；作品名称、人物身份及地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_09",
+      "media_type": "image",
+      "file_path": "assets/OIP-C.webp",
+      "title": "OIP-C.webp",
+      "description": "室内有两人和多张彩色纸本图样，画面呈现展示或整理作品的场景；人物身份、作品名称及地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_10",
+      "media_type": "image",
+      "file_path": "assets/park_autumn_01.jpg",
+      "title": "park_autumn_01.jpg",
+      "description": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_11",
+      "media_type": "image",
+      "file_path": "assets/R-C.jpg",
+      "title": "R-C.jpg",
+      "description": "传统样式建筑的局部近景，匾额上可辨‘山陕会馆’字样；图片来源、匾额对应地点及建筑现状未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_12",
+      "media_type": "image",
+      "file_path": "assets/屏幕截图 2026-11-11 170627.png",
+      "title": "屏幕截图 2026-11-11 170627.png",
+      "description": "浅色矩形展陈物表面可见纹样，数件物品放置于室内展示台；物品名称、材质和展馆地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    }
+  ],
+  "facts": [],
+  "sources": [],
+  "fixture_metadata": {
+    "kind": "mixed_topic_technical_test_fixture",
+    "warning": "仅供工作流、候选筛选、平台适配与渲染测试；不代表事实核验或正式 A 交付。"
+  },
+  "_team_handoff": {
+    "delivery_dir": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_outputs\\b2ad4ef7b4b4478e836ec27f3556776f\\source\\a_delivery",
+    "planning_dir": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\dev_outputs\\b2ad4ef7b4b4478e836ec27f3556776f\\b_planning",
+    "prompt": "使用这套混合主题素材测试候选筛选、多平台适配和视频拼接。不要把图片或视频推定为同一地点，不要补充来源未提供的历史、地点、人物或服务事实；新闻视频中的标题只按画面可见文字记录，不视为独立核实的事实。",
+    "plan": {}
+  },
+  "assets": [
+    {
+      "id": "fixture_asset_01",
+      "media_type": "video",
+      "file_path": "assets/03202202V1Y3.mp4",
+      "title": "03202202V1Y3.mp4",
+      "description": "竖屏新闻节目片段；画面可见红底黄字标题‘【山东新闻联播】聚焦冠县 大河上下候鸟翔集 铺展黄河生态新画卷’，随后出现主持人画面，约20秒处可见农田场景。节目来源、拍摄地点及标题所述内容未由本档案独立核实。",
+      "description_basis": "video_visible_text_and_sampled_frames_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_02",
+      "media_type": "image",
+      "file_path": "assets/1006160000010ne7f0236.jpg",
+      "title": "1006160000010ne7f0236.jpg",
+      "description": "湖面前景与岸边树木、传统样式楼阁同框；楼阁具体名称及拍摄地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_03",
+      "media_type": "image",
+      "file_path": "assets/31528473_133032576107_2.jpg",
+      "title": "31528473_133032576107_2.jpg",
+      "description": "树木掩映下的传统样式建筑，画面可见屋檐、木构立面和院落；建筑身份及拍摄地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_04",
+      "media_type": "image",
+      "file_path": "assets/4b84-htwhfzr8793445.jpg",
+      "title": "4b84-htwhfzr8793445.jpg",
+      "description": "宽阔水面、岸边绿地及中式楼阁构成的远景；地点和建筑身份未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_05",
+      "media_type": "image",
+      "file_path": "assets/lakeside_architecture_02.png",
+      "title": "lakeside_architecture_02.png",
+      "description": "水岸一侧可见中式样式建筑、树木和多艘彩色船只；地点及船只用途未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_06",
+      "media_type": "image",
+      "file_path": "assets/lake_island_04.jpg",
+      "title": "lake_island_04.jpg",
+      "description": "水面、绿植覆盖的岛状区域、建筑和远处桥梁同框；具体地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_07",
+      "media_type": "image",
+      "file_path": "assets/linqing_cat_poster_03.png",
+      "title": "linqing_cat_poster_03.png",
+      "description": "海报画面有一只白猫及‘猫在临清’文字；海报来源和文案所指的具体活动未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_08",
+      "media_type": "image",
+      "file_path": "assets/OIP-C.jpg",
+      "title": "OIP-C.jpg",
+      "description": "室内画面中两人展示多张带彩色图样的纸本作品，背景也悬挂有类似图样；作品名称、人物身份及地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_09",
+      "media_type": "image",
+      "file_path": "assets/OIP-C.webp",
+      "title": "OIP-C.webp",
+      "description": "室内有两人和多张彩色纸本图样，画面呈现展示或整理作品的场景；人物身份、作品名称及地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_10",
+      "media_type": "image",
+      "file_path": "assets/park_autumn_01.jpg",
+      "title": "park_autumn_01.jpg",
+      "description": "高处视角的水域、岛状绿地、树木和园林建筑；树叶呈现黄绿色；地点及季节拍摄时间未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_11",
+      "media_type": "image",
+      "file_path": "assets/R-C.jpg",
+      "title": "R-C.jpg",
+      "description": "传统样式建筑的局部近景，匾额上可辨‘山陕会馆’字样；图片来源、匾额对应地点及建筑现状未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    },
+    {
+      "id": "fixture_asset_12",
+      "media_type": "image",
+      "file_path": "assets/屏幕截图 2026-11-11 170627.png",
+      "title": "屏幕截图 2026-11-11 170627.png",
+      "description": "浅色矩形展陈物表面可见纹样，数件物品放置于室内展示台；物品名称、材质和展馆地点未核实。",
+      "description_basis": "direct_visual_observation_unverified",
+      "source_url": null,
+      "source_ids": [],
+      "fact_refs": [],
+      "media_caption": "",
+      "request_match": {
+        "status": "uncertain",
+        "evidence": "本档案为混合素材技术测试，未核验主题来源"
+      },
+      "license_status": "unknown",
+      "license": "测试素材；授权状态未核验",
+      "keywords": [],
+      "uncertainties": [
+        "没有随素材提供来源文章或授权证明",
+        "地点、历史及拍摄时间未核实"
+      ]
+    }
+  ]
+}

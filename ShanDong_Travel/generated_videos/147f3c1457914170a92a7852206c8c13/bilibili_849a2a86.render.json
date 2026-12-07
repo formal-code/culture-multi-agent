@@ -1,0 +1,1014 @@
+{
+  "renderer_version": "2.5",
+  "platform": "bilibili",
+  "style": "bilibili",
+  "aspect_ratio": "16:9",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 20,
+  "total_frames": 1200,
+  "duration_seconds": 60.0,
+  "title_seconds": 3.0,
+  "validation": {
+    "full_decode_verified": true,
+    "decoded_frames": 1200,
+    "timeline_checked": true,
+    "caption_text_preserved": true,
+    "visual_audit": {
+      "events": [],
+      "suppressed_events": 0,
+      "samples_checked": 120,
+      "sample_interval_seconds": 0.5,
+      "method": "encoded_grayscale_foreground_samples_with_added_text_masked",
+      "limits": "抽样会漏过短暂异常；夜景和固定机位可能正常。相似画面不等于解码故障；不做OCR或事实判断。"
+    },
+    "checked_caption_layouts": 9,
+    "subtitle_geometry_verified": true,
+    "method": "shared_render_geometry_not_OCR",
+    "final_mux_full_decode_verified": true,
+    "audio_duration_verified": true
+  },
+  "source_decode_events": [],
+  "reuse_check": {
+    "assets": [
+      {
+        "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+        "segment_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "duration_seconds": 60.0,
+        "fraction": 1.0,
+        "media_type": "video",
+        "frequent_reuse": true
+      }
+    ],
+    "longest_same_source_seconds": 60.0,
+    "policy": "reuse_permitted_report_only_not_rejected"
+  },
+  "performance": {
+    "preflight_seconds": 0.0025,
+    "planning_seconds": 0.046,
+    "encoding_seconds": 292.5943,
+    "validation_seconds": 1.5474,
+    "total_seconds": 294.1902,
+    "cache_activity": {
+      "preflight_hits": 1,
+      "preflight_misses": 0,
+      "image_hits": 0,
+      "image_misses": 0,
+      "video_read_retries": 0
+    },
+    "cache_state": {
+      "preflight": {
+        "entries": 1,
+        "bytes": 1525,
+        "max_entries": 128,
+        "max_bytes": 8388608
+      },
+      "images": {
+        "entries": 0,
+        "bytes": 0,
+        "max_entries": 12,
+        "max_bytes": 100663296
+      }
+    },
+    "cache_lifetime": "process_only_stat_identity_invalidation",
+    "memory_limits": "cache_limits_not_total_process_memory_limit_no_full_video_frame_cache",
+    "tts_prepare_seconds": 19.455,
+    "total_with_tts_seconds": 315.0047
+  },
+  "segments": [
+    {
+      "no": 1,
+      "start_frame": 0,
+      "end_frame": 240,
+      "shots": [
+        {
+          "asset_id": "asset_53b21b75b5ac00fa",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+          "media_type": "video",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 0,
+          "end_frame": 240,
+          "video_start_seconds": 0.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            2560,
+            1440
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 240,
+          "text": "第一视角切入，龙舟鼓点打破宁静，揭开比赛的激烈序幕。",
+          "reading_units_per_second": 1.92
+        }
+      ],
+      "selection": {
+        "no": 1,
+        "selected_asset_id": "asset_53b21b75b5ac00fa",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 35.3,
+          "qualified": true,
+          "specific_keywords": [
+            "东昌湖",
+            "江北水城",
+            "金凤广场"
+          ],
+          "generic_keywords": [
+            "聊城"
+          ],
+          "exact_phrases": [],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "asset_53b21b75b5ac00fa",
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/asset_53b21b75b5ac00fa.mp4"
+      }
+    },
+    {
+      "no": 2,
+      "start_frame": 240,
+      "end_frame": 480,
+      "shots": [
+        {
+          "asset_id": "asset_53b21b75b5ac00fa",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+          "media_type": "video",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 240,
+          "end_frame": 480,
+          "video_start_seconds": 12.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": -1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            2560,
+            1440
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 240,
+          "end_frame": 281,
+          "text": "景观与竞技并重，",
+          "reading_units_per_second": 3.41
+        },
+        {
+          "start_frame": 281,
+          "end_frame": 480,
+          "text": "这里展示了传统水城文化与现代体育的结合。",
+          "reading_units_per_second": 1.91
+        }
+      ],
+      "selection": {
+        "no": 2,
+        "selected_asset_id": "asset_53b21b75b5ac00fa",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 35.3,
+          "qualified": true,
+          "specific_keywords": [
+            "东昌湖",
+            "江北水城",
+            "金凤广场"
+          ],
+          "generic_keywords": [
+            "聊城"
+          ],
+          "exact_phrases": [],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "asset_53b21b75b5ac00fa",
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/asset_53b21b75b5ac00fa.mp4"
+      }
+    },
+    {
+      "no": 3,
+      "start_frame": 480,
+      "end_frame": 720,
+      "shots": [
+        {
+          "asset_id": "asset_53b21b75b5ac00fa",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+          "media_type": "video",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 480,
+          "end_frame": 720,
+          "video_start_seconds": 24.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            2560,
+            1440
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 480,
+          "end_frame": 530,
+          "text": "技术流拆解水花细节，",
+          "reading_units_per_second": 3.6
+        },
+        {
+          "start_frame": 530,
+          "end_frame": 720,
+          "text": "捕捉赛场内外观众的情感共鸣瞬间。",
+          "reading_units_per_second": 1.58
+        }
+      ],
+      "selection": {
+        "no": 3,
+        "selected_asset_id": "asset_53b21b75b5ac00fa",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 35.3,
+          "qualified": true,
+          "specific_keywords": [
+            "东昌湖",
+            "江北水城",
+            "金凤广场"
+          ],
+          "generic_keywords": [
+            "聊城"
+          ],
+          "exact_phrases": [],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "asset_53b21b75b5ac00fa",
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/asset_53b21b75b5ac00fa.mp4"
+      }
+    },
+    {
+      "no": 4,
+      "start_frame": 720,
+      "end_frame": 960,
+      "shots": [
+        {
+          "asset_id": "asset_53b21b75b5ac00fa",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+          "media_type": "video",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 720,
+          "end_frame": 960,
+          "video_start_seconds": 36.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": -1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            2560,
+            1440
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 720,
+          "end_frame": 790,
+          "text": "核心观点抛出：东昌湖作为载体，",
+          "reading_units_per_second": 3.71
+        },
+        {
+          "start_frame": 790,
+          "end_frame": 960,
+          "text": "承载的是城市的生命体征。",
+          "reading_units_per_second": 1.29
+        }
+      ],
+      "selection": {
+        "no": 4,
+        "selected_asset_id": "asset_53b21b75b5ac00fa",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 35.3,
+          "qualified": true,
+          "specific_keywords": [
+            "东昌湖",
+            "江北水城",
+            "金凤广场"
+          ],
+          "generic_keywords": [
+            "聊城"
+          ],
+          "exact_phrases": [],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "asset_53b21b75b5ac00fa",
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/asset_53b21b75b5ac00fa.mp4"
+      }
+    },
+    {
+      "no": 5,
+      "start_frame": 960,
+      "end_frame": 1200,
+      "shots": [
+        {
+          "asset_id": "asset_53b21b75b5ac00fa",
+          "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+          "media_type": "video",
+          "reason": "script_asset",
+          "layout": "near_ratio_fill",
+          "preserve_full": false,
+          "start_frame": 960,
+          "end_frame": 1200,
+          "video_start_seconds": 48.0,
+          "motion_start": 0.0,
+          "motion_end": 1.0,
+          "motion_direction": 1,
+          "view": "overview",
+          "focus_box": null,
+          "view_size": [
+            2560,
+            1440
+          ],
+          "detail_basis": null,
+          "cut_on_caption_boundary": false,
+          "match_evidence": {
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          },
+          "content_kind": "scenery"
+        }
+      ],
+      "captions": [
+        {
+          "start_frame": 960,
+          "end_frame": 1039,
+          "text": "总结陈词：赛事升级为城市资产，",
+          "reading_units_per_second": 3.29
+        },
+        {
+          "start_frame": 1039,
+          "end_frame": 1200,
+          "text": "为区域文旅发展提供新范式。",
+          "reading_units_per_second": 1.49
+        }
+      ],
+      "selection": {
+        "no": 5,
+        "selected_asset_id": "asset_53b21b75b5ac00fa",
+        "reason": "script_asset",
+        "selected_evidence": {
+          "score": 35.3,
+          "qualified": true,
+          "specific_keywords": [
+            "东昌湖",
+            "江北水城",
+            "金凤广场"
+          ],
+          "generic_keywords": [
+            "聊城"
+          ],
+          "exact_phrases": [],
+          "desired_kind": "scenery",
+          "asset_kind": "scenery",
+          "conflicts": [],
+          "quality_preference": 0,
+          "basis": "upstream_text_not_visual_recognition"
+        },
+        "top_candidates": [
+          {
+            "asset_id": "asset_53b21b75b5ac00fa",
+            "score": 35.3,
+            "qualified": true,
+            "specific_keywords": [
+              "东昌湖",
+              "江北水城",
+              "金凤广场"
+            ],
+            "generic_keywords": [
+              "聊城"
+            ],
+            "exact_phrases": [],
+            "desired_kind": "scenery",
+            "asset_kind": "scenery",
+            "conflicts": [],
+            "quality_preference": 0,
+            "basis": "upstream_text_not_visual_recognition"
+          }
+        ],
+        "declared_asset": "assets/asset_53b21b75b5ac00fa.mp4"
+      }
+    }
+  ],
+  "substitutions": [],
+  "warnings": [
+    "同一素材覆盖 5 个分镜、约 100% 时长；按允许复用规则继续生成。"
+  ],
+  "material_checks": [
+    {
+      "asset_id": "asset_53b21b75b5ac00fa",
+      "file_path": "F:\\山东文旅agent\\短视频一键适配\\ShanDong_Travel\\generated_videos\\147f3c1457914170a92a7852206c8c13\\source\\a_delivery\\assets\\asset_53b21b75b5ac00fa.mp4",
+      "media_type": "video",
+      "width": 2560,
+      "height": 1440,
+      "content_kind": "scenery",
+      "preserve_full": false,
+      "quality": {
+        "method": "sampled_pixels_and_decode",
+        "samples": [
+          {
+            "frame_index": 0,
+            "readable": true,
+            "brightness": 104.34,
+            "luminance_std": 84.14,
+            "edge_energy": 450.83,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 287,
+            "readable": true,
+            "brightness": 105.13,
+            "luminance_std": 65.06,
+            "edge_energy": 646.21,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 574,
+            "readable": true,
+            "brightness": 113.73,
+            "luminance_std": 59.62,
+            "edge_energy": 738.9,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 862,
+            "readable": true,
+            "brightness": 139.79,
+            "luminance_std": 51.19,
+            "edge_energy": 670.98,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          },
+          {
+            "frame_index": 1149,
+            "readable": true,
+            "brightness": 139.22,
+            "luminance_std": 60.21,
+            "edge_energy": 655.27,
+            "near_black": false,
+            "near_white": false,
+            "nearly_uniform": false,
+            "softness_suspected": false
+          }
+        ],
+        "decode_failures": 0,
+        "full_decode_verified": false,
+        "sampled_motion": {
+          "max_difference": 83.854,
+          "status": "sampled_changes",
+          "basis": "five_sparse_positions_not_full_source_motion_analysis"
+        },
+        "source_size": [
+          2560,
+          1440
+        ],
+        "content_kind_basis": "upstream_text_rules"
+      },
+      "quality_notes": [],
+      "focus_box": null,
+      "target_upscale_factor": 0.75,
+      "severe_upscale_suspected": false,
+      "used": true
+    }
+  ],
+  "preflight_method": "images_fully_decoded_videos_sampled_up_to_5_positions",
+  "quality_limits": "像素指标只作疑似问题提示；素材类别来自上游文字，不识别主体、文字或真实地点。",
+  "text_cleaning_notice": "仅画面显示清理不支持的装饰符号；输入JSON不改写。",
+  "caption_preferred_seconds": 2.2,
+  "transition_method": "current_scene_dip_no_previous_picture_under_new_caption",
+  "detail_policy": "optional_upstream_focus_box_only_overview_kept",
+  "style_basis": "project_presets_not_platform_official_rules",
+  "semantic_recognition": false,
+  "audio": "tts",
+  "tts": {
+    "provider": "dashscope.audio.tts_v2.SpeechSynthesizer",
+    "model": "qwen-audio-3.0-tts-plus",
+    "voice": "longanlingxin",
+    "sample_rate": 24000,
+    "channels": 1,
+    "alignment": "measured_short_phrase_audio_not_word_timestamps",
+    "speed_policy": "provider_default_then_pitch_preserving_atempo_max_1.12",
+    "pause_seconds": 0.12,
+    "tail_seconds": 0.25,
+    "pause_policy": {
+      "version": "semantic_slack_v1",
+      "strategy": "redistribute_existing_tail_at_existing_phrase_boundaries",
+      "inserted_pause_limits_seconds": {
+        "continuation": 0.12,
+        "sentence": 0.4,
+        "question": 0.55,
+        "observation": 1.6
+      },
+      "ordinary_ending_reserve_seconds": 0.6,
+      "observation_ending_reserve_seconds": 1.6,
+      "includes_provider_internal_silence": false
+    },
+    "provider_calls": 9,
+    "cache_hits": 0,
+    "segments": [
+      {
+        "no": 1,
+        "original_duration_seconds": 12,
+        "actual_duration_seconds": 12,
+        "extended": false,
+        "natural_audio_seconds": 5.5119,
+        "tempo_factor": 1.0,
+        "start_sample": 0,
+        "end_sample": 288000,
+        "vo_empty": false,
+        "pause_allocation": {
+          "policy_version": "semantic_slack_v1",
+          "status": "unchanged",
+          "baseline_tail_samples": 155715,
+          "baseline_tail_seconds": 6.488125,
+          "final_tail_samples": 155715,
+          "final_tail_seconds": 6.488125,
+          "redistributed_samples": 0,
+          "redistributed_seconds": 0.0,
+          "reserved_tail_samples": 14400,
+          "boundary_kinds": [
+            "sentence"
+          ],
+          "internal_gap_samples": [],
+          "limited_by_boundary_caps": true
+        },
+        "units": [
+          {
+            "text": "第一视角切入，龙舟鼓点打破宁静，揭开比赛的激烈序幕。",
+            "cache_key": "e1894845e0039766d01b9fd83d63acd79e027846561870a9886c59658f75f34d",
+            "cache_hit": false,
+            "start_sample": 0,
+            "end_sample": 132285,
+            "start_seconds": 0.0,
+            "end_seconds": 5.5119,
+            "pause_after_samples": 155715,
+            "pause_after_seconds": 6.488125,
+            "pause_kind": "sentence"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "original_duration_seconds": 12,
+        "actual_duration_seconds": 12,
+        "extended": false,
+        "natural_audio_seconds": 6.0237,
+        "tempo_factor": 1.0,
+        "start_sample": 288000,
+        "end_sample": 576000,
+        "vo_empty": false,
+        "pause_allocation": {
+          "policy_version": "semantic_slack_v1",
+          "status": "unchanged",
+          "baseline_tail_samples": 143431,
+          "baseline_tail_seconds": 5.976292,
+          "final_tail_samples": 143431,
+          "final_tail_seconds": 5.976292,
+          "redistributed_samples": 0,
+          "redistributed_seconds": 0.0,
+          "reserved_tail_samples": 14400,
+          "boundary_kinds": [
+            "continuation",
+            "sentence"
+          ],
+          "internal_gap_samples": [
+            2880
+          ],
+          "limited_by_boundary_caps": true
+        },
+        "units": [
+          {
+            "text": "景观与竞技并重，",
+            "cache_key": "4d51418f285353d99db4c000ce2984b57ce5896ba2ca3aaa78310c61a075aeb2",
+            "cache_hit": false,
+            "start_sample": 288000,
+            "end_sample": 333767,
+            "start_seconds": 12.0,
+            "end_seconds": 13.907,
+            "pause_after_samples": 2880,
+            "pause_after_seconds": 0.12,
+            "pause_kind": "continuation"
+          },
+          {
+            "text": "这里展示了传统水城文化与现代体育的结合。",
+            "cache_key": "82c9548567e96c9f16477c06a9f2163ca1ab246aaeb32585f95dffb23216857a",
+            "cache_hit": false,
+            "start_sample": 336647,
+            "end_sample": 432569,
+            "start_seconds": 14.027,
+            "end_seconds": 18.0237,
+            "pause_after_samples": 143431,
+            "pause_after_seconds": 5.976292,
+            "pause_kind": "sentence"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "original_duration_seconds": 12,
+        "actual_duration_seconds": 12,
+        "extended": false,
+        "natural_audio_seconds": 5.6057,
+        "tempo_factor": 1.0,
+        "start_sample": 576000,
+        "end_sample": 864000,
+        "vo_empty": false,
+        "pause_allocation": {
+          "policy_version": "semantic_slack_v1",
+          "status": "unchanged",
+          "baseline_tail_samples": 153462,
+          "baseline_tail_seconds": 6.39425,
+          "final_tail_samples": 153462,
+          "final_tail_seconds": 6.39425,
+          "redistributed_samples": 0,
+          "redistributed_seconds": 0.0,
+          "reserved_tail_samples": 14400,
+          "boundary_kinds": [
+            "continuation",
+            "sentence"
+          ],
+          "internal_gap_samples": [
+            2880
+          ],
+          "limited_by_boundary_caps": true
+        },
+        "units": [
+          {
+            "text": "技术流拆解水花细节，",
+            "cache_key": "c09e320c764c501e2428565992a4c9c824c2ebece678bf067be625f02f0d09e9",
+            "cache_hit": false,
+            "start_sample": 576000,
+            "end_sample": 633052,
+            "start_seconds": 24.0,
+            "end_seconds": 26.3772,
+            "pause_after_samples": 2880,
+            "pause_after_seconds": 0.12,
+            "pause_kind": "continuation"
+          },
+          {
+            "text": "捕捉赛场内外观众的情感共鸣瞬间。",
+            "cache_key": "27cb07392fe7a4a8bc489397a27835391f6c17f1c74eddd7323086eeebb97461",
+            "cache_hit": false,
+            "start_sample": 635932,
+            "end_sample": 710538,
+            "start_seconds": 26.4972,
+            "end_seconds": 29.6058,
+            "pause_after_samples": 153462,
+            "pause_after_seconds": 6.39425,
+            "pause_kind": "sentence"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "original_duration_seconds": 12,
+        "actual_duration_seconds": 12,
+        "extended": false,
+        "natural_audio_seconds": 6.076,
+        "tempo_factor": 1.0,
+        "start_sample": 864000,
+        "end_sample": 1152000,
+        "vo_empty": false,
+        "pause_allocation": {
+          "policy_version": "semantic_slack_v1",
+          "status": "unchanged",
+          "baseline_tail_samples": 142177,
+          "baseline_tail_seconds": 5.924042,
+          "final_tail_samples": 142177,
+          "final_tail_seconds": 5.924042,
+          "redistributed_samples": 0,
+          "redistributed_seconds": 0.0,
+          "reserved_tail_samples": 14400,
+          "boundary_kinds": [
+            "continuation",
+            "sentence"
+          ],
+          "internal_gap_samples": [
+            2880
+          ],
+          "limited_by_boundary_caps": true
+        },
+        "units": [
+          {
+            "text": "核心观点抛出：东昌湖作为载体，",
+            "cache_key": "ed204248389d71fbbde481105f905ed243ee5d151e8884e446812c79c8b69451",
+            "cache_hit": false,
+            "start_sample": 864000,
+            "end_sample": 944249,
+            "start_seconds": 36.0,
+            "end_seconds": 39.3437,
+            "pause_after_samples": 2880,
+            "pause_after_seconds": 0.12,
+            "pause_kind": "continuation"
+          },
+          {
+            "text": "承载的是城市的生命体征。",
+            "cache_key": "d6db96dc0b881be779c8b33cff08d11350b6b8fc6df7e71394bc449f4a93d0da",
+            "cache_hit": false,
+            "start_sample": 947129,
+            "end_sample": 1009823,
+            "start_seconds": 39.4637,
+            "end_seconds": 42.076,
+            "pause_after_samples": 142177,
+            "pause_after_seconds": 5.924042,
+            "pause_kind": "sentence"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "original_duration_seconds": 12,
+        "actual_duration_seconds": 12,
+        "extended": false,
+        "natural_audio_seconds": 6.8074,
+        "tempo_factor": 1.0,
+        "start_sample": 1152000,
+        "end_sample": 1440000,
+        "vo_empty": false,
+        "pause_allocation": {
+          "policy_version": "semantic_slack_v1",
+          "status": "unchanged",
+          "baseline_tail_samples": 124622,
+          "baseline_tail_seconds": 5.192583,
+          "final_tail_samples": 124622,
+          "final_tail_seconds": 5.192583,
+          "redistributed_samples": 0,
+          "redistributed_seconds": 0.0,
+          "reserved_tail_samples": 14400,
+          "boundary_kinds": [
+            "continuation",
+            "sentence"
+          ],
+          "internal_gap_samples": [
+            2880
+          ],
+          "limited_by_boundary_caps": true
+        },
+        "units": [
+          {
+            "text": "总结陈词：赛事升级为城市资产，",
+            "cache_key": "4240433c0c21888ef191708c69cde5498c8082ed24ec643b10e91deb31918e13",
+            "cache_hit": false,
+            "start_sample": 1152000,
+            "end_sample": 1243534,
+            "start_seconds": 48.0,
+            "end_seconds": 51.8139,
+            "pause_after_samples": 2880,
+            "pause_after_seconds": 0.12,
+            "pause_kind": "continuation"
+          },
+          {
+            "text": "为区域文旅发展提供新范式。",
+            "cache_key": "632f9fa04b7ec37a83fa8e13738a218a8a4c7cdff130707b7a1ace59bbe3aead",
+            "cache_hit": false,
+            "start_sample": 1246414,
+            "end_sample": 1315378,
+            "start_seconds": 51.9339,
+            "end_seconds": 54.8074,
+            "pause_after_samples": 124622,
+            "pause_after_seconds": 5.192583,
+            "pause_kind": "sentence"
+          }
+        ]
+      }
+    ],
+    "original_total_duration_seconds": 60,
+    "actual_total_duration_seconds": 60.0,
+    "final_decoded_audio_samples": 1440000
+  }
+}

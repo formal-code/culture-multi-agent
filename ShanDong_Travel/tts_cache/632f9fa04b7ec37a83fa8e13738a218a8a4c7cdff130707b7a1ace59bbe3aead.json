@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "为区域文旅发展提供新范式。",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "632f9fa04b7ec37a83fa8e13738a218a8a4c7cdff130707b7a1ace59bbe3aead",
+  "samples": 68964,
+  "sha256": "562dc8dee0e6412ba62766f75712d25d179755794c954ad95db37d9a22e6545e"
+}

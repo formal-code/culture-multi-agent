@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "观览！东昌湖游船往来密集，水上观光氛围正浓～",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "923477433e3c71a9349d334fa11040fcdfad4f4568cf5c47f17c923e31aca6dd",
+  "samples": 110969,
+  "sha256": "89e914491fd23396a956fba6fc5d10693f7f05a7aeb7dd719f747dad83760726"
+}

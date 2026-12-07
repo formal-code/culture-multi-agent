@@ -12,12 +12,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 
-PLATFORM_SPECS = {
-    "douyin": {"aspect_ratio": "9:16", "style": "开头有吸引力、节奏明快、口语简洁"},
-    "kuaishou": {"aspect_ratio": "9:16", "style": "表达自然亲切、生活化、实在"},
-    "xiaohongshu": {"aspect_ratio": "3:4", "style": "信息清晰、有体验感，适合旅行分享"},
-}
-
+from platform_config import PLATFORM_SPECS
 
 def _require(condition: bool, message: str) -> None:
     if not condition:
@@ -93,16 +88,22 @@ def build_prompt(
         ],
         "required_output_shape": {
             "platforms": {
-                "douyin": {
+                platform: {
                     "title": "string",
                     "body": "string",
                     "hashtags": ["string"],
                     "segments": [
-                        {"no": 1, "duration": 8, "vo": "string", "subtitle": "string", "visual": "string"}
+                        {
+                            "no": source["no"],
+                            "duration": source["duration"],
+                            "vo": "string",
+                            "subtitle": "string",
+                            "visual": "string",
+                        }
+                        for source in script["segments"]
                     ],
-                },
-                "kuaishou": "与 douyin 相同字段",
-                "xiaohongshu": "与 douyin 相同字段",
+                }
+                for platform in PLATFORM_SPECS
             }
         },
     }
@@ -130,7 +131,8 @@ def _assemble_output(
     _require(isinstance(platform_results, dict), "模型结果缺少 platforms 对象")
     _require(
         set(platform_results) == set(PLATFORM_SPECS),
-        "模型结果的 platforms 必须恰好包含 douyin、kuaishou、xiaohongshu",
+        "模型结果的 platforms 必须恰好包含："
+        + "、".join(PLATFORM_SPECS),
     )
 
     source_segments = source_script["segments"]

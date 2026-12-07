@@ -1,0 +1,14 @@
+{
+  "schema": "bailian-tts-pcm-1",
+  "model": "qwen-audio-3.0-tts-plus",
+  "voice": "longanlingxin",
+  "endpoint": "wss://ws-5bzdd4psgp3q9wue.cn-beijing.maas.aliyuncs.com/api-ws/v1/inference",
+  "text": "承载的是城市的生命体征。",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "provider_speech_rate": "default",
+  "key": "d6db96dc0b881be779c8b33cff08d11350b6b8fc6df7e71394bc449f4a93d0da",
+  "samples": 62694,
+  "sha256": "da332995957048b1c9be8ef17ff33ca6e3a76b710aaff8bd8ed19c8b1ebeefab"
+}

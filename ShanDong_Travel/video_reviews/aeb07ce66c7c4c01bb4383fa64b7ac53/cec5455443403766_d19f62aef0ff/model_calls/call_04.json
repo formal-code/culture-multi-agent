@@ -1,0 +1,26 @@
+{
+  "stage": "音频理解_002",
+  "call": 4,
+  "model": "qwen3.8-omni-flash",
+  "answer": "```json\n{\n  \"accessed\": true,\n  \"transcript\": \"古城墙倒映水面，慢生活就在聊城东昌湖。\",\n  \"sound_description\": \"清晰的女声旁白，语速平缓，无背景音乐及环境噪音。\",\n  \"uncertainty\": []\n}\n```",
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 481,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 70
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 72,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 409
+    }
+  },
+  "elapsed_seconds": 2.02
+}

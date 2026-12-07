@@ -1,0 +1,284 @@
+{
+  "analyses": [
+    {
+      "script_id": "cand_2",
+      "dimensions": {
+        "factual_reliability": {
+          "findings": [
+            {
+              "statement": "脚本主张东昌湖风景区内有‘樱花山’且春季樱花盛开。来源标题明确提及该地点与景象，支持脚本描述。",
+              "basis_type": "source_statement",
+              "claim_status": "有支持",
+              "topic_basis": null,
+              "reasoning_summary": "来源 source_7955eaeb5db4 标题直接陈述‘东昌湖风景区樱花山樱花盛开’，与脚本 voiceover 完全对应。",
+              "applicability": "适用于春季赏花主题内容创作。",
+              "limitations": "仅依据新闻标题，未核实具体地理位置坐标或花期持续时间。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "1.voiceover",
+                  "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_7955eaeb5db4",
+                  "quote": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+                  "relation": "supports"
+                }
+              ]
+            },
+            {
+              "statement": "脚本主张秋日东昌湖有雾景，呈现水云相映风光。来源标题提及‘雾染东昌湖’，支持该季节特征描述。",
+              "basis_type": "source_statement",
+              "claim_status": "有支持",
+              "topic_basis": null,
+              "reasoning_summary": "来源 source_13c5756a7d40 标题为‘雾染东昌湖 秋在水云间’，证实秋季雾景存在。",
+              "applicability": "适用于秋季自然风光类视频素材。",
+              "limitations": "依赖媒体报道标题，未确认雾气出现的具体气象条件或频率。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "2.voiceover",
+                  "quote": "秋雾漫湖，水云相映，江北水城水墨初秋～"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_13c5756a7d40",
+                  "quote": "雾染东昌湖 秋在水云间",
+                  "relation": "supports"
+                }
+              ]
+            },
+            {
+              "statement": "脚本将‘冬湖冰封’与‘黄昏收船’并置。来源分别支持冰封候鸟和黄昏收船，但同框真实性待核实。",
+              "basis_type": "inference",
+              "claim_status": "暂无法确认",
+              "topic_basis": null,
+              "reasoning_summary": "来源 source_210dd258b568 支持冬季冰封候鸟，source_5e357c0d05db 支持黄昏收船，但未证实两者同时发生。",
+              "applicability": "适用于冬季景观剪辑，需注意季节逻辑一致性。",
+              "limitations": "缺乏单一来源证实冰封期仍有渔船在黄昏作业，可能存在时间线冲突。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "3.voiceover",
+                  "quote": "冬湖冰封，候鸟翩跹；黄昏收船，落日温柔～"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_210dd258b568",
+                  "quote": "冰封东昌湖 候鸟舞翩跹",
+                  "relation": "supports"
+                },
+                {
+                  "evidence_id": "source_5e357c0d05db",
+                  "quote": "黄昏时分 收船归来 落日下的东昌湖",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "核实冬季冰封期是否仍有渔船作业，或调整文案区分不同冬日场景。",
+              "rationale": "避免将不同时间段景象（冰封 vs 行船）混淆，确保事实逻辑严谨。",
+              "based_on_findings": [
+                3
+              ],
+              "prerequisites": "需查阅当地水利或渔业部门关于冬季湖面管理的公告。",
+              "limitations": "若无官方记录，建议改为蒙太奇手法表现冬日不同时刻。"
+            }
+          ],
+          "open_questions": [
+            "东昌湖完全冰封期间是否允许或存在渔船出航作业？"
+          ]
+        },
+        "target_audience": {
+          "findings": [
+            {
+              "statement": "脚本采用‘快看！’‘新去处’等口语化表达，适配大众游客寻求轻松休闲内容的偏好。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "结合简报‘轻松活泼’风格要求，脚本用词简洁明快，符合大众游客浏览习惯。",
+              "applicability": "适用于抖音、快手等短视频平台的大众传播。",
+              "limitations": "仅为基于文本风格的推断，未实际测试用户留存数据。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "hook",
+                  "quote": "快看！樱花山的春天来了～"
+                }
+              ],
+              "citations": []
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "保持口语化旁白，增加互动性提问以增强大众游客代入感。",
+              "rationale": "延续轻松风格可能提升普通观众的观看兴趣。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需确保配音语调与文案风格一致。",
+              "limitations": "效果取决于具体演绎方式，非文案本身能保证。"
+            }
+          ],
+          "open_questions": []
+        },
+        "local_distinctiveness": {
+          "findings": [
+            {
+              "statement": "脚本通过‘樱花山’‘秋雾’‘冬鸟’展现东昌湖四季 distinct 景观，体现‘江北水城’多变风貌。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": "evergreen_inference",
+              "reasoning_summary": "脚本选取四季典型意象，结合来源中‘江北水城’定位，突出地域季节性特色。",
+              "applicability": "适用于强调目的地全季旅游价值的宣传。",
+              "limitations": "四季景观非东昌湖独有，需依靠画面质感强化独特性。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "core_idea",
+                  "quote": "四时湖光"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "WEB-3640ea153307f9d1",
+                  "quote": "“江北水城”——聊城...集中体现了聊城“水、古、文”的特色",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "在画面中强化‘城湖相依’的构图，突显江北水城独有的地理格局。",
+              "rationale": "视觉上的城湖一体是东昌湖区别于其他湖泊的核心特征。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需拍摄包含古城墙与湖面同框的广角镜头。",
+              "limitations": "受天气和拍摄点位限制，可能难以完美呈现。"
+            }
+          ],
+          "open_questions": []
+        },
+        "opening_hook": {
+          "findings": [
+            {
+              "statement": "开场使用感叹句‘快看！’配合春季花讯，可能在短时间内建立期待感。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "脚本前 5 秒利用强语气词和具体花讯，符合短视频黄金 3 秒法则的创作逻辑。",
+              "applicability": "适用于需要快速抓住注意力的信息流环境。",
+              "limitations": "实际吸引力受画面色彩和音乐节奏影响较大。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "opening_shots_overlapping_5_seconds.0.full_shot_text.voiceover",
+                  "quote": "春樱开啦！东昌湖樱花山，踏青赏花新去处～"
+                }
+              ],
+              "citations": []
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "确保开场画面即为樱花盛放特写，实现视听同步冲击。",
+              "rationale": "文案承诺了视觉内容，画面需立即兑现以维持观众兴趣。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "素材库中需有高清晰度的樱花近景镜头。",
+              "limitations": "若素材画质不佳，可能削弱开场效果。"
+            }
+          ],
+          "open_questions": []
+        },
+        "material_feasibility": {
+          "findings": [
+            {
+              "statement": "脚本所需三个季节镜头素材文件均显示可用，但授权状态均为未知，存在版权风险。",
+              "basis_type": "programmatic_check",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "MATCHECK 显示 9 项素材本地可用，但警告栏指出所有素材‘未提供授权说明’。",
+              "applicability": "适用于内部审片阶段，发布前必须解决授权问题。",
+              "limitations": "仅检查文件状态，未核实素材内容与脚本描述的匹配度。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "shots.1.visual",
+                  "quote": "文章介绍聊城东昌湖风景区樱花山樱花盛开..."
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "MATCHECK",
+                  "quote": "已声明素材 9 项；本地文件可用 9 项...存在待处理警示 9 项。",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "立即联系素材提供方获取书面使用授权，或替换为免版权素材。",
+              "rationale": "避免发布后因版权纠纷导致视频下架或法律风险。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需明确素材原始来源及版权归属。",
+              "limitations": "若无法获得授权，需重新拍摄或寻找替代方案。"
+            }
+          ],
+          "open_questions": []
+        },
+        "topic_relevance": {
+          "findings": [
+            {
+              "statement": "脚本聚焦东昌湖四季自然风光，符合简报中‘自然风光、建筑特色’的内容重点要求。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": "recent_source",
+              "reasoning_summary": "脚本涵盖春夏秋冬（隐含）景观，与近期多篇关于东昌湖季节美景的报道主题一致。",
+              "applicability": "高度契合景区介绍类的传播目标。",
+              "limitations": "未涉及具体的建筑特色细节，主要侧重自然光影。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "title",
+                  "quote": "东昌湖·四时湖光"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_7955eaeb5db4",
+                  "quote": "春日打卡新去处！东昌湖风景区樱花山樱花盛开",
+                  "relation": "supports"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "在秋冬镜头中适当带入光岳楼或古城墙元素，平衡自然与人文比重。",
+              "rationale": "响应简报中‘建筑特色’的要求，丰富画面信息量。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需确认现有素材中是否包含城湖同框画面。",
+              "limitations": "若素材缺失，可能需补充拍摄或调整文案侧重。"
+            }
+          ],
+          "open_questions": []
+        }
+      }
+    }
+  ]
+}

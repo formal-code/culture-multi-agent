@@ -12,6 +12,8 @@ import sys
 from threading import Thread
 import time
 from urllib.parse import urlsplit
+from platform_config import PLATFORM_SPECS
+from creation_request import CreationRequest, validate_script_duration
 
 ROOT = Path(__file__).resolve().parent
 EVENT_PREFIX = "TEAM_EVENT:"
@@ -243,6 +245,8 @@ def assemble_candidates(raw, facts, research, prompt, base_dir):
     """只转换交接格式，过滤无法执行的候选；不改写B的任何分镜文字。"""
     if raw.get("self_check", {}).get("mode") == "mock":
         raise ValueError("B返回了演示脚本，正式链路不接受mock")
+    request_data = research.get('_creation_request')
+    request = CreationRequest.from_dict(request_data) if request_data is not None else None
     allowed = {row["file_path"]: row for row in research["media_assets"]}
     fact_map = {f["id"]: f for f in facts["facts"]}
     asset_map = {row["file"]: row for row in facts["assets"]}
@@ -253,6 +257,8 @@ def assemble_candidates(raw, facts, research, prompt, base_dir):
             if not isinstance(cid, str) or not cid or cid in seen_ids:
                 raise ValueError("候选编号无效或重复")
             script = candidate["script"]
+            if request:
+                validate_script_duration(script, request.duration_seconds, label='B候选脚本')
             segments = script["segments"]
             total = script["total_duration"]
             if type(total) is not int or total <= 0 or not isinstance(segments, list) or not segments:
@@ -303,7 +309,7 @@ def assemble_candidates(raw, facts, research, prompt, base_dir):
         "brief": {
             "spot_name": topic, "city": research.get("city") or "聊城", "province": "山东",
             "target_audience": None, "communication_goal": "",
-            "target_platforms": ["douyin", "kuaishou", "xiaohongshu"],
+            "target_platforms": list(PLATFORM_SPECS),
             "target_duration_sec": candidates[0]["script"]["total_duration"],
         },
         "candidates": candidates, "facts": source_facts, "sources": sources,
@@ -316,6 +322,10 @@ def assemble_candidates(raw, facts, research, prompt, base_dir):
             "B的self_check及needs_review记录仅供检查，不是C的评分或最终结论。"
         ),
     }
+    if request:
+        result['brief'].update(request.to_evaluation_brief())
+        # c_bridge already appends the complete canonical prompt once.
+        result['brief']['communication_goal'] = f'{request.purpose}；表达风格：{request.style}'
     # 在联网测评前用C自己的schema做离线结构校验。
     from evaluation_agent.input_adapter import parse_planner
     parse_planner(result)
@@ -331,8 +341,11 @@ def plan_with_b(prompt, research, on_progress=None):
     if not os.getenv("LLM_API_KEY", "").strip():
         raise ValueError("请配置B的LLM_API_KEY；不会回退到mock脚本")
     delivery, planning = Path(handoff["delivery_dir"]), Path(handoff["planning_dir"])
-    result = run_worker("b", {"prompt": prompt, "delivery": str(delivery),
-                              "planning": str(planning)},
+    payload = {"prompt": prompt, "delivery": str(delivery), "planning": str(planning)}
+    if research.get('_creation_request') is not None:
+        request = CreationRequest.from_dict(research['_creation_request'])
+        payload['creation_request'] = request.to_dict()
+    result = run_worker("b", payload,
                         timeout=20*60, on_progress=on_progress)
     raw, facts = read_json(result["raw_path"]), read_json(result["facts_path"])
     candidates = assemble_candidates(raw, facts, research, prompt, delivery)

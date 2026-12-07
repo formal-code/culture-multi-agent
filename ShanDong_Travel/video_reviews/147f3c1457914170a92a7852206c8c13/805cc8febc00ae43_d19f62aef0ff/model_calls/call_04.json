@@ -1,0 +1,26 @@
+{
+  "stage": "音频理解_002",
+  "call": 4,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\"accessed\": true, \"transcript\": \"技术流拆解水花细节，捕捉赛场内外观众的情感共鸣瞬间。核心观点抛出：东昌湖作为载体，承载的……\", \"sound_description\": \"女声旁白朗读文案，语速平稳，无明显背景音乐或环境噪音。在“情感共鸣瞬间”后有较长停顿（约6秒），随后继续朗读至句尾中断。\", \"uncertainty\": []}",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 553,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 92
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 142,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 411
+    }
+  },
+  "elapsed_seconds": 6.9
+}

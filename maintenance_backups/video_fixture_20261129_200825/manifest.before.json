@@ -1,0 +1,50 @@
+{
+  "schema_version": "dev-fixture-1",
+  "task_id": "shandong_mixed_media_fixture_20261121",
+  "topic": "山东文旅混合素材拼接测试",
+  "prompt": "使用这套混合主题素材测试候选筛选、多平台适配和视频拼接。不要把图片或视频推定为同一地点，不要补充来源未提供的历史、地点、人物或服务事实；新闻视频中的标题只按画面可见文字记录，不视为独立核实的事实。",
+  "fixture_kind": "mixed_topic_technical_test_fixture",
+  "artifacts": {
+    "research": {
+      "path": "research.json",
+      "task_id": "shandong_mixed_media_fixture_20261121"
+    },
+    "candidates": {
+      "path": "candidate_scripts.json",
+      "task_id": "shandong_mixed_media_fixture_20261121"
+    },
+    "selected": {
+      "path": "selected_script.json",
+      "task_id": "shandong_mixed_media_fixture_20261121"
+    },
+    "adaptations": {
+      "path": "platform_adaptations.json",
+      "task_id": "shandong_mixed_media_fixture_20261121"
+    }
+  },
+  "checksums": {
+    "assets/03202202V1Y3.mp4": "1563dfafc36cf568ea5bbc7fa629d00aea25cd915911f7aa6b3d2639f10e5b6b",
+    "assets/1006160000010ne7f0236.jpg": "9bd2f8007d72bd844c0704fd44afba807728a5f350c07fc659a0df0255b26a1b",
+    "assets/31528473_133032576107_2.jpg": "65e7e4026166eba07834b28228635980bcf93998e12f2dda059e34b22c2434e2",
+    "assets/4b84-htwhfzr8793445.jpg": "4135d5623ab48effe2b03e470028c51768621e03821d1d011a7aa4ab92116b24",
+    "assets/lake_island_04.jpg": "1e3a92b8109ab6b1237e85c33fb9835d70f6358e2d6aebb39adca84034e9c76c",
+    "assets/lakeside_architecture_02.png": "714bd05de5a842b14375f430abfcd618792abfd2418276ff7cf16b2db523eea9",
+    "assets/linqing_cat_poster_03.png": "199a7853fd40f299365c54f10fd815ea639b889c85bf3aca099f2f910b71e1f4",
+    "assets/OIP-C.jpg": "a0369a30f70604910a71c1591dea557d1b13e2167b418b03f8c56e26b051689b",
+    "assets/OIP-C.webp": "88e2ff09f2928fec690969b6b8d747c72d32b681b601f0a8bfd863ca4e68be30",
+    "assets/park_autumn_01.jpg": "ff362e842fbfc754f28d15d0ff58343b2dfdf253be46816cbdf552a16175b421",
+    "assets/R-C.jpg": "bdd2685daacc6ea5da0a0ccfa77905af68e862533b2736ca66d11239ad20e62f",
+    "assets/屏幕截图 2026-11-11 170627.png": "adcef1bb67e1c8eb4963bf8913aa698f9898ea00a71197f8ef31a1f125d1020e",
+    "candidate_scripts.json": "5cdf61905f6fb5924d7850671b20153b8f5dcfdaf682f9786133a56db1a21b0f",
+    "platform_adaptations.json": "b0082f1f96e4da1b3ebd5113162052af6f36b45404ef04c4a3fbdb95efe392f2",
+    "research.json": "6f5e73f5553285fb784df7224eb3086edf6e1508e0e027f9820f4b898845a461",
+    "selected_script.json": "cc7f62a15658a244158c8bbd5d604d6f3f1f7108de854df01fe601d5098fbf93"
+  },
+  "asset_count": 12,
+  "limitations": [
+    "压缩包只含媒体文件，没有来源文章、A 事实 JSON、B 原始输出或 C 真实筛选结果。",
+    "候选、预置选中脚本及平台适配均为人工测试样例。",
+    "素材属于混合主题；不得把它们表述为同一地点或连续行程。",
+    "来源、地点、历史、授权及新闻画面中标题所述内容均未在本档案独立核验。"
+  ]
+}

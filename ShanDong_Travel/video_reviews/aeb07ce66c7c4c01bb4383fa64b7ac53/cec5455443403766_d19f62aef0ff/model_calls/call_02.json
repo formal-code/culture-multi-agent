@@ -1,0 +1,26 @@
+{
+  "stage": "音频理解_001",
+  "call": 2,
+  "model": "qwen3.8-omni-flash",
+  "answer": "{\n  \"accessed\": true,\n  \"transcript\": \"观澜东昌湖游船往来密集，水上观光氛围正浓。冬日湖面素雅且静谧，水上游船项目十分受欢迎。\",\n  \"sound_description\": \"单人女声旁白，语速平稳，吐字清晰。背景安静，无明显环境音或配乐。两段话之间有约6秒的静音停顿。\",\n  \"uncertainty\": []\n}",
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 549,
+    "total_tokens": 646,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": null,
+      "rejected_prediction_tokens": null,
+      "text_tokens": 97
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 142,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": 407
+    }
+  },
+  "elapsed_seconds": 2.4
+}

@@ -1,0 +1,231 @@
+{
+  "analyses": [
+    {
+      "script_id": "cand_2",
+      "dimensions": {
+        "factual_reliability": {
+          "findings": [
+            {
+              "statement": "脚本主张 2023 中国聊城·江北水城龙舟公开赛于 5 月 27 日至 28 日在东昌湖金凤广场水域举办。",
+              "basis_type": "source_statement",
+              "claim_status": "有支持",
+              "topic_basis": null,
+              "reasoning_summary": "来源原文明确记载赛事名称、日期及地点，与脚本口播完全一致。",
+              "applicability": "适用于核实赛事基本信息准确性。",
+              "limitations": "来源未验证视频画面是否真实记录该场景。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "1.voiceover",
+                  "quote": "2023 中国聊城·江北水城龙舟公开赛正在金凤广场水域激战。"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_4fb99a035291",
+                  "quote": "5 月 27 日 -28 日，2023 中国聊城·江北水城龙舟公开赛在东昌湖金凤广场水域举办",
+                  "relation": "supports"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "保留赛事时间地点表述，无需修改。",
+              "rationale": "事实主张已有明确新闻来源支持。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "无额外前提。",
+              "limitations": "仍需确认视频素材版权授权状态。"
+            }
+          ],
+          "open_questions": []
+        },
+        "target_audience": {
+          "findings": [
+            {
+              "statement": "脚本可能适配对体育赛事或城市活力感兴趣的潜在游客。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "结合简报目标受众假设及脚本强调的“心跳”“脉搏”等活力意象推断。",
+              "applicability": "适用于评估内容情感共鸣方向。",
+              "limitations": "未进行实际用户调研，仅为创作逻辑推断。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "4.voiceover",
+                  "quote": "东昌湖不是静止的湖，是聊城奔涌的脉搏"
+                }
+              ],
+              "citations": []
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "在发布时添加#城市活力 #体育旅游标签以测试受众反馈。",
+              "rationale": "标签可辅助算法匹配兴趣人群，验证推断有效性。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需平台支持标签检索功能。",
+              "limitations": "标签效果受算法机制影响，不保证精准触达。"
+            }
+          ],
+          "open_questions": []
+        },
+        "local_distinctiveness": {
+          "findings": [
+            {
+              "statement": "脚本将龙舟赛与“江北水城”城市定位结合，体现地方文旅特色。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "脚本原文直接引用“江北水城”概念，来源标题亦印证该定位。",
+              "applicability": "适用于展现聊城独特水城文化形象。",
+              "limitations": "未深入挖掘其他独有非遗或历史细节。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "2.subtitle",
+                  "quote": "倒影晃动｜江北水城×龙舟赛"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_4fb99a035291",
+                  "quote": "精彩龙舟赛 出彩新聊城 | ...江北水城龙舟公开赛...",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "维持现有“江北水城”核心概念，无需新增生僻地名。",
+              "rationale": "该概念已具备官方报道背书且认知度较高。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "无。",
+              "limitations": "若需深化特色，需补充更多本地独家史料。"
+            }
+          ],
+          "open_questions": []
+        },
+        "opening_hook": {
+          "findings": [
+            {
+              "statement": "开篇“咚——水花炸开”利用听觉拟声词可能快速抓住注意力。",
+              "basis_type": "inference",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "脚本使用强动作动词和拟声词构建紧张感，符合短视频前 3 秒规律。",
+              "applicability": "适用于提升视频完播率潜力分析。",
+              "limitations": "实际效果依赖音效制作质量及画面剪辑节奏。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "hook",
+                  "quote": "咚——水花炸开，龙舟破浪！"
+                }
+              ],
+              "citations": []
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "确保音效文件中鼓声清晰且音量突出，配合画面卡点。",
+              "rationale": "强化听觉冲击是兑现开场吸引力的关键执行点。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需高质量现场收音或专业音效库。",
+              "limitations": "设备限制可能导致现场录音嘈杂。"
+            }
+          ],
+          "open_questions": []
+        },
+        "material_feasibility": {
+          "findings": [
+            {
+              "statement": "素材文件状态可用，但均标记为未提供授权说明，存在合规风险。",
+              "basis_type": "programmatic_check",
+              "claim_status": null,
+              "topic_basis": null,
+              "reasoning_summary": "材料检查结果显示所有视频资产文件存在，但警告栏明确指出无授权备注。",
+              "applicability": "适用于评估项目落地法律风险。",
+              "limitations": "未核实原始拍摄者是否已口头许可。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "1.visual",
+                  "quote": "文章所述视频呈现 2023 中国聊城·江北水城龙舟公开赛..."
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "MATCHECK",
+                  "quote": "已声明素材 15 项...存在待处理警示 15 项。",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "立即联系素材提供方补办书面授权文件或替换为免版权素材。",
+              "rationale": "消除版权警告是视频公开发布的必要前置条件。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需找到素材原始版权方。",
+              "limitations": "若无法获取授权，需重新拍摄或购买商用素材。"
+            }
+          ],
+          "open_questions": []
+        },
+        "topic_relevance": {
+          "findings": [
+            {
+              "statement": "脚本紧扣东昌湖龙舟赛这一近期动态，符合选题线索要求。",
+              "basis_type": "source_statement",
+              "claim_status": null,
+              "topic_basis": "recent_source",
+              "reasoning_summary": "来源文章发布于 2023 年 5 月，虽非研究窗口内，但作为事件背景属合理选题线索。",
+              "applicability": "适用于论证选题时效性与合理性。",
+              "limitations": "该赛事为 2023 年旧闻，非当前最新热点。",
+              "script_references": [
+                {
+                  "script_id": "cand_2",
+                  "location": "5.voiceover",
+                  "quote": "从龙舟赛到城市气质，体育赛事正成为聊城新名片"
+                }
+              ],
+              "citations": [
+                {
+                  "evidence_id": "source_4fb99a035291",
+                  "quote": "2023-05-25 09:55:13",
+                  "relation": "context"
+                }
+              ]
+            }
+          ],
+          "recommendations": [
+            {
+              "action": "在文案中弱化具体年份，强调“每年端午”等周期性特征以延长生命周期。",
+              "rationale": "将单次活动转化为常态化文旅IP，避免时效性过时。",
+              "based_on_findings": [
+                1
+              ],
+              "prerequisites": "需确认该赛事是否为年度固定举办。",
+              "limitations": "若赛事停办则此策略失效。"
+            }
+          ],
+          "open_questions": []
+        }
+      }
+    }
+  ]
+}
